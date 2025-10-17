@@ -1,114 +1,163 @@
-"use client"
-
-import { motion } from "framer-motion"
+// components/Footer.tsx
+import Image from "next/image";
+import {
+  FaInstagram,
+  FaTwitter,
+  FaLinkedinIn,
+  FaFacebookF,
+} from "react-icons/fa";
 
 export function Footer() {
   return (
-    <footer className="relative mt-8 bg-black text-white">
-      {/* Skyline silhouette */}
-      <div className="pointer-events-none absolute -top-8 inset-x-0 flex justify-center">
-        {/* Decorative image: skyline silhouette */}
-        <img src="/images/footer-skyline.png" alt="" aria-hidden="true" className="h-24 w-auto opacity-90" />
+    <footer className="relative text-white mt-16 lg:mt-20">
+      {/* Qatar skyline image */}
+      <div className="relative flex justify-center">
+        <Image
+          src="/images/qatar-black.png"
+          alt="Qatar Skyline"
+          width={1014}
+          height={397}
+          className="hidden lg:block rounded-xl w-full max-w-6xl mb-14"
+          priority
+        />
       </div>
 
-      <div className="mx-auto max-w-6xl px-4">
-        <motion.div
-          className="relative mx-auto grid place-items-center rounded-t-[36px] pt-16 md:pt-20"
-          initial={{ opacity: 0, y: 12 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.5 }}
-        >
-          {/* Brand lockup */}
-          <div className="flex flex-col items-center text-center">
-            <img src="/al-afadhal-logo.png" alt="Al Afadhal Trading logo" className="h-10 w-auto" />
-            <p className="mt-3 max-w-xl text-sm text-white/80">
-              Not sure what&apos;s right for you? Let&apos;s clear it up—free consultation available.
+      <div className="relative bg-black px-6 sm:px-12 md:px-24 pb-16 rounded-t-[60px] sm:rounded-t-[190px] md:rounded-t-[220px]">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 -mt-10 sm:-mt-14 md:-mt-20">
+          {/* LEFT COLUMN */}
+          <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
+            <Image
+              src="/white-logo.png"
+              alt="Al Afdhal Trading"
+              width={220}
+              height={110}
+              className="mb-6 w-44 sm:w-52 md:w-64 h-auto py-10"
+            />
+            <p className="text-sm sm:text-base md:text-lg text-gray-300 max-w-md mb-6">
+              Unsure about what’s right for you? Let’s clear it up with a free
+              consultation.
             </p>
 
-            {/* Primary CTA */}
-            <a
-              href="tel:+97450184440"
-              className="mt-4 inline-flex items-center justify-center rounded-full bg-white px-5 py-2 text-sm font-medium text-black hover:bg-white/90"
-            >
-              Schedule a Call
+            <a href="tel:+97450164440" className="mb-6">
+              <button className="px-6 sm:px-8 py-3 rounded-full border border-gray-400 text-sm sm:text-base md:text-lg hover:bg-white hover:text-black transition-all shadow-md">
+                Schedule a Call
+              </button>
             </a>
 
-            {/* Socials */}
-            <div className="mt-5 flex items-center gap-3">
+            <div className="flex gap-6 text-xl sm:text-2xl mb-6 lg:mb-0">
               <a
-                href="#"
-                aria-label="Instagram"
-                className="grid h-9 w-9 place-items-center rounded-full border border-white/20 bg-white/5 text-xs font-semibold"
+                href="https://www.instagram.com/alafdhal.qa/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-gray-400 transition"
               >
-                IG
+                <FaInstagram />
               </a>
               <a
-                href="#"
-                aria-label="X"
-                className="grid h-9 w-9 place-items-center rounded-full border border-white/20 bg-white/5 text-xs font-semibold"
+                href="https://x.com/afdhal_qa"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-gray-400 transition"
               >
-                X
+                <FaTwitter />
               </a>
               <a
-                href="#"
-                aria-label="LinkedIn"
-                className="grid h-9 w-9 place-items-center rounded-full border border-white/20 bg-white/5 text-xs font-semibold"
+                href="https://www.linkedin.com/company/al-afdhal-trading-company"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-gray-400 transition"
               >
-                in
+                <FaLinkedinIn />
               </a>
               <a
-                href="#"
-                aria-label="Facebook"
-                className="grid h-9 w-9 place-items-center rounded-full border border-white/20 bg-white/5 text-xs font-semibold"
+                href="https://www.facebook.com/profile.php?id=100075857293471#"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-gray-400 transition"
               >
-                f
+                <FaFacebookF />
               </a>
             </div>
-
-            {/* Footer nav */}
-            <nav className="mt-6">
-              <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-white/80">
-                <li>
-                  <a href="#" className="hover:text-white">
-                    Home
-                  </a>
-                </li>
-                <li>
-                  <a href="#about" className="hover:text-white">
-                    About
-                  </a>
-                </li>
-                <li>
-                  <a href="#services" className="hover:text-white">
-                    Service
-                  </a>
-                </li>
-                <li>
-                  <a href="#terms" className="hover:text-white">
-                    Terms &amp; Conditions
-                  </a>
-                </li>
-                <li>
-                  <a href="#help" className="hover:text-white">
-                    Help
-                  </a>
-                </li>
-                <li>
-                  <a href="#contact" className="hover:text-white">
-                    Contact
-                  </a>
-                </li>
-              </ul>
-            </nav>
           </div>
 
-          {/* Copyright */}
-          <div className="mt-8 w-full border-t border-white/10 py-6 text-center text-xs text-white/60">
-            © {new Date().getFullYear()} Al Afadhal. All Rights Reserved.
+          {/* RIGHT COLUMN */}
+          <div className="flex flex-col justify-center space-y-8 text-center lg:text-left pt-10 lg:pt-2 lg:px-20">
+            {/* Working Hours */}
+            <div className="text-gray-400">
+              <p className="text-sm sm:text-base md:text-lg font-medium mb-2">
+                Sunday - Thursday: 08:00 AM - 09:00 PM
+              </p>
+            </div>
+
+            {/* Address */}
+            <address className="text-gray-400 not-italic">
+              <p className="text-sm sm:text-base md:text-lg">
+                <a
+                  href="https://www.google.com/maps/place/Al+Afdhal+Trading+Co+WLL/@25.2835991,51.5252499,17z/data=!3m1!4b1!4m6!3m5!1s0x3e45db3fb8efffff:0xff101309ba2b7bfc!8m2!3d25.2835991!4d51.5278248!16s%2Fg%2F11c2nhgpmc?entry=ttu&g_ep=EgoyMDI1MTAwNC4wIKXMDSoASAFQAw%3D%3D"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:underline"
+                >
+                  Al Afdhal Trading Co W.L.L, Musheireb,
+                  <br /> Sofitel Branch, Doha – Qatar
+                </a>
+              </p>
+            </address>
+
+            {/* Contact Numbers */}
+            <div className="text-gray-400">
+              <p className="font-semibold text-sm sm:text-base md:text-lg mb-2">
+                Contact Us:
+              </p>
+              <p className="text-sm sm:text-base md:text-lg">
+                <a href="tel:+97450164440" className="hover:underline">
+                  +974 5016 4440
+                </a>
+              </p>
+              <p className="text-sm sm:text-base md:text-lg">
+                <a href="tel:+97444154150" className="hover:underline">
+                  +974 4415 4150
+                </a>
+              </p>
+            </div>
           </div>
-        </motion.div>
+        </div>
+
+        {/* Navigation Links */}
+        <nav className="flex flex-wrap justify-center gap-6 sm:gap-8 mt-12 text-sm sm:text-base md:text-lg text-gray-400">
+          <a href="/" className="hover:text-white transition">
+            Home
+          </a>
+          <a href="/about" className="hover:text-white transition">
+            About
+          </a>
+          <a href="/services" className="hover:text-white transition">
+            Services
+          </a>
+          <a href="#" className="hover:text-white transition">
+            Terms & Conditions
+          </a>
+          <a href="/help-center" className="hover:text-white transition">
+            Help
+          </a>
+          <a href="/contact" className="hover:text-white transition">
+            Contact
+          </a>
+        </nav>
+
+        {/* Copyright */}
+        <p className="mt-10 text-xs sm:text-sm md:text-base text-gray-500 text-center">
+          © 2025 Al Afdhal Trading, All Rights Reserved. Designed by{" "}
+          <a
+            href="https://www.corpaia.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:underline"
+          >
+            Corpaia
+          </a>
+        </p>
       </div>
     </footer>
-  )
+  );
 }

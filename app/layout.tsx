@@ -8,11 +8,15 @@ import "./globals.css";
 // Components
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
+import ScrollToTop from "@/lib/scrolltotop";
 
 export const metadata: Metadata = {
   title: "Al Afdhal",
   description: "Wholesale IT Products & Repair Services",
   generator: "v0.app",
+  icons: {
+    icon: "/favicon.jpg",
+  },
 };
 
 export default function RootLayout({
@@ -22,9 +26,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`font-sans ${GeistSans.variable} ${GeistMono.variable}`}>
+      <body
+        className={`font-sans  ${GeistSans.variable} ${GeistMono.variable}`}
+      >
         <Navbar />
-        <main>{children}</main>
+        <main>
+          {" "}
+          <ScrollToTop />
+          {children}
+        </main>
         <Footer />
         <Analytics />
       </body>

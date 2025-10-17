@@ -1,0 +1,88 @@
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Textarea } from "@/components/ui/textarea";
+import { Star, Shield, Truck, HeadphonesIcon } from "lucide-react";
+import QuoteForm from "../quote-form";
+
+export function HeaderComputer() {
+  return (
+    <header className="bg-[#00648f] text-white py-32">
+      <div className="container mx-auto px-4 py-12">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          {/* Left Content */}
+          <div className="space-y-8">
+            {/* Heading & Intro */}
+            <div className="space-y-4 text-center lg:text-left">
+              <div className="flex items-center justify-center lg:justify-start gap-4 text-sm">
+                <span className="bg-[#167cb8] text-white px-3 py-1 rounded-full font-medium">
+                  High-Performance computers
+                </span>
+                <div className="flex items-center gap-1">
+                  {[...Array(5)].map((_, i) => (
+                    <Star
+                      key={i}
+                      className="w-4 h-4 fill-yellow-400 text-yellow-400"
+                    />
+                  ))}
+                  <span className="ml-1 text-sm">(4.9/5)</span>
+                </div>
+              </div>
+
+              <h1 className="text-4xl lg:text-5xl font-bold mb-4 leading-tight">
+                Computers for Every Setup
+              </h1>
+
+              <p className="text-lg text-gray-300 max-w-2xl mx-auto lg:mx-0">
+                Al-Afdhal computer and accessories are designed for quality,
+                functionality, and style. Whether you need keyboards, mice,
+                headsets, or other peripherals for work, gaming, or everyday use
+              </p>
+            </div>
+
+            {/* Product Image with Badges */}
+            <div className="flex justify-center ">
+              <div className="relative">
+                <img
+                  src="/images/computer.png"
+                  alt="Office Equipment"
+                  className="w-80 h-64 object-cover drop-shadow-2xl rounded-lg"
+                />
+
+                {/* Best Seller Badge */}
+                <div className="absolute -top-2 -right-2 bg-[#b81616] text-white px-3 py-1 rounded-full text-sm font-semibold">
+                  Best Seller
+                </div>
+
+                {/* Happy Customers Badge */}
+              </div>
+            </div>
+
+            {/* Feature Icons Below Image */}
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 text-sm mt-8 max-w-2xl mx-auto">
+              <div className="flex items-center gap-2 justify-center">
+                <Shield className="w-10 h-10 text-[#167cb8]" />
+                <span>3-Year Warranty</span>
+              </div>
+              <div className="flex items-center gap-2 justify-center">
+                <Truck className="w-10 h-10 text-[#167cb8]" />
+                <span>Free Installation</span>
+              </div>
+              <div className="flex items-center gap-2 justify-center">
+                <HeadphonesIcon className="w-10 h-10 text-[#167cb8]" />
+                <span>Reliable Support</span>
+              </div>
+              <div className="flex items-center gap-2 justify-center">
+                <Star className="w-10 h-10 text-[#167cb8]" />
+                <span>Genuine Products</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Right Form */}
+          <QuoteForm />
+        </div>
+      </div>
+    </header>
+  );
+}

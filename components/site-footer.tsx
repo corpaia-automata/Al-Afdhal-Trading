@@ -18,7 +18,7 @@ export function SiteFooter() {
             <p className="mt-3 text-sm text-gray-600">
               Wholesale & retail IT products with quality repair services in Qatar.
             </p>
-          </div>
+          </div> 
           <div>
             <h4 className="font-medium">Contact</h4>
             <ul className="mt-3 space-y-2 text-sm text-gray-600">

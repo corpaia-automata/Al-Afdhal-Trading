@@ -1,7 +1,26 @@
-@import 'tailwindcss';
-@import 'tw-animate-css';
+@import "tailwindcss";
+@import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
+
+@keyframes camelWalk {
+  0% {
+    left: -120px;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+.camel-walk {
+  animation: camelWalk 12s linear infinite;
+  position: absolute;
+}
 
 :root {
   --background: oklch(1 0 0);
