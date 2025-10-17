@@ -33,7 +33,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "HP",
       slug: "toners-inks",
-      image: "/products/toner-1.png",
+      image: "/products/toner-1.webp",
     },
     {
       id: 2,
@@ -41,7 +41,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "HP",
       slug: "toners-inks",
-      image: "/products/toner-2.png",
+      image: "/products/toner-2.webp",
     },
     {
       id: 3,
@@ -49,7 +49,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "HP",
       slug: "toners-inks",
-      image: "/products/toner-3.png",
+      image: "/products/toner-3.webp",
     },
     {
       id: 4,
@@ -57,7 +57,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "HP",
       slug: "toners-inks",
-      image: "/products/toner-4.png",
+      image: "/products/toner-4.webp",
     },
     {
       id: 5,
@@ -65,7 +65,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "HP",
       slug: "toners-inks",
-      image: "/products/toner-5.png",
+      image: "/products/toner-5.webp",
     },
     {
       id: 6,
@@ -73,7 +73,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "HP",
       slug: "toners-inks",
-      image: "/products/toner-6.png",
+      image: "/products/toner-6.webp",
     },
     {
       id: 7,
@@ -81,7 +81,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "Canon",
       slug: "toners-inks",
-      image: "/products/toner-7.png",
+      image: "/products/toner-7.webp",
     },
     {
       id: 8,
@@ -89,7 +89,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "Canon",
       slug: "toners-inks",
-      image: "/products/toner-8.png",
+      image: "/products/toner-8.webp",
     },
     {
       id: 9,
@@ -97,7 +97,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "Canon",
       slug: "toners-inks",
-      image: "/products/toner-9.png",
+      image: "/products/toner-9.webp",
     },
     {
       id: 10,
@@ -105,7 +105,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "Brother",
       slug: "toners-inks",
-      image: "/products/toner-10.png",
+      image: "/products/toner-10.webp",
     },
     {
       id: 11,
@@ -113,7 +113,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "Brother",
       slug: "toners-inks",
-      image: "/products/toner-11.png",
+      image: "/products/toner-11.webp",
     },
     {
       id: 12,
@@ -121,7 +121,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "Brother",
       slug: "toners-inks",
-      image: "/products/toner-12.png",
+      image: "/products/toner-12.webp",
     },
     {
       id: 13,
@@ -129,7 +129,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "Ricoh",
       slug: "toners-inks",
-      image: "/products/toner-13.png",
+      image: "/products/toner-13.webp",
     },
     {
       id: 14,
@@ -137,7 +137,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "Konica Minolta",
       slug: "toners-inks",
-      image: "/products/toner-14.png",
+      image: "/products/toner-14.webp",
     },
     {
       id: 15,
@@ -145,7 +145,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "Toshiba",
       slug: "toners-inks",
-      image: "/products/toner-15.png",
+      image: "/products/toner-15.webp",
     },
     {
       id: 16,
@@ -153,7 +153,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "Epson",
       slug: "toners-inks",
-      image: "/products/toner-16.png",
+      image: "/products/toner-16.webp",
     },
     {
       id: 17,
@@ -161,7 +161,7 @@ export default function ProductPage() {
       category: "Toners & Ink",
       subcategory: "HP",
       slug: "toners-inks",
-      image: "/products/toner-17.png",
+      image: "/products/toner-17.webp",
     },
 
     // Printers
@@ -171,7 +171,7 @@ export default function ProductPage() {
       category: "Printers",
       subcategory: "Laser Printer (Monochrome / Color)",
       slug: "printer",
-      image: "/products/printer-1.png",
+      image: "/products/printer-1.webp",
     },
     {
       id: 19,
@@ -187,7 +187,7 @@ export default function ProductPage() {
       category: "Printers",
       subcategory: "Laser Printer (Monochrome / Color)",
       slug: "printer",
-      image: "/products/printer-3.png",
+      image: "/products/printer-3.webp",
     },
     {
       id: 21,
@@ -211,7 +211,7 @@ export default function ProductPage() {
       category: "Printers",
       subcategory: "All-in-One Printer (Print / Scan / Copy / Fax)",
       slug: "printer",
-      image: "/products/printer-6.png",
+      image: "/products/printer-6.webp",
     },
     {
       id: 24,
@@ -307,7 +307,7 @@ export default function ProductPage() {
       category: "Printers",
       subcategory: "Dot Matrix Printer",
       slug: "printer",
-      image: "/products/printer-18.jpg",
+      image: "/products/printer-18.webp",
     },
     {
       id: 37,
@@ -331,7 +331,7 @@ export default function ProductPage() {
       category: "Printers",
       subcategory: "All-in-One Printer (Print / Scan / Copy / Fax)",
       slug: "printer",
-      image: "/products/printer-21.jpg",
+      image: "/products/printer-21.webp",
     },
 
     // Scanners
@@ -341,7 +341,7 @@ export default function ProductPage() {
       category: "Scanners",
       subcategory: "Flatbed Scanner",
       slug: "scanners",
-      image: "/products/scanner-1.jpeg",
+      image: "/products/scanner-1.webp",
     },
     {
       id: 41,
@@ -349,7 +349,7 @@ export default function ProductPage() {
       category: "Scanners",
       subcategory: "Flatbed Scanner",
       slug: "scanners",
-      image: "/products/scanner-2.jpg",
+      image: "/products/scanner-2.webp",
     },
     {
       id: 42,
@@ -437,7 +437,7 @@ export default function ProductPage() {
       category: "Scanners",
       subcategory: "Flatbed Scanner",
       slug: "scanners",
-      image: "/products/scanner-13.jpg",
+      image: "/products/scanner-13.webp",
     },
     {
       id: 53,
@@ -445,7 +445,7 @@ export default function ProductPage() {
       category: "Scanners",
       subcategory: "Portable Scanner",
       slug: "scanners",
-      image: "/products/scanner-14.jpg",
+      image: "/products/scanner-14.webp",
     },
     {
       id: 54,
@@ -453,7 +453,7 @@ export default function ProductPage() {
       category: "Scanners",
       subcategory: "Document Scanner",
       slug: "scanners",
-      image: "/products/scanner-15.jpg",
+      image: "/products/scanner-15.webp",
     },
     {
       id: 55,
@@ -461,7 +461,7 @@ export default function ProductPage() {
       category: "Scanners",
       subcategory: "Portable Scanner",
       slug: "scanners",
-      image: "/products/scanner-16.jpg",
+      image: "/products/scanner-16.webp",
     },
     // Routers & Switches
     {
@@ -469,21 +469,21 @@ export default function ProductPage() {
       name: "TP-Link Wireless Dual Band Gigabit Router (4G+ Cat6, AC1200)",
       category: "Routers & Switches",
       slug: "routers-switches",
-      image: "/products/router-1.jpg",
+      image: "/products/router-1.webp",
     },
     {
       id: 57,
       name: "TP-Link AX1800 Dual-Band WiFi 6 Router",
       category: "Routers & Switches",
       slug: "routers-switches",
-      image: "/products/router-2.jpg",
+      image: "/products/router-2.webp",
     },
     {
       id: 58,
       name: "D-Link AC1200 WiFi Gigabit Router",
       category: "Routers & Switches",
       slug: "routers-switches",
-      image: "/products/router-3.png",
+      image: "/products/router-3.webp",
     },
     {
       id: 59,
@@ -511,14 +511,14 @@ export default function ProductPage() {
       name: "D-Link DWR-2000M 5G AX3000 Dual-Band WiFi 6 CPE Router",
       category: "Routers & Switches",
       slug: "routers-switches",
-      image: "/products/router-7.png",
+      image: "/products/router-7.webp",
     },
     {
       id: 63,
       name: "TP-Link Archer BE220 / BE3600 Dual-Band WiFi 7 Router",
       category: "Routers & Switches",
       slug: "routers-switches",
-      image: "/products/router-8.jpg",
+      image: "/products/router-8.webp",
     },
     {
       id: 64,
