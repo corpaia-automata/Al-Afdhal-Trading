@@ -2,8 +2,13 @@
 
 import { Phone } from "lucide-react";
 import { motion } from "framer-motion";
+import QuoteModal from "../ui/QuoteModal";
+import { useState } from "react";
 
 export default function CTASection() {
+
+  const [open, setOpen] = useState(false);
+
   return (
     <motion.section
       initial={{ opacity: 0, y: 60 }}
@@ -30,12 +35,15 @@ export default function CTASection() {
 
       {/* Right: Button */}
       <motion.button
+        onClick={() => setOpen(true)}
         whileHover={{ scale: 1.08 }}
         whileTap={{ scale: 0.95 }}
         className="bg-red-600 text-white text-lg md:text-xl font-semibold px-8 py-4 rounded-full hover:bg-red-700 transition"
       >
         Book Now
       </motion.button>
+            <QuoteModal isOpen={open} onClose={() => setOpen(false)} />
+
     </motion.section>
   );
 }
