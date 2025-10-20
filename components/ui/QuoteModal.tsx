@@ -3,6 +3,7 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import { X } from 'lucide-react';
 import { useState } from 'react';
+import toast from 'react-hot-toast';
 
 interface QuoteModalProps {
   isOpen: boolean;
@@ -10,6 +11,7 @@ interface QuoteModalProps {
 }
 
 export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
+  
   const [formData, setFormData] = useState({
     name: '',
     company: '',
@@ -23,11 +25,40 @@ export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    console.log(formData);
-    onClose();
-  };
+  const handleSubmit = async (e: React.FormEvent) => {
+  e.preventDefault();
+  onClose();
+
+
+  try {
+    const res = await fetch('/api/sendquote', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(formData),
+    });
+
+    const data = await res.json();
+
+    if (data.success) {
+      toast.success("The Quote submitted successfully");
+      setFormData({
+        name: '',
+        company: '',
+        email: '',
+        phone: '',
+        subject: '',
+        message: '',
+      });
+      onClose();
+    } else {
+      alert(`❌ Failed to send message: ${data.error}`);
+    }
+  } catch (error) {
+    console.error('Error sending mail:', error);
+    alert('⚠️ An unexpected error occurred while sending your request.');
+  }
+};
+
 
   return (
     <AnimatePresence>

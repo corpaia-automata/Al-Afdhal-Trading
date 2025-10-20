@@ -51,7 +51,7 @@ export default function WhyChoose() {
       </div>
 
       {/* Right Feature List */}
-      <div className="flex flex-col gap-4 mt-8 md:mt-0 md:ml-12 w-full md:w-1/2 relative z-10">
+      <div className="flex flex-col gap-4 mt-8 md:mt-0 md:ml-12  md:w-1/2 relative z-10">
         <div className="flex items-center gap-4 bg-white text-gray-900 rounded-lg px-5 py-4 shadow-md">
           <Wrench className="text-blue-600 w-6 h-6 flex-shrink-0" />
           <span className="text-sm md:text-base font-medium">

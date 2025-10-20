@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import React from "react";
+import toast from "react-hot-toast";
 
 const faqList = [
   {
@@ -12,7 +13,7 @@ const faqList = [
   {
     question: "How can I book a repair service?",
     answer:
-      "You can book via our website repair portal, or contact us at +974 50114515 or email <a href='mailto:sales@afdhalqatar.com' class='text-[#1774b3] hover:underline'>sales@afdhalqatar.com</a>.",
+      "You can book via our website repair portal, or contact us at +974 5016 4440 or email <a href='mailto:sales@afdhalqatar.com' class='text-[#1774b3] hover:underline'>sales@afdhalqatar.com</a>.",
   },
   {
     question: "What are your business hours?",
@@ -44,6 +45,41 @@ export default function HelpCenter() {
   const filteredFaqs = faqList.filter((faq) =>
     faq.question.toLowerCase().includes(query.toLowerCase())
   );
+
+  const [formData, setFormData] = useState({ name: "", email: "", message: "" });
+
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    setFormData({ ...formData, [e.target.name]: e.target.value });
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setLoading(true);
+    setSuccess(false);
+
+    try {
+      const res = await fetch("/api/send-help-request", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      });
+      const data = await res.json();
+
+      if (data.success) {
+        setSuccess(true);
+        toast("Form submitted successfully")
+        setFormData({ name: "", email: "", message: "" });
+      } else {
+        alert(`Error: ${data.error}`);
+      }
+    } catch (err) {
+      console.error(err);
+      alert("Something went wrong. Please try again later.");
+    } finally {
+      setLoading(false);
+    }
+  };
+
 
   return (
     <div className="min-h-full bg-gray-50 py-20 md:py-28 relative">
@@ -214,18 +250,7 @@ export default function HelpCenter() {
               </p>
             </div>
 
-            <form
-              className="space-y-5"
-              onSubmit={(e) => {
-                e.preventDefault();
-                setLoading(true);
-                setSuccess(false);
-                setTimeout(() => {
-                  setLoading(false);
-                  setSuccess(true);
-                }, 1000);
-              }}
-            >
+           <form className="space-y-5" onSubmit={handleSubmit}>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                 {/* Name */}
                 <motion.div
@@ -237,10 +262,12 @@ export default function HelpCenter() {
                 >
                   <input
                     type="text"
-                    id="name"
+                    name="name"
+                    value={formData.name}
+                    onChange={handleChange}
+                    required
                     placeholder=" "
                     className="peer w-full border border-gray-300 rounded-lg px-4 pt-5 pb-2 text-gray-900 placeholder-transparent focus:border-[#1774b3] focus:ring-1 focus:ring-[#1774b3]/20 outline-none transition"
-                    required
                   />
                   <label
                     htmlFor="name"
@@ -260,10 +287,12 @@ export default function HelpCenter() {
                 >
                   <input
                     type="email"
-                    id="email"
+                    name="email"
+                    value={formData.email}
+                    onChange={handleChange}
+                    required
                     placeholder=" "
                     className="peer w-full border border-gray-300 rounded-lg px-4 pt-5 pb-2 text-gray-900 placeholder-transparent focus:border-[#1774b3] focus:ring-1 focus:ring-[#1774b3]/20 outline-none transition"
-                    required
                   />
                   <label
                     htmlFor="email"
@@ -283,12 +312,14 @@ export default function HelpCenter() {
                 className="relative"
               >
                 <textarea
-                  id="message"
-                  placeholder=" "
-                  rows={4}
-                  className="peer w-full border border-gray-300 rounded-lg px-4 pt-5 pb-2 text-gray-900 placeholder-transparent focus:border-[#1774b3] focus:ring-1 focus:ring-[#1774b3]/20 outline-none transition resize-none"
+                  name="message"
+                  value={formData.message}
+                  onChange={handleChange}
                   required
-                ></textarea>
+                  rows={4}
+                  placeholder=" "
+                  className="peer w-full border border-gray-300 rounded-lg px-4 pt-5 pb-2 text-gray-900 placeholder-transparent focus:border-[#1774b3] focus:ring-1 focus:ring-[#1774b3]/20 outline-none transition resize-none"
+                />
                 <label
                   htmlFor="message"
                   className="absolute left-4 top-2 text-gray-500 text-sm transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:top-2 peer-focus:text-sm peer-focus:text-[#1774b3]"
@@ -314,11 +345,6 @@ export default function HelpCenter() {
                 >
                   {loading ? "Submitting..." : "Submit Request"}
                 </button>
-                {success && (
-                  <p className="text-green-600 mt-2">
-                    Your request has been sent!
-                  </p>
-                )}
               </motion.div>
             </form>
           </motion.div>

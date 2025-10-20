@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown } from "lucide-react";
+import toast from "react-hot-toast";
 
 export default function FAQSection() {
   const faqs = [
@@ -37,6 +38,36 @@ export default function FAQSection() {
   ];
 
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const [formData, setFormData] = useState({ name: "", email: "", message: "" });
+
+  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    setFormData({ ...formData, [e.target.name]: e.target.value });
+  };
+
+
+   const handleFormSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+
+    try {
+      const res = await fetch("/api/send-faq-lead", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      });
+
+      const data = await res.json();
+
+      if (data.success) {
+        toast.success("Your message has been sent successfully!");
+        setFormData({ name: "", email: "", message: "" });
+      } else {
+        toast.error(`Failed to send message: ${data.error}`);
+      }
+    } catch (error) {
+      console.error(error);
+      toast.error("An unexpected error occurred while sending your message.");
+    }
+  };
 
   return (
     <section className="w-full bg-white py-16 px-6 md:px-16">
@@ -92,36 +123,40 @@ export default function FAQSection() {
         </div>
 
         {/* Contact Form */}
-        <form className="p-6 border rounded-xl shadow-md bg-white flex flex-col gap-4">
-          <h3 className="text-xl font-semibold text-gray-800 mb-2">
-            Still have questions?
-          </h3>
+        <form
+          onSubmit={handleFormSubmit}
+          className="p-6 border rounded-xl shadow-md bg-white flex flex-col gap-4"
+        >
+          <h3 className="text-xl font-semibold text-gray-800 mb-2">Still have questions?</h3>
 
-          <div className="flex flex-col gap-2">
-            <label className="text-sm font-medium text-gray-600">Name</label>
-            <input
-              type="text"
-              placeholder="Your name"
-              className="border rounded-md p-3 w-full focus:ring-2 focus:ring-[#167DB8] outline-none"
-            />
-          </div>
+          <input
+            type="text"
+            name="name"
+            placeholder="Your name"
+            value={formData.name}
+            onChange={handleInputChange}
+            className="border rounded-md p-3 w-full focus:ring-2 focus:ring-[#167DB8] outline-none"
+            required
+          />
 
-          <div className="flex flex-col gap-2">
-            <label className="text-sm font-medium text-gray-600">Email</label>
-            <input
-              type="email"
-              placeholder="Your email"
-              className="border rounded-md p-3 w-full focus:ring-2 focus:ring-[#167DB8] outline-none"
-            />
-          </div>
+          <input
+            type="email"
+            name="email"
+            placeholder="Your email"
+            value={formData.email}
+            onChange={handleInputChange}
+            className="border rounded-md p-3 w-full focus:ring-2 focus:ring-[#167DB8] outline-none"
+            required
+          />
 
-          <div className="flex flex-col gap-2">
-            <label className="text-sm font-medium text-gray-600">Message</label>
-            <textarea
-              placeholder="Your message..."
-              className="border rounded-md p-3 w-full h-32 focus:ring-2 focus:ring-[#167DB8] outline-none resize-none"
-            />
-          </div>
+          <textarea
+            name="message"
+            placeholder="Your message..."
+            value={formData.message}
+            onChange={handleInputChange}
+            className="border rounded-md p-3 w-full h-32 focus:ring-2 focus:ring-[#167DB8] outline-none resize-none"
+            required
+          />
 
           <button
             type="submit"
