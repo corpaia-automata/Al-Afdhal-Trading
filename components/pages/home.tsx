@@ -17,7 +17,7 @@ export default function Home() {
   return (
     <>
       {/* Preloader will handle showing once internally */}
-      <Preloader />
+      {/* <Preloader /> */}
 
       {/* Main content */}
       <HeroSlider />
