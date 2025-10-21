@@ -5,12 +5,18 @@ import WhyChoose from "./whychoose";
 
 export default function ClientIndustrySection() {
   return (
-    <section className="w-full">
+    <section className="Max-w-7xl">
       {/* Top Industries Grid */}
       <div className="bg-black text-white">
+        <div className="flex justify-center ">
+
         <h2 className="text-center py-6 text-5xl mb-8 font-semibold tracking-wide">
           Client Industries
         </h2>
+        {/* <p>
+          We proudly support clients across healthcare, hospitality, education, government, and corporate sectors — delivering reliable IT solutions tailored to every industry’s unique needs.
+        </p> */}
+        </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-2 md:gap-4 px-4 md:px-8 pb-6">
           {[
             { img: "/industries/government.webp", label: "Government" },

@@ -11,14 +11,14 @@ interface StatItem {
 
 const stats: StatItem[] = [
   {
-    value: 2000,
+    value: 3500,
     suffix: "+",
     label: "Projects Completed",
     color: "text-red-600",
   },
-  { value: 400, suffix: "+", label: "Laptop Serviced", color: "text-blue-600" },
+  { value: 14500, suffix: "+", label: "Laptop Serviced", color: "text-blue-600" },
   {
-    value: 1358,
+    value: 50000,
     suffix: "+",
     label: "Satisfied Customers",
     color: "text-yellow-400",
@@ -75,7 +75,7 @@ export default function StatsCounter() {
   return (
     <div
       ref={ref}
-      className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center mt-20 mb-20 px-4 sm:px-6 md:px-0"
+      className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center mt-5 mb-20 px-4 sm:px-6 md:px-0"
     >
       {stats.map((stat, idx) => {
         const count = useCounter(stat.value, 2500, isVisible);

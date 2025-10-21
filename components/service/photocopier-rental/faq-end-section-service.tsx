@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
+import toast from "react-hot-toast";
 
 const faqData = [
   {
@@ -34,15 +35,47 @@ const faqData = [
     answer:
       "We accept multiple payment options including bank transfers, credit/debit cards, and cash payments. For corporate clients, invoicing options are available.",
   },
-  {
-    question: "How can I track my order or service request?",
-    answer:
-      "You can track your orders and service requests via our online portal, or you can contact our support team directly for updates via phone or email.",
-  },
+  // {
+  //   question: "How can I track my order or service request?",
+  //   answer:
+  //     "You can track your orders and service requests via our online portal, or you can contact our support team directly for updates via phone or email.",
+  // },
 ];
 
 export default function FAQSectionAlAfdhal() {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    message: "",
+  });
+
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    setFormData({ ...formData, [e.target.name]: e.target.value });
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+
+    try {
+      const res = await fetch("/api/send-faq-lead", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      });
+      const data = await res.json();
+
+      if (data.success) {
+        toast.success("Your message has been sent successfully!");
+        setFormData({ name: "", email: "", message: "" });
+      } else {
+        toast.error(`Failed to send message: ${data.error}`);
+      }
+    } catch (error) {
+      console.error(error);
+      toast.error("An unexpected error occurred.");
+    }
+  };
 
   return (
     <section className="py-20 bg-gray-50">
@@ -96,26 +129,33 @@ export default function FAQSectionAlAfdhal() {
             <h3 className="text-2xl font-semibold mb-6 text-gray-900">
               Contact Us
             </h3>
-            <form className="space-y-5">
+            <form onSubmit={handleSubmit} className="space-y-5">
               <input
                 type="text"
+                name="name"
+                value={formData.name}
+                onChange={handleChange}
                 placeholder="Your Name"
                 className="w-full border border-gray-300 rounded-lg px-5 py-3 focus:ring-2 focus:ring-blue-500 focus:outline-none transition"
+                required
               />
               <input
                 type="email"
+                name="email"
+                value={formData.email}
+                onChange={handleChange}
                 placeholder="Your Email"
                 className="w-full border border-gray-300 rounded-lg px-5 py-3 focus:ring-2 focus:ring-blue-500 focus:outline-none transition"
-              />
-              <input
-                type="text"
-                placeholder="Location"
-                className="w-full border border-gray-300 rounded-lg px-5 py-3 focus:ring-2 focus:ring-blue-500 focus:outline-none transition"
+                required
               />
               <textarea
+                name="message"
+                value={formData.message}
+                onChange={handleChange}
                 placeholder="Your Message"
                 className="w-full border border-gray-300 rounded-lg px-5 py-3 focus:ring-2 focus:ring-blue-500 focus:outline-none resize-none transition"
                 rows={5}
+                required
               />
               <button
                 type="submit"

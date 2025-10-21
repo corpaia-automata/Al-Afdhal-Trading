@@ -7,7 +7,7 @@ export default function ServiceBanner() {
   return (
     <>
       <section className="bg-gradient-to-r from-[#1a86c8] to-[#1565a0] py-20 px-6 shadow-xl mb-20">
-        <div className="container mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+        <div className="container mx-auto flex flex-col md:flex-row items-center justify-around gap-4">
           {/* Logo - Fade in */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -18,7 +18,7 @@ export default function ServiceBanner() {
             <img
               src="/white-logo.png"
               alt="Al Afdhal Trading"
-              className="h-14 w-auto md:h-28"
+              className="h-16 w-auto md:h-24"
             />
           </motion.div>
 
@@ -27,7 +27,7 @@ export default function ServiceBanner() {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1, ease: "easeOut" }}
-            className="text-white font-semibold text-2xl md:text-3xl text-center md:text-left leading-snug max-w-2xl"
+            className="text-white font-semibold text-xl md:text-2xl text-center md:text-left leading-snug max-w-xl"
           >
             Looking for <span className="font-bold">Reliable Servicing</span> &{" "}
             <span className="font-bold">Repairs</span>? Contact Us Today

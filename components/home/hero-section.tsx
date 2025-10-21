@@ -4,6 +4,9 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { Button } from "../ui/button";
+import { useRouter } from "next/navigation";
+import QuoteModal from "../ui/QuoteModal";
 
 const slides = [
   {
@@ -25,6 +28,9 @@ const slides = [
 
 export default function HeroSlider() {
   const [index, setIndex] = useState(0);
+  const [open, setOpen] = useState(false);
+    const router = useRouter();
+
 
   useEffect(() => {
     const interval = setInterval(
@@ -90,26 +96,28 @@ export default function HeroSlider() {
 
             {/* Buttons */}
             <div className="flex justify-center gap-4 mt-6 flex-wrap">
-              <Link
-                href="/products"
-                className="bg-[#1774b3] hover:bg-[#146298] text-white px-6 py-3 rounded-[30px] font-semibold text-lg 
-               transition-colors duration-300 shadow-lg 
-               sm:px-4 sm:py-2 sm:text-sm md:px-6 md:py-3 md:text-lg"
-              >
-                Browse Products
-              </Link>
-              <Link
-                href="/contact"
-                className="bg-[#d92525] hover:bg-[#b12221] text-white px-6 py-3 rounded-[30px] font-semibold text-lg 
-               transition-colors duration-300 shadow-lg 
-               sm:px-4 sm:py-2 sm:text-sm md:px-6 md:py-3 md:text-lg"
-              >
-                Get a Quote
-              </Link>
-            </div>
+      <Button
+        onClick={() => router.push("/products")}
+        className="bg-[#1774b3] hover:bg-[#146298] text-white px-6 py-3 rounded-[30px] font-semibold text-lg 
+        transition-colors duration-300 shadow-lg 
+        sm:px-4 sm:py-2 sm:text-sm md:px-8 md:py-6 md:text-lg"
+      >
+        Browse Products
+      </Button>
+
+      <Button
+        onClick={() => setOpen(true)}
+        className="bg-[#d92525] hover:bg-[#b12221] text-white px-6 py-3 rounded-[30px] font-semibold text-lg 
+        transition-colors duration-300 shadow-lg 
+        sm:px-4 sm:py-2 sm:text-sm md:px-8 md:py-6 md:text-lg"
+      >
+        Get a Quote
+      </Button>
+    </div>
           </motion.div>
         </AnimatePresence>
       </div>
+       <QuoteModal isOpen={open} onClose={() => setOpen(false)} />
     </section>
   );
 }
