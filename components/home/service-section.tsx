@@ -5,7 +5,6 @@ import Image from "next/image";
 import QuoteModal from "../ui/QuoteModal";
 import Link from "next/link";
 
-
 type Service = {
   title: string;
   slug: string;
@@ -173,22 +172,22 @@ export default function ServicesSection() {
 
         {/* Text */}
         <div>
-                      <h3 className="text-2xl font-semibold mb-3">{active.subtitle}</h3>
-                      <p className="text-gray-600 text-base sm:text-lg mb-6 leading-relaxed">
-                        {active.description}
-                      </p>
+          <h3 className="text-2xl font-semibold mb-3">{active.subtitle}</h3>
+          <p className="text-gray-600 text-base sm:text-lg mb-6 leading-relaxed">
+            {active.description}
+          </p>
 
-                      <div className="flex gap-4 mb-8">
-                        <Link
-                          href={`/services/${active.slug}`}
-                          className="bg-[#167DB8] text-white px-6 py-2 rounded-md hover:bg-blue-800 text-lg transition-colors font-semibold  duration-300 shadow-lg 
+          <div className="flex gap-4 mb-8">
+            <Link
+              href={`/services/${active.slug}`}
+              className="bg-[#167DB8] text-white px-6 py-2 rounded-md hover:bg-[#287eac] text-lg transition-colors font-semibold  duration-300 shadow-lg 
         sm:px-4 sm:py-2 sm:text-sm md:px-4 md:py-2 md:text-lg"
-                        >
-                          Know more
-                        </Link>
+            >
+              Know more
+            </Link>
 
-          <div className="flex gap-4">
-                <a
+            <div className="flex gap-4">
+              <a
                 href="tel:+974 5016 4440" // replace with your actual number
                 className="bg-red-600 text-white w-full xs:w-32 h-11 rounded-md  hover:bg-red-700 flex items-center justify-center font-semibold text-lg 
         transition-colors duration-300 shadow-lg 
@@ -196,7 +195,7 @@ export default function ServicesSection() {
               >
                 Call Us
               </a>
-          </div>
+            </div>
           </div>
 
           {/* Benefits Table */}
@@ -229,7 +228,6 @@ export default function ServicesSection() {
           </section>
         </div>
       </div>
-      
     </section>
   );
 }

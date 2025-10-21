@@ -127,9 +127,15 @@ export default function GoogleReview() {
             Based on 20+ verified Google reviews
           </p>
 
-          <button className="px-8 py-3 bg-[#167cb8] text-white font-semibold rounded-full text-base hover:bg-blue-700 transform hover:scale-105 transition-all duration-200 shadow-md hover:shadow-lg">
-            Leave a Review on Google
-          </button>
+          <a
+            href="https://www.google.com/search?sca_esv=938a2813bfda1cd4&sxsrf=AE3TifPSMMyx25NtjA-KQ6rP0DMKgVzmkg:1761027177301&si=AMgyJEtREmoPL4P1I5IDCfuA8gybfVI2d5Uj7QMwYCZHKDZ-ExRdnRk09-xSfdYA2RRBUW-gw9Ru9MMkvDr7F1bcmG39W4DfRT0MYyDURSvOCH19PM1dkOHOtelQyLzZinfirmPzyx1QQsYPi3woqmi2TrcuZdja3w%3D%3D&q=Al+Afdhal+Trading+Co+WLL+Reviews&sa=X&ved=2ahUKEwiE8N660bSQAxWmwTgGHdOMN0kQ0bkNegQIJBAE&biw=1536&bih=776&dpr=1.25#lrd=0x3e45db3fb8efffff:0xff101309ba2b7bfc,3,,,,"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <button className="px-8 py-3 bg-[#167cb8] text-white font-semibold rounded-full text-base hover:bg-[#175e88] transform hover:scale-105 transition-all duration-200 shadow-md hover:shadow-lg">
+              Leave a Review on Google
+            </button>
+          </a>
         </motion.div>
 
         {/* Right Column: Carousel */}
