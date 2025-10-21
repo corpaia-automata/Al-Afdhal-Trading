@@ -69,16 +69,13 @@ export default function ProductSection() {
       </motion.h2>
 
       <motion.p
-        className="text-base md:text-lg text-gray-600 mb-12 max-w-2xl mx-auto text-center leading-relaxed"
+        className="text-base md:text-lg text-gray-600 mb-12 max-w-5xl mx-auto text-center leading-relaxed"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.2 }}
         viewport={{ once: true, amount: 0.5 }}
       >
-        Supplier in Qatar we provide genuine IT components and accessories for
-        all your technology needs. From desktops and laptops to servers,
-        printers, and networking gear, we deliver trusted brands and reliable
-        products.
+      As a leading supplier in Qatar, we provide genuine IT components and accessories to meet all your technology needs. From desktops and laptops to servers, printers, and networking equipment, we deliver trusted brands and reliable products.
       </motion.p>
 
       <div className="flex flex-col lg:flex-row gap-6 items-stretch">
@@ -122,9 +119,11 @@ export default function ProductSection() {
                 View All →
               </button>
             </Link>
+            <Link href="/contact">
             <button className="border border-blue-600 text-blue-600 px-4 py-2 rounded-md hover:bg-blue-50">
               Contact →
             </button>
+            </Link>
           </div>
         </motion.div>
 

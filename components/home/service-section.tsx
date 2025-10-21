@@ -2,9 +2,13 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import QuoteModal from "../ui/QuoteModal";
+import Link from "next/link";
+
 
 type Service = {
   title: string;
+  slug: string;
   subtitle: string;
   description: string;
   image: string;
@@ -14,6 +18,7 @@ type Service = {
 const services: Service[] = [
   {
     title: "Computer Repairs",
+    slug: "computer-repairs",
     subtitle: "PC Computer gone down?",
     description:
       "Downtime is costly. We provide efficient, reliable computer repair services to minimize disruption to your business operations. Our certified technicians handle both hardware and software issues promptly, ensuring your systems are back online quickly.",
@@ -28,6 +33,7 @@ const services: Service[] = [
   },
   {
     title: "Printer Repair",
+    slug: "printer-repairs",
     subtitle: "Printer Repair",
     description:
       "A malfunctioning printer can halt productivity. We offer comprehensive repair services for all major printer brands. Our on-site and in-store options ensure minimal downtime, keeping your office running smoothly.",
@@ -42,6 +48,7 @@ const services: Service[] = [
   },
   {
     title: "Photocopier Rental",
+    slug: "photocopier-rental",
     subtitle: "Photocopier Rental",
     description:
       "Optimize your office efficiency with our flexible photocopier rental plans. Access the latest models without significant capital investment. We provide full maintenance and support, allowing you to focus on your core business activities.",
@@ -56,6 +63,7 @@ const services: Service[] = [
   },
   {
     title: "Cash Counting Machine Repair",
+    slug: "cash-counting-machine",
     subtitle: "Cash Counting Machine Repair",
     description:
       "Inaccurate or faulty cash counting machines can slow down transactions and impact business efficiency. At Al Afdhal, we provide expert repair and maintenance services for all major cash counting machine brands. Our technicians ensure accurate calibration, smooth operation, and quick turnaround so your business runs without interruptions.",
@@ -70,6 +78,7 @@ const services: Service[] = [
   },
   {
     title: "Custom PC Build",
+    slug: "custom-pc-build",
     subtitle: "Custom PC Build",
     description:
       "Enhance your team's productivity with our custom PC solutions. We build high-performance computers tailored to your specific business needs, ensuring optimal efficiency and reliability.",
@@ -84,6 +93,7 @@ const services: Service[] = [
   },
   {
     title: "Electronic Repair",
+    slug: "electronic-repair",
     subtitle: "Electronic Repair",
     description:
       "Ensure your essential office electronics operate at peak performance. We repair a wide range of devices, from scanners to UPS, with reliable and efficient service, reducing potential downtime.",
@@ -100,6 +110,7 @@ const services: Service[] = [
 
 export default function ServicesSection() {
   const [active, setActive] = useState<Service>(services[0]);
+  const [open, setOpen] = useState(false);
 
   return (
     <section className="px-6 sm:px-16 py-20">
@@ -162,18 +173,30 @@ export default function ServicesSection() {
 
         {/* Text */}
         <div>
-          <h3 className="text-2xl font-semibold mb-3">{active.subtitle}</h3>
-          <p className="text-gray-600 text-base sm:text-lg mb-6 leading-relaxed">
-            {active.description}
-          </p>
+                      <h3 className="text-2xl font-semibold mb-3">{active.subtitle}</h3>
+                      <p className="text-gray-600 text-base sm:text-lg mb-6 leading-relaxed">
+                        {active.description}
+                      </p>
 
-          <div className="flex gap-4 mb-8">
-            <button className="bg-[#167DB8] text-white px-6 py-2 text-base rounded-md hover:bg-blue-800 transition">
-              Know more
-            </button>
-            <button className="bg-red-600 text-white px-6 py-2 text-base rounded-md hover:bg-red-700 transition">
-              Call Now
-            </button>
+                      <div className="flex gap-4 mb-8">
+                        <Link
+                          href={`/services/${active.slug}`}
+                          className="bg-[#167DB8] text-white px-6 py-2 rounded-md hover:bg-blue-800 text-lg transition-colors font-semibold  duration-300 shadow-lg 
+        sm:px-4 sm:py-2 sm:text-sm md:px-4 md:py-2 md:text-lg"
+                        >
+                          Know more
+                        </Link>
+
+          <div className="flex gap-4">
+                <a
+                href="tel:+974 5016 4440" // replace with your actual number
+                className="bg-red-600 text-white w-full xs:w-32 h-11 rounded-md  hover:bg-red-700 flex items-center justify-center font-semibold text-lg 
+        transition-colors duration-300 shadow-lg 
+        sm:px-4 sm:py-2 sm:text-sm md:px-8 md:py-6 md:text-lg"
+              >
+                Call Us
+              </a>
+          </div>
           </div>
 
           {/* Benefits Table */}
@@ -206,6 +229,7 @@ export default function ServicesSection() {
           </section>
         </div>
       </div>
+      
     </section>
   );
 }

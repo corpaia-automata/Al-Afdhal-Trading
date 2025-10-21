@@ -10,7 +10,7 @@ export default function ProductsHero() {
       <div className="absolute inset-0 bg-black/20 backdrop-blur-[1px]"></div>
 
       {/* Main Content */}
-      <div className="relative container mx-auto px-5 sm:px-8 py-20 md:py-28 lg:min-h-screen flex flex-col-reverse lg:flex-row items-center justify-center lg:justify-between gap-10 lg:gap-16">
+      <div className="relative container mx-auto px-5 sm:px-8 py-20 md:py-28 flex flex-col-reverse lg:flex-row items-center justify-center lg:justify-between gap-10 lg:gap-16">
         {/* Left Content */}
         <motion.div
           initial={{ opacity: 0, x: -40 }}
@@ -20,7 +20,7 @@ export default function ProductsHero() {
         >
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mb-6 tracking-tight">
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-white to-blue-100 drop-shadow-lg">
-              Explore Our Premium Product Range
+              Explore Our Wide Range of Products
             </span>
           </h1>
 
@@ -60,7 +60,7 @@ export default function ProductsHero() {
           <motion.img
             src="/images/all-products3.webp"
             alt="Office Equipment Products"
-            className="w-[80%] sm:w-[70%] md:w-[60%] lg:w-[85%] max-w-sm sm:max-w-md lg:max-w-lg rounded-2xl shadow-2xl object-contain"
+className="w-[600px] sm:w-[700px] md:w-[600px] lg:w-[600px] object-contain"
             animate={{ y: [0, -10, 0] }}
             transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
           />

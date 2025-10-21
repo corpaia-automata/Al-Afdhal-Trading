@@ -5,6 +5,9 @@ import {
   FaTwitter,
   FaLinkedinIn,
   FaFacebookF,
+  FaMapMarkerAlt,
+  FaClock,
+  FaPhoneAlt
 } from "react-icons/fa";
 
 export function Footer() {
@@ -29,11 +32,11 @@ export function Footer() {
             <Image
               src="/white-logo.png"
               alt="Al Afdhal Trading"
-              width={220}
-              height={110}
-              className="mb-6 w-44 sm:w-52 md:w-64 h-auto py-10"
+              width={240}
+              height={120}
+              className="mb-2 w-44 sm:w-52 md:w-64 h-auto py-10"
             />
-            <p className="text-sm sm:text-base md:text-lg text-gray-300 max-w-md mb-6">
+            <p className="text-sm sm:text-base md:text-lg text-gray-300 max-w-md mb-4">
               Unsure about what’s right for you? Let’s clear it up with a free
               consultation.
             </p>
@@ -83,12 +86,6 @@ export function Footer() {
           {/* RIGHT COLUMN */}
           <div className="flex flex-col justify-center space-y-8 text-center lg:text-left pt-10 lg:pt-2 lg:px-20">
             {/* Working Hours */}
-            <div className="text-gray-400">
-              <p className="text-sm sm:text-base md:text-lg font-medium mb-2">
-                Sunday - Thursday: 08:00 AM - 09:00 PM
-              </p>
-            </div>
-
             {/* Address */}
             <address className="text-gray-400 not-italic">
               <p className="text-sm sm:text-base md:text-lg">
@@ -103,6 +100,12 @@ export function Footer() {
                 </a>
               </p>
             </address>
+            <div className="text-gray-400">
+              <p className="text-sm sm:text-base md:text-lg font-medium mb-2">
+                Sunday - Thursday: 08:00 AM - 09:00 PM
+              </p>
+            </div>
+
 
             {/* Contact Numbers */}
             <div className="text-gray-400">
@@ -134,10 +137,10 @@ export function Footer() {
           <a href="/services" className="hover:text-white transition">
             Services
           </a>
-          <a href="#" className="hover:text-white transition">
+          <a href="/terms" className="hover:text-white transition">
             Terms & Conditions
           </a>
-          <a href="/help-center" className="hover:text-white transition">
+          <a href="/help" className="hover:text-white transition">
             Help
           </a>
           <a href="/contact" className="hover:text-white transition">
@@ -146,7 +149,7 @@ export function Footer() {
         </nav>
 
         {/* Copyright */}
-        <p className="mt-10 text-xs sm:text-sm md:text-base text-gray-500 text-center">
+        <p className="mt-7 text-xs sm:text-sm md:text-base text-gray-500 text-center">
           © 2025 Al Afdhal Trading, All Rights Reserved. Designed by{" "}
           <a
             href="https://www.corpaia.com"

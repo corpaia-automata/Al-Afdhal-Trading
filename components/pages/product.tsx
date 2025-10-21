@@ -11,7 +11,7 @@ import FAQSectionAlAfdhal from "../service/photocopier-rental/faq-end-section-se
 
 export default function ProductPage() {
   const categories = [
-    "All Categories",
+    "All Products",
     "Printers",
     "Scanners",
     "Toners & Ink",
@@ -27,13 +27,21 @@ export default function ProductPage() {
   // Your products array here...
   const products = [
     // Toners & Ink
+    // {
+    //   id: 1,
+    //   name: "HP 415A LASERJET TONER ORIGINAL",
+    //   category: "Toners & Ink",
+    //   subcategory: "HP",
+    //   slug: "toners-inks",
+    //   image: "/products/toner-1.png",
+    // },
     {
       id: 1,
-      name: "HP 415A LASERJET TONER ORIGINAL",
+      name: "ASTA Toner Cartridge 85A 78A.. Compatible",
       category: "Toners & Ink",
-      subcategory: "HP",
+      subcategory: "Asta",
       slug: "toners-inks",
-      image: "/products/toner-1.png",
+      image: "/products/asta-toner.png",
     },
     {
       id: 2,
@@ -1010,7 +1018,7 @@ export default function ProductPage() {
     handleScroll(); // initial check
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-  const [selectedCategory, setSelectedCategory] = useState("All Categories");
+  const [selectedCategory, setSelectedCategory] = useState("All Products");
   const [selectedSubcategory, setSelectedSubcategory] =
     useState("All Subcategories");
   const [currentPage, setCurrentPage] = useState(1);
@@ -1020,7 +1028,7 @@ export default function ProductPage() {
 
   // Extract available subcategories dynamically based on selected category
   const availableSubcategories =
-    selectedCategory === "All Categories"
+    selectedCategory === "All Products"
       ? []
       : [
           "All Subcategories",
@@ -1033,7 +1041,7 @@ export default function ProductPage() {
 
   // Filter products based on selected category and subcategory
   const filteredProducts = products.filter((product) => {
-    if (selectedCategory === "All Categories") return true;
+    if (selectedCategory === "All Products") return true;
     if (selectedSubcategory === "All Subcategories")
       return product.category === selectedCategory;
     return (
@@ -1052,14 +1060,10 @@ export default function ProductPage() {
   const categoryHeaderRef = useRef<HTMLDivElement>(null);
 
   const handlePageChange = (page: number) => {
-    setCurrentPage(page);
-    if (categoryHeaderRef.current) {
-      categoryHeaderRef.current.scrollIntoView({
-        behavior: "smooth",
-        block: "start",
-      });
-    }
-  };
+  setCurrentPage(page);
+  window.scrollTo({ top: document.getElementById("products")!.offsetTop, behavior: "smooth" });
+};
+
 
   const handleCategoryClick = (category: string) => {
     setSelectedCategory(category);
@@ -1090,6 +1094,7 @@ export default function ProductPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 lg:grid-cols-4 gap-8">
         {/* Sidebar: Categories */}
         <aside className="lg:col-span-1 hidden lg:block">
+
           <div className="bg-white rounded-xl shadow-sm p-6 sticky top-6">
             <h2 className="text-lg font-bold text-gray-800 mb-4">Categories</h2>
             <ul className="space-y-2">
@@ -1269,3 +1274,5 @@ export default function ProductPage() {
     </div>
   );
 }
+
+

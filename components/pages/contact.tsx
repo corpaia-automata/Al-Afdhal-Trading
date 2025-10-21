@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Phone, Mail, MapPin } from "lucide-react";
 import WhatsAppButton from "../home/whatsapp.btn";
+import toast from "react-hot-toast";
 
 export default function ContactPage() {
   const [form, setForm] = useState({
@@ -12,6 +13,9 @@ export default function ContactPage() {
     subject: "",
     message: "",
   });
+  const [loading, setLoading] = useState(false);
+  const [success, setSuccess] = useState(false);
+
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
@@ -19,11 +23,35 @@ export default function ContactPage() {
     setForm({ ...form, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    alert(`Message sent! Thank you, ${form.name}`);
-    setForm({ name: "", email: "", subject: "", message: "" });
-  };
+  const handleSubmit = async (e: React.FormEvent) => {
+  e.preventDefault();
+  setLoading(true);
+  setSuccess(false);
+
+  try {
+    const response = await fetch("/api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(form),
+    });
+
+    const data = await response.json();
+
+    if (data.success) {
+      setForm({ name: "", email: "", subject: "", message: "" });
+      setSuccess(true);
+      toast("The form submitted successfully")
+    } else {
+      alert("Failed to send message. Please try again.");
+    }
+  } catch (err) {
+    console.error(err);
+    alert("An error occurred. Please try again.");
+  } finally {
+    setLoading(false);
+  }
+};
+
 
   return (
     <div className="min-h-screen py-40 px-6 md:px-20 overflow-x-hidden">
