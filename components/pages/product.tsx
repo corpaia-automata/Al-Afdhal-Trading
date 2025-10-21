@@ -1060,10 +1060,12 @@ export default function ProductPage() {
   const categoryHeaderRef = useRef<HTMLDivElement>(null);
 
   const handlePageChange = (page: number) => {
-  setCurrentPage(page);
-  window.scrollTo({ top: document.getElementById("products")!.offsetTop, behavior: "smooth" });
-};
-
+    setCurrentPage(page);
+    window.scrollTo({
+      top: document.getElementById("products")!.offsetTop,
+      behavior: "smooth",
+    });
+  };
 
   const handleCategoryClick = (category: string) => {
     setSelectedCategory(category);
@@ -1091,10 +1093,12 @@ export default function ProductPage() {
       <ProductsHero />
 
       {/* Desktop Sidebar */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 lg:grid-cols-4 gap-8">
+      <div
+        id="no-navbar-toggle"
+        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 lg:grid-cols-4 gap-8"
+      >
         {/* Sidebar: Categories */}
         <aside className="lg:col-span-1 hidden lg:block">
-
           <div className="bg-white rounded-xl shadow-sm p-6 sticky top-6">
             <h2 className="text-lg font-bold text-gray-800 mb-4">Categories</h2>
             <ul className="space-y-2">
@@ -1274,5 +1278,3 @@ export default function ProductPage() {
     </div>
   );
 }
-
-

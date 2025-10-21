@@ -12,6 +12,7 @@ import {
 } from "react-icons/fa";
 import SearchBar from "./searchbar";
 import BookingModal from "./book-modal";
+import { usePathname } from "next/navigation";
 
 const links = [
   { href: "/", label: "Home" },
@@ -27,22 +28,34 @@ export function Navbar() {
   const [visible, setVisible] = useState(true);
   const [lastScroll, setLastScroll] = useState(0);
   const [isModalOpen, setIsModalOpen] = useState(false);
-
+  const pathname = usePathname();
   useEffect(() => {
     const handleScroll = () => {
       const currentScroll = window.scrollY;
-      if (currentScroll > lastScroll && currentScroll > 50) {
-        setVisible(false);
-      } else {
-        setVisible(true);
+
+      // Get the section you want to block navbar pop-up
+      const blockedSection = document.getElementById("no-navbar-toggle");
+      const sectionTop = blockedSection?.offsetTop || 0;
+      const sectionBottom = sectionTop + (blockedSection?.offsetHeight || 0);
+
+      const isInBlockedSection =
+        currentScroll >= sectionTop && currentScroll <= sectionBottom;
+
+      if (!isInBlockedSection) {
+        // Normal scroll logic outside blocked section
+        if (currentScroll > lastScroll && currentScroll > 50) {
+          setVisible(false);
+        } else {
+          setVisible(true);
+        }
       }
+
       setLastScroll(currentScroll);
     };
 
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, [lastScroll]);
-
   return (
     <header
       className={`fixed top-0 left-0 w-full z-50 transition-transform duration-300 ${
@@ -132,15 +145,25 @@ export function Navbar() {
           <div className="flex items-center justify-center gap-8 h-14 md:h-16]">
             {/* Desktop Nav */}
             <nav className="hidden md:flex items-center gap-8">
-              {links.map((l) => (
-                <Link
-                  key={l.label}
-                  href={l.href}
-                  className="text-sm text-white hover:text-gray-200 transition-colors"
-                >
-                  {l.label}
-                </Link>
-              ))}
+              {links.map((l) => {
+                const isActive = pathname === l.href;
+                return (
+                  <Link
+                    key={l.label}
+                    href={l.href}
+                    className={`
+              relative text-sm text-white transition-colors
+              hover:text-[#8bbedc]
+              after:absolute after:-bottom-1 after:left-0 after:h-[2px] 
+              after:bg-[#a5cee7] after:transition-all after:duration-300
+              ${isActive ? "after:w-full" : "after:w-0"}
+              hover:after:w-full
+            `}
+                  >
+                    {l.label}
+                  </Link>
+                );
+              })}
             </nav>
 
             {/* Book a Service Button - Hidden on Tablets */}

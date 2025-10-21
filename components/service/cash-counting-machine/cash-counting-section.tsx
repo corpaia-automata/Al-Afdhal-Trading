@@ -10,9 +10,9 @@ export default function TrustServicesSectionCashMachine() {
           <div className="space-y-2">
             <div className="mb-4 w-full h-[400px] lg:h-[460px]">
               <img
-                src="/images/cash-machine-repair.png" // replace with your cash counting machine image
+                src="/images/money-counter.png" // replace with your cash counting machine image
                 alt="Cash Counting Machine Repair Service"
-                className="w-full h-full object-cover rounded-lg"
+                className="w-full h-full object-fill rounded-lg"
               />
             </div>
           </div>
@@ -81,14 +81,22 @@ export default function TrustServicesSectionCashMachine() {
 
             {/* Call to Action Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
-              <Button className="bg-red-600 hover:bg-red-700 text-white px-8 py-2 rounded-md transition-colors">
-                <Phone className="w-4 h-4 mr-2" />
-                Call Us
-              </Button>
-              <Button className="bg-green-600 hover:bg-green-700 text-white px-8 py-2 rounded-md transition-colors">
-                <MessageCircle className="w-4 h-4 mr-2" />
-                WhatsApp
-              </Button>
+              <a href="tel:+97450164440">
+                <Button className="bg-red-600 hover:bg-red-700 text-white px-8 py-2 rounded-md transition-colors">
+                  <Phone className="w-4 h-4 mr-2" />
+                  Call Us
+                </Button>
+              </a>
+              <a
+                href="https://wa.me/97450164440"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Button className="bg-green-600 hover:bg-green-700 text-white px-8 py-2 rounded-md transition-colors">
+                  <MessageCircle className="w-4 h-4 mr-2" />
+                  WhatsApp
+                </Button>
+              </a>
             </div>
           </div>
         </div>
