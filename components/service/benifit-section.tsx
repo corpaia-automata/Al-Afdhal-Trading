@@ -1,10 +1,11 @@
 "use client";
 
 import React from "react";
+import FreeConsultationForm from "../benefit-form";
 
 export default function ServiceBenefitSection() {
   return (
-    <section className="py-16 bg-gray-50">
+    <section className="py-16 bg-gray-50 mb-22">
       <div className="container mx-auto px-4 max-w-7xl">
         <div className="flex flex-col lg:flex-row lg:gap-16 items-stretch">
           {/* Left Side - Benefits */}
@@ -47,59 +48,7 @@ export default function ServiceBenefitSection() {
           </div>
 
           {/* Right Side - Form */}
-          <div className="flex-1 bg-white shadow-xl rounded-2xl p-8 sm:p-10 flex flex-col justify-center mt-10 lg:mt-0">
-            <h3 className="text-3xl sm:text-4xl font-bold mb-6 text-center text-gray-900">
-              Get Your Free Consultation
-            </h3>
-            <form className="space-y-4 sm:space-y-6">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <input
-                  type="text"
-                  placeholder="Full Name"
-                  className="border border-gray-300 rounded-lg px-4 py-3 w-full focus:ring-2 focus:ring-blue-500 focus:outline-none transition text-gray-700 text-base"
-                />
-                <input
-                  type="email"
-                  placeholder="Email Address"
-                  className="border border-gray-300 rounded-lg px-4 py-3 w-full focus:ring-2 focus:ring-blue-500 focus:outline-none transition text-gray-700 text-base"
-                />
-              </div>
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <input
-                  type="text"
-                  placeholder="Phone Number"
-                  className="border border-gray-300 rounded-lg px-4 py-3 w-full focus:ring-2 focus:ring-blue-500 focus:outline-none transition text-gray-700 text-base"
-                />
-                <input
-                  type="text"
-                  placeholder="Company Name"
-                  className="border border-gray-300 rounded-lg px-4 py-3 w-full focus:ring-2 focus:ring-blue-500 focus:outline-none transition text-gray-700 text-base"
-                />
-              </div>
-
-              {/* NEW FIELD 1 */}
-              <input
-                type="text"
-                placeholder="Service Type"
-                className="border border-gray-300 rounded-lg px-4 py-3 w-full focus:ring-2 focus:ring-blue-500 focus:outline-none transition text-gray-700 text-base"
-              />
-
-              {/* NEW FIELD 2 */}
-              <textarea
-                placeholder="Your Message"
-                rows={4}
-                className="border border-gray-300 rounded-lg px-4 py-3 w-full focus:ring-2 focus:ring-blue-500 focus:outline-none transition text-gray-700 text-base"
-              />
-
-              <button
-                type="submit"
-                className="w-full bg-[#1774b3] hover:bg-[#105c8f] text-white font-semibold py-3 sm:py-4 rounded-lg transition text-lg"
-              >
-                Get Consultation
-              </button>
-            </form>
-          </div>
+          <FreeConsultationForm />
         </div>
       </div>
     </section>

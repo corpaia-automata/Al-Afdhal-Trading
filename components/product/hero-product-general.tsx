@@ -16,7 +16,7 @@ export default function ProductsHero() {
           initial={{ opacity: 0, x: -40 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.7, ease: "easeOut" }}
-          className="flex-1 text-center lg:text-left"
+          className="flex-1 text-center lg:text-left lg:px-4"
         >
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mb-6 tracking-tight">
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-white to-blue-100 drop-shadow-lg">
@@ -55,7 +55,7 @@ export default function ProductsHero() {
           initial={{ opacity: 0, x: 40 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.7, ease: "easeOut", delay: 0.2 }}
-          className="flex-1 flex justify-center lg:justify-end relative w-full"
+          className="flex-1 flex justify-center lg:justify-end lg:px-10 relative w-full"
         >
           <motion.img
             src="/images/all-products3.webp"

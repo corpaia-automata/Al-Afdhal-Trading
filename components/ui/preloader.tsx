@@ -1,23 +1,36 @@
 "use client";
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { DotLottieReact } from "@lottiefiles/dotlottie-react";
 
-interface PreloaderProps {
-  isLoading: boolean;
-}
+const Preloader: React.FC = () => {
+  const [showPreloader, setShowPreloader] = useState(false);
 
-const Preloader: React.FC<PreloaderProps> = ({ isLoading }) => {
+  useEffect(() => {
+    // Check if preloader has already been shown in this session
+    const hasLoaded = sessionStorage.getItem("preloaderShown");
+
+    if (!hasLoaded) {
+      setShowPreloader(true);
+
+      const timer = setTimeout(() => {
+        setShowPreloader(false);
+        sessionStorage.setItem("preloaderShown", "true");
+      }, 2500); // duration of your Lottie animation
+
+      return () => clearTimeout(timer);
+    }
+  }, []);
+
   return (
     <AnimatePresence>
-      {isLoading && (
+      {showPreloader && (
         <motion.div
           initial={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.4 }}
           className="fixed inset-0 z-50 bg-white flex items-center justify-center"
         >
-          {/* Lottie animation */}
           <motion.div
             initial={{ scale: 0.9, opacity: 0.8 }}
             animate={{ scale: 1, opacity: 1 }}

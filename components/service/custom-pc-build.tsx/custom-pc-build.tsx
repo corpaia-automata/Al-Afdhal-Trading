@@ -28,6 +28,7 @@ import GoogleReview from "@/components/about/google-review";
 import { AwardsSection } from "@/components/product/laptop/award-section";
 import ServiceBenefitSection from "../benifit-section";
 import { BenefitsSection } from "@/components/product/benefit-section";
+import ConsultationForm from "@/components/service-form";
 
 export default function CustomPCService() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -54,37 +55,7 @@ export default function CustomPCService() {
             </div>
 
             {/* Right Column */}
-            <div className="bg-white rounded-xl p-8 md:p-4 shadow-xl max-w-md mx-auto md:mx-20">
-              <h3 className="text-2xl font-bold text-gray-900 text-center md:text-center">
-                Request a Free Consultation
-              </h3>
-              <p className="text-gray-600 mb-6 text-center md:text-center text-sm">
-                Share your requirements and our specialists will provide the
-                best solution for your needs.
-              </p>
-              <form className="space-y-4">
-                <Input
-                  placeholder="Your Name"
-                  className="w-full border border-gray-300 text-gray-900 placeholder-gray-400 rounded-md px-4 py-3 focus:ring-2 focus:ring-[#1774b3] focus:border-transparent transition"
-                />
-                <Input
-                  placeholder="Email Address"
-                  type="email"
-                  className="w-full border border-gray-300 text-gray-900 placeholder-gray-400 rounded-md px-4 py-3 focus:ring-2 focus:ring-[#1774b3] focus:border-transparent transition"
-                />
-                <Input
-                  placeholder="Phone Number"
-                  className="w-full border border-gray-300 text-gray-900 placeholder-gray-400 rounded-md px-4 py-3 focus:ring-2 focus:ring-[#1774b3] focus:border-transparent transition"
-                />
-                <textarea
-                  placeholder="Message / Requirements"
-                  className="w-full border border-gray-300 text-gray-900 placeholder-gray-400 rounded-md px-4 py-3 focus:ring-2 focus:ring-[#1774b3] focus:border-transparent transition resize-none h-24"
-                />
-                <Button className="w-full bg-[#1774b3] text-white font-semibold rounded-md py-3 hover:bg-[#135d91] transition">
-                  Submit Request
-                </Button>
-              </form>
-            </div>
+         <ConsultationForm />
           </div>
         </div>
       </section>
@@ -106,9 +77,9 @@ export default function CustomPCService() {
       {/* Testimonials Section */}
 
       {/* Benefits Section */}
-      <ServiceBenefitSection />
 
       <IndustriesGrid />
+      <ServiceBenefitSection />
       <CTASection />
       <GoogleReview />
       <FAQSectionAlAfdhal />
