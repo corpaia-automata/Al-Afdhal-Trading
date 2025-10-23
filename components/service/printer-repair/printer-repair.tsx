@@ -75,11 +75,11 @@ export default function PrinterRepairService() {
       {/* FAQ Section */}
       <FAQSectionPrinter />
 
+      <IndustriesGrid />
       {/* Testimonials Section */}
       <GoogleReview />
       {/* Benefits Section */}
 
-      <IndustriesGrid />
       <ServiceBenefitSection />
       <CTASection />
       <FAQSectionAlAfdhal />
