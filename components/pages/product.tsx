@@ -542,7 +542,7 @@ export default function ProductPage() {
       name: "Logitech MK235 Wireless Combo",
       category: "IT Accessories",
       subcategory: "Keyboard",
-      slug: "keyboard",
+      slug: "keyboard-mice",
       image: "/products/keyboard-1.webp",
     },
     {
@@ -550,7 +550,7 @@ export default function ProductPage() {
       name: "Logitech MK120 Keyboard & Mouse",
       category: "IT Accessories",
       subcategory: "Keyboard",
-      slug: "keyboard",
+      slug: "keyboard-mice",
       image: "/products/keyboard-2.webp",
     },
     {
@@ -558,7 +558,7 @@ export default function ProductPage() {
       name: "Logitech K120 Wired Keyboard",
       category: "IT Accessories",
       subcategory: "Keyboard",
-      slug: "keyboard",
+      slug: "keyboard-mice",
       image: "/products/keyboard-3.webp",
     },
     {
@@ -604,7 +604,7 @@ export default function ProductPage() {
       subcategory: "Desktop PC",
       slug: "computer",
 
-      image: "/products/monitor-1.webp",
+      image: "/products/monitor-1.avif",
     },
     {
       id: 73,
@@ -613,7 +613,7 @@ export default function ProductPage() {
       subcategory: "Desktop PC",
       slug: "computer",
 
-      image: "/products/desktop-2.webp",
+      image: "/products/desktop-1.avif",
     },
     {
       id: 74,
@@ -622,16 +622,16 @@ export default function ProductPage() {
       subcategory: "Workstation PC",
       slug: "computer",
 
-      image: "/products/desktop-3.webp",
+      image: "/products/desktop-2.avif",
     },
     {
       id: 75,
-      name: "Lenovo ThinkCentre Neo 50t Desktop",
+      name: "Lenovo A100 All in one Intel® N100 23.8",
       category: "Computers",
       subcategory: "Desktop PC",
       slug: "computer",
 
-      image: "/products/desktop-1.jpg",
+      image: "/products/desktop-3.jpg",
     },
     {
       id: 76,
@@ -673,7 +673,7 @@ export default function ProductPage() {
       name: "Samsung 8GB DDR4 3200MHz",
       category: "IT Accessories",
       subcategory: "RAM",
-      slug: "ram",
+      slug: "hard-disk",
       image: "/products/harddisk-4.jpg",
     },
     {
@@ -681,7 +681,7 @@ export default function ProductPage() {
       name: "Samsung 16GB DDR4 3200MHz",
       category: "IT Accessories",
       subcategory: "RAM",
-      slug: "ram",
+      slug: "hard-disk",
       image: "/products/harddisk-5.webp",
     },
     {
@@ -689,7 +689,7 @@ export default function ProductPage() {
       name: "Crucial 8GB DDR4 2666MHz",
       category: "IT Accessories",
       subcategory: "RAM",
-      slug: "ram",
+      slug: "hard-disk",
       image: "/products/harddisk-6.png",
     },
     {
@@ -697,7 +697,7 @@ export default function ProductPage() {
       name: "Crucial 16GB DDR4 3200MHz",
       category: "IT Accessories",
       subcategory: "RAM",
-      slug: "ram",
+      slug: "hard-disk",
       image: "/products/harddisk-7.webp",
     },
     {
@@ -705,7 +705,7 @@ export default function ProductPage() {
       name: "NVIDIA GeForce RTX 4060 Ti 8GB",
       category: "IT Accessories",
       subcategory: "Graphics Card",
-      slug: "graphics-card",
+      slug: "hard-disk",
       image: "/products/harddisk-8.webp",
     },
     {
@@ -713,7 +713,7 @@ export default function ProductPage() {
       name: "NVIDIA GeForce RTX 4070 Super 12GB",
       category: "IT Accessories",
       subcategory: "Graphics Card",
-      slug: "graphics-card",
+      slug: "hard-disk",
       image: "/products/harddisk-9.jpg",
     },
     {
@@ -721,7 +721,7 @@ export default function ProductPage() {
       name: "AMD Radeon RX 7700 XT 12GB",
       category: "IT Accessories",
       subcategory: "Graphics Card",
-      slug: "graphics-card",
+      slug: "hard-disk",
       image: "/products/harddisk-10.webp",
     },
 
