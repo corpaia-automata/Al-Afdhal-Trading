@@ -945,6 +945,64 @@ export default function ProductPage() {
       slug: "laptop",
       image: "/products/barcode-scanner-6.jpg",
     },
+
+    {
+      id: 114,
+      name: "ASTA COMPATIBLE TONER CF217A 17A",
+      category: "Toners & Ink",
+      subcategory: "Asta",
+      slug: "toners-inks",
+      image: "/products/asta-toner-1.jpg",
+    },
+
+    {
+      id: 115,
+      name: "ASTA COMPATIBLE TONER CE285A 85A",
+      category: "Toners & Ink",
+      subcategory: "Asta",
+      slug: "toners-inks",
+      image: "/products/asta-toner-2.webp",
+    },
+    {
+      id: 116,
+      name: "ASTA COMPATIBLE TONER CF287A 87A",
+      category: "Toners & Ink",
+      subcategory: "Asta",
+      slug: "toners-inks",
+      image: "/products/asta-toner-2.webp",
+    },
+    {
+      id: 117,
+      name: "ASTA COMPATIBLE TONER W2070A-1-2-3 – 117A",
+      category: "Toners & Ink",
+      subcategory: "Asta",
+      slug: "toners-inks",
+      image: "/products/asta-toner-2.webp",
+    },
+    {
+      id: 118,
+      name: "ASTA COMPATIBLE TONER W1500A 150A",
+      category: "Toners & Ink",
+      subcategory: "Asta",
+      slug: "toners-inks",
+      image: "/products/asta-toner-2.webp",
+    },
+    {
+      id: 119,
+      name: "ASTA COMPATIBLE TONER CF230A 30A",
+      category: "Toners & Ink",
+      subcategory: "Asta",
+      slug: "toners-inks",
+      image: "/products/asta-toner-2.webp",
+    },
+    {
+      id: 120,
+      name: "ASTA COMPATIBLE TONER CF230A 30A",
+      category: "Toners & Ink",
+      subcategory: "Asta",
+      slug: "toners-inks",
+      image: "/products/asta-toner-2.webp",
+    },
   ];
 
   const subcategories = {
