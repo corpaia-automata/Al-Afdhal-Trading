@@ -124,7 +124,7 @@ export default function ServicesSection() {
 
       {/* Tabs */}
       <div
-        className="flex overflow-x-auto sm:overflow-x-auto md:overflow-visible gap-3 sm:gap-4 mb-12 px-2 md:px-22"
+        className="flex overflow-x-auto sm:overflow-x-auto md:overflow-visible gap-3 sm:gap-4 mb-12 px-2 md:px-8"
         style={{ scrollbarWidth: "none", msOverflowStyle: "none" }} // hide scrollbar for Firefox & IE
       >
         <style jsx>{`
@@ -177,25 +177,20 @@ export default function ServicesSection() {
             {active.description}
           </p>
 
-          <div className="flex gap-4 mb-8">
+          <div className="flex flex-col sm:flex-row gap-4 mb-8">
             <Link
               href={`/services/${active.slug}`}
-              className="bg-[#167DB8] text-white px-6 py-2 rounded-md hover:bg-[#287eac] text-lg transition-colors font-semibold  duration-300 shadow-lg 
-        sm:px-4 sm:py-2 sm:text-sm md:px-4 md:py-2 md:text-lg"
+              className="bg-[#167DB8] text-white px-6 py-2 rounded-md hover:bg-[#287eac] text-lg transition-colors font-semibold duration-300 shadow-lg sm:px-4 sm:py-2 sm:text-sm md:px-4 md:py-2 md:text-lg text-center"
             >
               Know more
             </Link>
 
-            <div className="flex gap-4">
-              <a
-                href="tel:+974 5016 4440" // replace with your actual number
-                className="bg-red-600 text-white w-full xs:w-32 h-11 rounded-md  hover:bg-red-700 flex items-center justify-center font-semibold text-lg 
-        transition-colors duration-300 shadow-lg 
-        sm:px-4 sm:py-2 sm:text-sm md:px-8 md:py-6 md:text-lg"
-              >
-                Call Us
-              </a>
-            </div>
+            <a
+              href="tel:+97450164440"
+              className="bg-red-600 text-white rounded-md hover:bg-red-700 flex items-center justify-center font-semibold text-lg transition-colors duration-300 shadow-lg px-6 py-2 sm:px-4 sm:py-2 sm:text-sm md:px-6 md:py-2 md:text-lg text-center"
+            >
+              Call Us
+            </a>
           </div>
 
           {/* Benefits Table */}

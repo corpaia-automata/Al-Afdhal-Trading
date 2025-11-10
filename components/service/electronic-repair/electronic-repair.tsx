@@ -24,7 +24,7 @@ export default function ElectronicsRepairService() {
   return (
     <div className="min-h-screen bg-background">
       {/* Hero Section */}
-      <section className="bg-[#1774b3] text-white py-32 md:py-60">
+      <section className="bg-[#1774b3] text-white py-32 md:pl-22 md:py-40">
         <div className="container mx-auto px-6 md:px-12">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             {/* Left Column */}
@@ -47,7 +47,8 @@ export default function ElectronicsRepairService() {
             </div>
 
             {/* Right Column */}
-               <ConsultationForm />
+
+            <ConsultationForm />
           </div>
         </div>
       </section>
@@ -65,7 +66,7 @@ export default function ElectronicsRepairService() {
       {/* Testimonials Section */}
       {/* Benefits Section */}
       <IndustriesGrid />
-      <ServiceBenefitSection/>
+      <ServiceBenefitSection />
       <CTASection />
       <GoogleReview />
       <FAQSectionAlAfdhal />

@@ -21,12 +21,13 @@ export default function ConsultationForm() {
     e.preventDefault();
 
     try {
-      const res = await fetch("/api/sendquote", {
+      const res = await fetch("/api/sendForm", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...formData,
-          subject: "Free Consultation Request", // optional custom field for clarity
+          subject: "Free Consultation Request",
+          source: "Service Page",
         }),
       });
 
@@ -39,7 +40,6 @@ export default function ConsultationForm() {
           email: "",
           phone: "",
           message: "",
-
         });
       } else {
         toast.error(` Failed to send message: ${data.error}`);
@@ -53,7 +53,7 @@ export default function ConsultationForm() {
   };
 
   return (
-    <div className="bg-white rounded-xl p-8 md:p-4 shadow-xl max-w-md mx-auto md:mx-20 order-2 lg:order-2">
+    <div className="bg-white rounded-xl p-8 md:p-4 shadow-xl max-w-md mx-auto md:mx-24 order-2 lg:order-2">
       <h3 className="text-2xl font-bold text-gray-900 text-left">
         Request a Free Consultation
       </h3>
