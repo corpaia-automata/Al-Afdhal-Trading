@@ -80,6 +80,12 @@ const data = [
     category: "product",
     slug: "money-counter",
   },
+  {
+    id: 16,
+    name: "Keyboard & Mouse",
+    category: "product",
+    slug: "keyboard-mice",
+  },
 ];
 
 export default function SearchBar() {

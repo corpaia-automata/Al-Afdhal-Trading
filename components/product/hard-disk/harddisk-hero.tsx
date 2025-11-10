@@ -72,7 +72,7 @@ export function HeaderHardDisk() {
               </div>
 
               <div className="flex items-center gap-2 justify-center">
-                <HeadphonesIcon className="w-10 h-10 text-[#167cb8]" />
+                <HeadphonesIcon className="w-10 h-10 text-[#fbfeff]" />
                 <span>Reliable Support</span>
               </div>
 
