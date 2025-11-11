@@ -3,39 +3,51 @@ module.exports = {
   siteUrl: 'https://alafdhal.qa',
   generateRobotsTxt: true,
   outDir: './public',
-  sitemapSize: 7000,
+  sitemapSize: 50000,
+  generateIndexSitemap: false,
+  exclude: ['/404', '/500'],
 
-  // Manual static routes (since next-sitemap can't read Next.js 15 app builds)
-  additionalPaths: async (config) => [
-    await config.transform(config, '/'),
-    await config.transform(config, '/about'),
-    await config.transform(config, '/contact'),
-    await config.transform(config, '/help'),
-    await config.transform(config, '/home'),
-    await config.transform(config, '/terms'),
+  additionalPaths: async (config) => {
+    const orderedPaths = [
+      // --- Static pages ---
+      '/',
+      '/about',
+      '/home',
+      '/products',
+      '/services',
+      '/contact',
+      '/help',
+      '/terms',
 
-    // Products
-    await config.transform(config, '/products'),
-    await config.transform(config, '/products/computer'),
-    await config.transform(config, '/products/computer-accessories'),
-    await config.transform(config, '/products/hard-disk'),
-    await config.transform(config, '/products/keyboard-mice'),
-    await config.transform(config, '/products/laptop'),
-    await config.transform(config, '/products/money-counter'),
-    await config.transform(config, '/products/photocopier'),
-    await config.transform(config, '/products/printer'),
-    await config.transform(config, '/products/routers-switches'),
-    await config.transform(config, '/products/scanners'),
-    await config.transform(config, '/products/toners-inks'),
+      // --- Product pages ---
+      '/products/computer',
+      '/products/computer-accessories',
+      '/products/hard-disk',
+      '/products/keyboard-mice',
+      '/products/laptop',
+      '/products/money-counter',
+      '/products/photocopier',
+      '/products/printer',
+      '/products/routers-switches',
+      '/products/scanners',
+      '/products/toners-inks',
 
-    // Services
-    await config.transform(config, '/services'),
-    await config.transform(config, '/services/cash-counting-machine'),
-    await config.transform(config, '/services/computer-repair'),
-    await config.transform(config, '/services/custom-pc-build'),
-    await config.transform(config, '/services/electronic-repair'),
-    await config.transform(config, '/services/laptop'),
-    await config.transform(config, '/services/photocopier-rental'),
-    await config.transform(config, '/services/printer-repair'),
-  ],
+      // --- Service pages ---
+      '/services/cash-counting-machine',
+      '/services/computer-repair',
+      '/services/custom-pc-build',
+      '/services/electronic-repair',
+      '/services/laptop',
+      '/services/photocopier-rental',
+      '/services/printer-repair',
+    ];
+
+    // Force sequential resolution — guarantees order
+    const results = [];
+    for (const path of orderedPaths) {
+      const res = await config.transform(config, path);
+      results.push(res);
+    }
+    return results;
+  },
 };

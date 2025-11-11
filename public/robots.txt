@@ -1,9 +1,30 @@
-# *
+# robots.txt for https://www.alafdhal.com/
+
+# Allow all search and AI crawlers
 User-agent: *
 Allow: /
 
-# Host
-Host: https://alafdhal.qa
 
-# Sitemaps
-Sitemap: https://alafdhal.qa/sitemap.xml
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemap for search engines
+Sitemap: https://www.alafdhal.com/sitemap.xml
