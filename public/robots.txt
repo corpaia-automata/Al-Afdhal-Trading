@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://alafdhal.qa
+
+# Sitemaps
+Sitemap: https://alafdhal.qa/sitemap.xml
