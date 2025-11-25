@@ -13,14 +13,22 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import ScrollToTop from "@/lib/scrolltotop";
 
-export const metadata: Metadata = {
-  title: "Al Afdhal",
-  description: "Wholesale IT Products & Repair Services",
-  generator: "v0.app",
-  icons: {
-    icon: "/favicon.jpg",
+
+export const metadata = {
+  metadataBase: new URL("https://www.alafdhal.qa"),
+  charset: "UTF-8",
+  viewport: "width=device-width, initial-scale=1",
+  robots: "index, follow, max-image-preview:large",
+  openGraph: {
+    locale: "en_US",
+    siteName: "Al Afdhal",
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: "@alafdhal",
   },
 };
+
 
 export default function RootLayout({
   children,

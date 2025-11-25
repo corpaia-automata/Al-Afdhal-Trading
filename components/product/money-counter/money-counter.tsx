@@ -14,6 +14,21 @@ import MoneyCounterMainContent from "./money-counter-main";
 import { HeaderMoneyCounter } from "./money-counter-hero";
 import GoogleReview from "@/components/about/google-review";
 import ClientLogoSection from "@/components/client-logo";
+import { seo } from "@/lib/seo";
+
+export const metadata = seo({
+  title: "#1 Expert Cash Counting Support & Supply | Cash Counting Machine Supplier in Doha, Qatar",
+  description:
+    "Money counting machines with wholesale pricing in Doha, Qatar. Bulk and retail orders accepted with doorstep delivery and complete maintenance support. Contact us for a quote.",
+  url: "https://www.alafdhal.qa/products/money-counter",
+  type: "product",
+  ogTitle:
+    "Trusted Money Counting Machine Supply | Cash Counting Machine Supplier in Doha,Qatar",
+  ogDescription:
+    "Reliable money counting machines for businesses in Doha,Qatar. Wholesale pricing, bulk & small orders, doorstep service, and full maintenance support. Contact us for pricing.",
+  image: "/images/money-counter.jpg"
+});
+
 
 export default function MoneyCounterRentalPage() {
   const features = [
