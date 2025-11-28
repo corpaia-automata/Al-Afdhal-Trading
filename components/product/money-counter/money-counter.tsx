@@ -1,5 +1,6 @@
 "use client";
 import React from "react";
+import Image from "next/image";
 import { HeaderLaptop } from "../laptop/laptop-hero";
 import { Check } from "lucide-react";
 
@@ -51,9 +52,11 @@ export default function MoneyCounterRentalPage() {
           {/* Image & Features */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div className="flex justify-center lg:justify-start">
-              <img
+              <Image
                 src="/images/money-counter.png"
                 alt="Money Counter Machines"
+                width={448}
+                height={340}
                 className="w-full h-[340px] max-w-md object-fill rounded-lg shadow-lg"
               />
             </div>

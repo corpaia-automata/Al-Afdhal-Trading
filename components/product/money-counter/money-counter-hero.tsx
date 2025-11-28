@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -44,9 +45,11 @@ export function HeaderMoneyCounter() {
             {/* Product Image with Badges */}
             <div className="flex justify-center ">
               <div className="relative">
-                <img
+                <Image
                   src="/images/money-counter.png"
                   alt="Money Counter Machine"
+                  width={320}
+                  height={256}
                   className="w-80 h-64 object-cover drop-shadow-2xl rounded-lg"
                 />
 
