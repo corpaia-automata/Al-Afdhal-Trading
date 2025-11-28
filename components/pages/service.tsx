@@ -14,7 +14,6 @@ import {
   Wallet,
   Cog,
 } from "lucide-react";
-
 import { FaStar } from "react-icons/fa";
 import LogoLoop from "../logoLoop";
 import LogoSection from "../home/logo-section";

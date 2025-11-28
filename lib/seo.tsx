@@ -1,29 +1,51 @@
-export function seo({
+export function generateSEO({
   title,
   description,
   url,
   type = "website",
-  image,
-  ogTitle,
-  ogDescription
+  image = "",
+  siteName = "Al Afdhal",
+  twitterHandle = "@alafdhal",
+  locale = "en_US",
 }) {
   return {
     title,
     description,
+
+    robots: {
+      index: true,
+      follow: true,
+    },
+
     alternates: {
       canonical: url,
     },
+
     openGraph: {
-      title: ogTitle || title,
-      description: ogDescription || description,
+      title,
+      description,
       url,
       type,
-      images: image ? [{ url: image }] : [],
+      locale,
+      siteName,
+      images: image
+        ? [
+            {
+              url: image,
+              width: 1200,
+              height: 630,
+              alt: title,
+            },
+          ]
+        : [],
     },
+
     twitter: {
-      title: ogTitle || title,
-      description: ogDescription || description,
+      card: "summary_large_image",
+      title,
+      description,
       images: image ? [image] : [],
-    }
+      site: twitterHandle,
+    },
   };
 }
