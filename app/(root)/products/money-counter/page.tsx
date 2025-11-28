@@ -28,7 +28,7 @@ export const metadata = {
     ],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "money-counter-image",
     title: "Trusted Money Counting Machine Supply | Cash Counting Machine Supplier in Doha, Qatar",
     description: "Reliable money counting machines for businesses in Doha, Qatar.",
     images: ["/images/money-counter.png"],
