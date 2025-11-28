@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
 import { Analytics } from "@vercel/analytics/next";
@@ -14,10 +14,8 @@ import { Footer } from "@/components/footer";
 import ScrollToTop from "@/lib/scrolltotop";
 
 
-export const metadata = {
+export const metadata: Metadata = {
   metadataBase: new URL("https://www.alafdhal.qa"),
-  charset: "UTF-8",
-  viewport: "width=device-width, initial-scale=1",
   robots: "index, follow, max-image-preview:large",
   openGraph: {
     locale: "en_US",
@@ -27,6 +25,11 @@ export const metadata = {
     card: "summary_large_image",
     site: "@alafdhal",
   },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
 };
 
 

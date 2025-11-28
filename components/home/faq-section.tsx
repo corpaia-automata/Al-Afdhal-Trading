@@ -8,33 +8,114 @@ import toast from "react-hot-toast";
 export default function FAQSection() {
   const faqs = [
     {
-      q: "How does this service work?",
-      a: "We provide quick diagnosis and repair for IT products.",
+      q: "What services does Al Afdhal provide?",
+      a: (
+        <>
+          Al Afdhal offers professional IT repair services (computers, printers, 
+          photocopiers, electronics, cash counting machines) and provides IT product 
+          wholesale and retail supply across Qatar. You can explore all services on our{" "}
+          <a
+            href="/services"
+            className="text-blue-500 underline"
+          >
+            Services Page
+          </a>.
+        </>
+      ),
     },
     {
-      q: "Do you offer warranties?",
-      a: "Yes, we provide warranty support on eligible products.",
+      q: "Do you offer doorstep repair services?",
+      a: "Yes. Our skilled technicians provide on-site diagnostics and repair services for all our services",
     },
     {
-      q: "Can I request bulk orders?",
+      q: "Can I request bulk orders for IT products?",
       a: "Absolutely, we specialize in wholesale and retail supplies.",
     },
     {
-      q: "Where are you located?",
-      a: "We are located in Doha, Qatar with delivery support.",
+      q: "Can I request bulk orders for IT products?",
+      a: (
+        <>
+          Absolutely. We specialize in wholesale IT product supply, including printers,
+          laptops, toners, routers, and business equipment. Visit our{" "}
+          <a
+            href="https://www.alafdhal.qa/products"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue-500 underline"
+          >
+            Wholesale Products Page
+          </a>{" "}
+          to submit bulk order requests.
+        </>
+      ),
+    },    
+    {
+      q: "Do your products come with installation and support?",
+      a: "Yes. All IT products purchased from Al Afdhal include free installation, setup, and after-sales support. You can learn more on our Product Support page",
     },
     {
-      q: "What payment methods do you accept?",
-      a: "We accept major credit cards, bank transfers, and secure online payments.",
+      q: "Do you provide warranties for repairs and products?",
+      a: "Yes. All repairs come with a service warranty, and all products include brand/manufacturer warranty",
     },
     {
-      q: "Do you provide on-site support?",
-      a: "Yes, we offer on-site diagnosis and repair for eligible requests.",
-    },
-    {
-      q: "How long does a typical repair take?",
-      a: "Most repairs are completed within 24–48 hours, depending on the issue and parts availability.",
-    },
+        q: "What payment methods do you accept?",
+        a: (
+          <>
+            We support multiple secure payment options, including cash, card payments,
+            bank transfers, and online payment methods depending on the service or product.
+            For detailed information, please review our{" "}
+            <a
+              href="https://www.alafdhal.qa/products"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-500 underline"
+            >
+              terms and conditions page
+            </a>.
+          </>
+        ),
+      },
+      {
+        q: "How long does a typical repair take?",
+        a: "Most repairs are completed within 24 hours, depending on the issue. Complex repairs may need additional testing time. ",
+      },      
+      {
+        q: "Can I bring my device to your service center?",
+        a: (
+          <>
+            Yes, you can bring your device directly to our store. Here is the{" "}
+            <a
+              href="https://www.alafdhal.qa/contact" // <-- replace with your real location URL
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-500 underline"
+            >
+              store location
+            </a>.
+          </>
+        ),
+      },
+      {
+        q: "How does your repair process work?",
+        a: "Most repairs are completed within 24 hours, depending on the issue. Complex repairs may need additional testing time. ",
+      }, 
+      {
+        q: "How does your repair process work?",
+        a: (
+          <>
+            Our repair process is straightforward and transparent:
+            <ul className="list-disc ml-5 mt-2 space-y-1">
+              <li>Book a service online or by phone</li>
+              <li>Technician visit or store drop-off</li>
+              <li>Diagnosis & cost confirmation</li>
+              <li>Repair</li>
+              <li>Quality check</li>
+              <li>Delivery or pickup</li>
+            </ul>
+          </>
+        ),
+      }      
+            
   ];
 
   const [openIndex, setOpenIndex] = useState<number | null>(null);

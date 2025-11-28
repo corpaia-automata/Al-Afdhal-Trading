@@ -65,7 +65,7 @@ export default function ProductSection() {
         transition={{ duration: 0.6 }}
         viewport={{ once: true, amount: 0.5 }}
       >
-        Wholesale & Retail IT Products
+        Trusted IT Wholesale/Retail Supplier in Qatar
       </motion.h2>
 
       <motion.p
@@ -75,7 +75,7 @@ export default function ProductSection() {
         transition={{ duration: 0.6, delay: 0.2 }}
         viewport={{ once: true, amount: 0.5 }}
       >
-      As a leading supplier in Qatar, we provide genuine IT components and accessories to meet all your technology needs. From desktops and laptops to servers, printers, and networking equipment, we deliver trusted brands and reliable products.
+      With over 3 decades of industry experience, Al Afdhal delivers IT wholesale and retail products from leading global brands, backed by a strong commitment to reliability and value. We supply high-quality IT products in both wholesale and retail volumes. With doorstep delivery, free installation, transparent pricing, and dedicated after-sales support, we make it easy for businesses to get the right products without complications.
       </motion.p>
 
       <div className="flex flex-col lg:flex-row gap-6 items-stretch">

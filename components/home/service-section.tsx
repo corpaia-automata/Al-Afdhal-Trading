@@ -115,10 +115,9 @@ export default function ServicesSection() {
     <section className="px-6 sm:px-16 py-20">
       {/* Section Heading */}
       <div className="text-center mb-12">
-        <h2 className="text-5xl sm:text-6xl font-bold mb-6">Our Services</h2>
+        <h2 className="text-5xl sm:text-6xl font-bold mb-6">Our Repair Services</h2>
         <p className="text-gray-600 text-lg sm:text-xl max-w-3xl mx-auto">
-          Professional repair services for all your electronic devices with
-          expert technicians and quality assurance
+        We provide fast and convenient repair services with doorstep support. Our skilled technicians visit your location, inspect your device, and deliver the right solution on the spot. With expertise across all IT products, we ensure reliable repairs, genuine parts, and continuous service support to keep your devices running without interruption.
         </p>
       </div>
 

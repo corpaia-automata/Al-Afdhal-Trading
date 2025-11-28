@@ -40,7 +40,7 @@ export default function AboutSection() {
           viewport={{ once: true, amount: 0.3 }}
         >
           <h2 className="heading-outline text-4xl font-bold mb-4">
-            Over 3 Decades of Trust in IT Products & Repair Services
+            Over 3 Decades of Trust in IT Wholesale/Retail & Repair Services
           </h2>
 
           <style jsx>{`

@@ -12,21 +12,6 @@ import CTASection from "../home/bluecta-section";
 import WhatsAppButton from "../home/whatsapp.btn";
 import { AwardsSection } from "../product/laptop/award-section";
 import Preloader from "../ui/preloader";
-import { seo, seoMetadata } from "@/lib/seo";
-
-
-export const metadata = seo({
-  title:
-    "Al Afdhal | #1 Wholesale IT wholesale/Retail & Repairs in Doha, Qatar",
-  description:
-    "Trusted for 30 years in Doha, Qatar, we provide IT wholesale/Retail and expert doorstep repair services. Skilled and experienced technicians available for all support needs.",
-  url: "https://www.alafdhal.qa",
-  ogTitle:
-    "Al Afdhal | IT wholesale/Retail & Reliable Repair Services in Doha, Qatar",
-  ogDescription:
-    "Find trusted IT wholesale/Retail and professional repair services across Qatar. Enjoy doorstep support, skilled technicians, and 30 years of trust.",
-  image: "/images/bannerP.jpg"
-});
 
 
 

@@ -11,15 +11,10 @@ export default function WhyChoose() {
           Why Choose Al Afdhal
         </p>
         <h3 className="text-2xl md:text-3xl font-bold leading-snug mb-4">
-          Trusted Partner for <br />
-          IT Products & Repairs
+          Trusted Partner for IT Wholesale/Retail & Repair Services
         </h3>
         <p className="text-white/90 text-sm md:text-base mb-6 leading-relaxed">
-          We understand that when your devices stop working, your work stops
-          too. That’s why we provide fast, reliable, and expert repair, rental
-          services, and IT products designed to keep your business moving
-          without delays. With genuine parts, skilled technicians, and trusted
-          delivery, we ensure peace of mind every step of the way.
+        We understand that when your devices stop working, your work stops too. That’s why we provide fast, reliable, and expert repair, rental services, and IT products to keep your business moving without delays. With genuine parts, skilled technicians, and trusted doorstep delivery.
         </p>
         <a
           href="#contact"
@@ -55,32 +50,32 @@ export default function WhyChoose() {
         <div className="flex items-center gap-4 bg-white text-gray-900 rounded-lg px-5 py-4 shadow-md">
           <Wrench className="text-blue-600 w-6 h-6 flex-shrink-0" />
           <span className="text-sm md:text-base font-medium">
-            Expert service team with years of experience
+            Over 3 decades of trusted industry experience
           </span>
         </div>
         <div className="flex items-center gap-4 bg-white text-gray-900 rounded-lg px-5 py-4 shadow-md">
           <Settings className="text-blue-600 w-6 h-6 flex-shrink-0" />
           <span className="text-sm md:text-base font-medium">
-            Hassle-free repair process you can trust
+            Supply of leading global brands in wholesale and retail volumes
           </span>
         </div>
         <div className="flex items-center gap-4 bg-white text-gray-900 rounded-lg px-5 py-4 shadow-md">
           <Headphones className="text-blue-600 w-6 h-6 flex-shrink-0" />
           <span className="text-sm md:text-base font-medium">
-            Professional care for every device
+            Skilled technicians for expert repair support
           </span>
         </div>
         <div className="flex items-center gap-4 bg-white text-gray-900 rounded-lg px-5 py-4 shadow-md">
           <Cpu className="text-blue-600 w-6 h-6 flex-shrink-0" />
           <span className="text-sm md:text-base font-medium">
-            Genuine parts for lasting performance
+            Free installation and on-time doorstep delivery
           </span>
         </div>
 
         <div className="flex items-center gap-4 bg-white text-gray-900 rounded-lg px-5 py-4 shadow-md">
           <Truck className="text-blue-600 w-6 h-6 flex-shrink-0" />
           <span className="text-sm md:text-base font-medium">
-            Timely delivery & doorstep service
+            Transparent pricing with no hidden charges
           </span>
         </div>
       </div>
