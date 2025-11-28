@@ -16,7 +16,7 @@ export const metadata = {
     title: "Trusted Money Counting Machine Supply | Cash Counting Machine Supplier in Doha, Qatar",
     description: "Reliable money counting machines for businesses in Doha, Qatar. Wholesale pricing, bulk & small orders, doorstep service, and full maintenance support.",
     url: "https://www.alafdhal.qa/products/money-counter",
-    type: "product",
+    type: "website",
     siteName: "Al Afdhal",
     images: [
       {
