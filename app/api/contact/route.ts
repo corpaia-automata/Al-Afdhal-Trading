@@ -35,6 +35,12 @@ export async function POST(req: Request) {
 
     // Send the email
     await transporter.sendMail(mailOptions);
+    console.log("Verifying transporter...");
+    await transporter.verify()
+    .then(() => console.log("SMTP Connection OK"))
+    .catch((err) => {
+      console.error("SMTP Verification Failed:", err);
+    });
 
     return NextResponse.json({ success: true });
   } catch (error) {
