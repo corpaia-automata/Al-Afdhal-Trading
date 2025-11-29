@@ -116,14 +116,14 @@ export default function ServicesSection() {
       {/* Section Heading */}
       <div className="text-center mb-12">
         <h2 className="text-5xl sm:text-6xl font-bold mb-6">Our Repair Services</h2>
-        <p className="text-gray-600 text-lg sm:text-xl max-w-3xl mx-auto">
+        <p className="text-gray-600 text-lg sm:text-xl max-w-6xl mx-auto">
         We provide fast and convenient repair services with doorstep support. Our skilled technicians visit your location, inspect your device, and deliver the right solution on the spot. With expertise across all IT products, we ensure reliable repairs, genuine parts, and continuous service support to keep your devices running without interruption.
         </p>
       </div>
 
       {/* Tabs */}
       <div
-        className="flex overflow-x-auto sm:overflow-x-auto md:overflow-visible gap-3 sm:gap-4 mb-12 px-2 md:px-8"
+        className="flex overflow-x-auto sm:overflow-x-auto items-center justify-center md:overflow-visible gap-3 sm:gap-4 mb-12 px-2 md:px-8"
         style={{ scrollbarWidth: "none", msOverflowStyle: "none" }} // hide scrollbar for Firefox & IE
       >
         <style jsx>{`

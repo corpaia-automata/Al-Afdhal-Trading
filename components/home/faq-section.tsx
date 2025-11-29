@@ -57,69 +57,69 @@ export default function FAQSection() {
       q: "Do you provide warranties for repairs and products?",
       a: "Yes. All repairs come with a service warranty, and all products include brand/manufacturer warranty",
     },
-    {
-        q: "What payment methods do you accept?",
-        a: (
-          <>
-            We support multiple secure payment options, including cash, card payments,
-            bank transfers, and online payment methods depending on the service or product.
-            For detailed information, please review our{" "}
-            <a
-              href="https://www.alafdhal.qa/products"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-blue-500 underline"
-            >
-              terms and conditions page
-            </a>.
-          </>
-        ),
-      },
-      {
-        q: "How long does a typical repair take?",
-        a: "Most repairs are completed within 24 hours, depending on the issue. Complex repairs may need additional testing time. ",
-      },      
-      {
-        q: "Can I bring my device to your service center?",
-        a: (
-          <>
-            Yes, you can bring your device directly to our store. Here is the{" "}
-            <a
-              href="https://www.alafdhal.qa/contact" // <-- replace with your real location URL
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-blue-500 underline"
-            >
-              store location
-            </a>.
-          </>
-        ),
-      },
+    // {
+    //     q: "What payment methods do you accept?",
+    //     a: (
+    //       <>
+    //         We support multiple secure payment options, including cash, card payments,
+    //         bank transfers, and online payment methods depending on the service or product.
+    //         For detailed information, please review our{" "}
+    //         <a
+    //           href="https://www.alafdhal.qa/products"
+    //           target="_blank"
+    //           rel="noopener noreferrer"
+    //           className="text-blue-500 underline"
+    //         >
+    //           terms and conditions page
+    //         </a>.
+    //       </>
+    //     ),
+    //   },
+    //   {
+    //     q: "How long does a typical repair take?",
+    //     a: "Most repairs are completed within 24 hours, depending on the issue. Complex repairs may need additional testing time. ",
+    //   },      
+    //   {
+    //     q: "Can I bring my device to your service center?",
+    //     a: (
+    //       <>
+    //         Yes, you can bring your device directly to our store. Here is the{" "}
+    //         <a
+    //           href="https://www.alafdhal.qa/contact" // <-- replace with your real location URL
+    //           target="_blank"
+    //           rel="noopener noreferrer"
+    //           className="text-blue-500 underline"
+    //         >
+    //           store location
+    //         </a>.
+    //       </>
+    //     ),
+    //   },
       {
         q: "How does your repair process work?",
         a: "Most repairs are completed within 24 hours, depending on the issue. Complex repairs may need additional testing time. ",
       }, 
-      {
-        q: "How does your repair process work?",
-        a: (
-          <>
-            Our repair process is straightforward and transparent:
-            <ul className="list-disc ml-5 mt-2 space-y-1">
-              <li>Book a service online or by phone</li>
-              <li>Technician visit or store drop-off</li>
-              <li>Diagnosis & cost confirmation</li>
-              <li>Repair</li>
-              <li>Quality check</li>
-              <li>Delivery or pickup</li>
-            </ul>
-          </>
-        ),
-      }      
+    //   {
+    //     q: "How does your repair process work?",
+    //     a: (
+    //       <>
+    //         Our repair process is straightforward and transparent:
+    //         <ul className="list-disc ml-5 mt-2 space-y-1">
+    //           <li>Book a service online or by phone</li>
+    //           <li>Technician visit or store drop-off</li>
+    //           <li>Diagnosis & cost confirmation</li>
+    //           <li>Repair</li>
+    //           <li>Quality check</li>
+    //           <li>Delivery or pickup</li>
+    //         </ul>
+    //       </>
+    //     ),
+    //   }      
             
   ];
 
   const [openIndex, setOpenIndex] = useState<number | null>(null);
-  const [formData, setFormData] = useState({ name: "", email: "", message: "" });
+  const [formData, setFormData] = useState({ name: "", email: "", phone: "", message: "" });
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -208,7 +208,7 @@ export default function FAQSection() {
           onSubmit={handleFormSubmit}
           className="p-6 border rounded-xl shadow-md bg-white flex flex-col gap-4"
         >
-          <h3 className="text-xl font-semibold text-gray-800 mb-2">Still have questions?</h3>
+          <h3 className="text-2xl md:text-3xl font-semibold text-gray-800 mb-2">Still have questions?</h3>
 
           <input
             type="text"
@@ -225,6 +225,15 @@ export default function FAQSection() {
             name="email"
             placeholder="Your email"
             value={formData.email}
+            onChange={handleInputChange}
+            className="border rounded-md p-3 w-full focus:ring-2 focus:ring-[#167DB8] outline-none"
+            required
+          />
+          <input
+            type="phone"
+            name="phone"
+            placeholder="Your phone"
+            value={formData.phone}
             onChange={handleInputChange}
             className="border rounded-md p-3 w-full focus:ring-2 focus:ring-[#167DB8] outline-none"
             required

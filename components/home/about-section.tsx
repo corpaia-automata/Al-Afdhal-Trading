@@ -39,7 +39,7 @@ export default function AboutSection() {
           transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
           viewport={{ once: true, amount: 0.3 }}
         >
-          <h2 className="heading-outline text-4xl font-bold mb-4">
+          <h2 className="heading-outline text-3xl md:text-4xl font-bold mb-4">
             Over 3 Decades of Trust in IT Wholesale/Retail & Repair Services
           </h2>
 
