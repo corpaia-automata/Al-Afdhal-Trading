@@ -1,0 +1,90 @@
+"use client";
+
+import { ShieldCheck, Truck, Package, Award } from "lucide-react";
+
+export function TonerWhyChooseUs() {
+  const points = [
+    {
+      icon: Award,
+      title: "Over 30 Years of Industry Experience",
+      description:
+        "Over three decades of expertise providing accurate product matching, professional support, and long-term reliability using one of Qatar’s most trusted printer toner suppliers.",
+    },
+    {
+      icon: ShieldCheck,
+      title: "Official Distributor of ASTA Toner in Qatar",
+      description:
+        "We supply genuine ASTA toner cartridges as the authorized distributor in Doha, ensuring consistent quality, high page yield, and reliable stock for HP, Canon, Brother, Samsung, and Xerox.",
+    },
+    {
+      icon: Package,
+      title: "Wholesale & Retail Supply for Every Business Size",
+      description:
+        "We support both small businesses and large corporations with single-unit and bulk quantity toner supply across Qatar.",
+    },
+    {
+      icon: Award,
+      title: "Affordable Alternative to OEM Cartridges",
+      description:
+        "ASTA laser toner cartridges deliver performance similar to OEM brands at a more affordable price—helping businesses reduce printing costs without sacrificing quality.",
+    },
+    {
+      icon: ShieldCheck,
+      title: "Warranty on All Toner & Ink Cartridges",
+      description:
+        "Every ASTA cartridge comes with a performance warranty. We ensure smooth installation and consistent printing.",
+    },
+    {
+      icon: Truck,
+      title: "Fast Doorstep Delivery Across Qatar",
+      description:
+        "We deliver toner and ink directly to your office, shop, house, or warehouse—whether you order one cartridge or a full wholesale batch.",
+    },
+  ];
+
+  return (
+    <section className="py-20 bg-gray-50">
+      <div className="max-w-7xl mx-auto px-4">
+
+        {/* Section Header */}
+        <div className="max-w-3xl mb-6">
+          <h3 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4 leading-tight">
+            Why Businesses in Qatar Choose Us for Toner & Ink Supplies
+          </h3>
+          <p className="text-gray-600 text-lg leading-relaxed">
+            As trusted toner cartridge wholesale suppliers in Doha, Qatar, we
+            provide quality, reliability, warranty support, and fast delivery
+            helping businesses choose the right ASTA toner cartridge with confidence.
+          </p>
+        </div>
+
+        {/* Grid Points */}
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {points.map((point, index) => {
+            const Icon = point.icon;
+            return (
+              <div
+                key={index}
+                className="bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition border"
+              >
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="bg-[#00648f]/10 p-3 rounded-full">
+                    <Icon className="w-6 h-6 text-[#00648f]" />
+                  </div>
+                  <h4 className="font-semibold text-gray-900 text-lg">
+                    {point.title}
+                  </h4>
+                </div>
+
+                <p className="text-gray-600 text-sm leading-relaxed">
+                  {point.description}
+                </p>
+              </div>
+            );
+          })}
+        </div>
+
+      </div>
+    </section>
+  );
+}

@@ -1,0 +1,192 @@
+"use client";
+
+import { useState } from "react";
+import { ChevronDown } from "lucide-react";
+
+export function TonerFaqs() {
+  const faqs = [
+  {
+    question:
+      "Do you supply ASTA toner cartridges for HP, Canon, Brother, Samsung, and Xerox printers?",
+    answer: `Yes. As one of Qatar’s trusted toner cartridge wholesale suppliers, we supply ASTA toner cartridges compatible with:
+
+• HP LaserJet printers  
+• Canon laser printers  
+• Brother HL / DCP / MFC series  
+• Samsung laser printers  
+• Xerox WorkCentre & Phaser printers  
+
+You can check compatible models on our Printer Product Page.`,
+  },
+  {
+    question:
+      "What is the difference between ASTA toner and original (OEM) toner?",
+    answer: `Feature Comparison:
+
+Price:
+• ASTA Toner → More affordable  
+• OEM Toner → Expensive  
+
+Print Quality:
+• ASTA Toner → OEM-level quality  
+• OEM Toner → High quality  
+
+Page Yield:
+• ASTA Toner → Same yield as OEM  
+• OEM Toner → Standard  
+
+Warranty:
+• ASTA Toner → Performance warranty  
+• OEM Toner → Manufacturer warranty  
+
+Availability:
+• ASTA Toner → Always in stock  
+• OEM Toner → Sometimes limited  
+
+ASTA toner provides OEM-like performance at a lower cost — ideal for everyday and high-volume printing.`,
+  },
+  {
+    question:
+      "Is ASTA toner safe to use, and will it void my printer warranty?",
+    answer:
+      "Yes. ASTA toner is safe for all compatible printers. Using compatible cartridges does not void your printer warranty unless there is physical damage caused by the cartridge.",
+  },
+  {
+    question:
+      "How do I choose the correct toner cartridge for my printer?",
+    answer: `Share one of the following and we will recommend the correct ASTA toner cartridge:
+
+1. Printer model  
+2. Cartridge number  
+3. A photo of your current cartridge  
+
+Our team will match the correct toner for you instantly.`,
+  },
+  {
+    question: "What is the page yield of ASTA toner cartridges?",
+    answer: `Approximate Page Yield:
+
+• HP → 1,500 – 3,000 pages  
+• Canon → 1,500 – 2,500 pages  
+• Brother → 1,800 – 3,000 pages  
+• Samsung → 1,000 – 2,000 pages  
+
+Page yield depends on the specific model and printing volume, but ASTA laser toner cartridges match OEM performance.`,
+  },
+  {
+    question: "Do you provide wholesale and retail supply?",
+    answer: `Yes. Al Afdhal supplies both wholesale and retail quantities:
+
+• Bulk orders for corporates and resellers  
+• Single-unit orders for retail and small offices  
+• Special pricing for long-term buyers  
+• Support for retailers and IT shops  
+
+This makes us one of Qatar’s reliable toner cartridge wholesale suppliers.`,
+  },
+];
+
+  const [openIndex, setOpenIndex] = useState<number | null>(0);
+
+  return (
+    <section className="py-20 bg-gray-50">
+      <div className="max-w-7xl mx-auto px-4">
+
+        {/* Section Header */}
+        <div className="text-center mb-14">
+          <h2 className="text-4xl font-bold text-gray-900 mb-3">
+            Frequently Asked <span className="text-[#00648f]">Questions</span>
+          </h2>
+          <p className="text-gray-600 text-lg">
+            Get answers to common questions about our toner and ink supplies.
+          </p>
+        </div>
+
+        {/* Grid Layout */}
+        <div className="grid lg:grid-cols-2 gap-12">
+
+          {/* LEFT SIDE FAQ */}
+          <div className="space-y-5">
+            {faqs.map((faq, index) => (
+              <div
+                key={index}
+                className="bg-white rounded-xl shadow-sm border overflow-hidden"
+              >
+                <button
+                  onClick={() =>
+                    setOpenIndex(openIndex === index ? null : index)
+                  }
+                  className="w-full flex justify-between items-center px-6 py-5 text-left font-medium text-gray-800 hover:bg-gray-50 transition"
+                >
+                  {faq.question}
+                  <ChevronDown
+                    className={`w-5 h-5 transition-transform ${
+                      openIndex === index ? "rotate-180" : ""
+                    }`}
+                  />
+                </button>
+
+                {openIndex === index && (
+                  <div className="px-6 pb-6 text-gray-600 text-sm leading-relaxed">
+                    {faq.answer}
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+
+          {/* RIGHT SIDE CONTACT FORM */}
+          <div className="bg-white rounded-2xl shadow-lg p-8 self-start">
+            <h3 className="text-2xl font-semibold mb-6 text-gray-900">
+              Contact Us
+            </h3>
+
+            <form
+              className="space-y-5"
+              onSubmit={(e) => {
+                e.preventDefault();
+                alert("Form submitted");
+              }}
+            >
+              <input
+                type="text"
+                placeholder="Your Name"
+                required
+                className="w-full border rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#00648f]"
+              />
+
+              <input
+                type="email"
+                placeholder="Your Email"
+                required
+                className="w-full border rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#00648f]"
+              />
+
+              <input
+                type="text"
+                placeholder="Location"
+                className="w-full border rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#00648f]"
+              />
+
+              <textarea
+                rows={5}
+                placeholder="Your Message"
+                required
+                className="w-full border rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#00648f]"
+              />
+
+              <button
+                type="submit"
+                className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-3 rounded-lg transition"
+              >
+                Submit
+              </button>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  );
+}

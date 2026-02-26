@@ -2,7 +2,7 @@
 import React from "react";
 
 import LogoSection from "@/components/home/logo-section";
-import { Check } from "lucide-react";
+import { Check, Phone } from "lucide-react";
 import IndustriesGrid from "@/components/industries-grid";
 import WhyChoose from "@/components/home/whychoose";
 import BrochureSection from "@/components/home/broucher-section";
@@ -14,6 +14,10 @@ import PartnersSection from "../laptop/ourPartner";
 import FAQSectionAlAfdhal from "@/components/service/photocopier-rental/faq-end-section-service";
 import GoogleReview from "@/components/about/google-review";
 import ClientLogoSection from "@/components/client-logo";
+import { TonerTable } from "./TonerTable";
+import { TwoSideFAQ } from "./TwoSideFAQ";
+import { TonerWhyChooseUs } from "./tonerwhychooseus";
+import { TonerFaqs } from "./TonerFaqs";
 
 const features = [
   "High-quality toners and inks for all major printer and copier brands",
@@ -37,45 +41,55 @@ export default function TonersInksProductPage() {
           <ClientLogoSection />
         </div>
    
-      <section className="py-16 bg-white">
-        <div className="container mx-auto px-4 max-w-6xl">
-          {/* Header & Description */}
-          <div className="mb-12 text-center lg:text-left">
-            <h2 className="text-4xl font-bold mb-6 text-gray-900">
-              TONERS & INKS SUPPLIER IN QATAR
-            </h2>
-            <p className="text-gray-700 leading-relaxed">
-              Al-Afdhal Trading offers a wide range of premium toners and inks
-              for printers and copiers in Doha, Qatar. Our products ensure crisp
-              print quality, long-lasting performance, and reliable operation.
-              We source from top brands to provide trusted solutions for your
-              office and business printing needs.
-            </p>
-          </div>
+     <section className="bg-white py-20">
+      <div className="max-w-6xl mx-auto px-4">
 
-          {/* Image & Features */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
-            <div className="flex justify-center lg:justify-start">
-              <img
-                src="/products/toner-8.webp" // replace with combined product image
-                alt="Laptop Supplier in Qatar"
-                className="w-full max-w-sm object-contain"
-              />
-            </div>
-
-            <div className="space-y-4">
-              {features.map((feature, index) => (
-                <div key={index} className="flex items-center space-x-3">
-                  <Check className="text-[#00648f] w-5 h-5 flex-shrink-0" />
-                  <p className="text-gray-700">{feature}</p>
-                </div>
-              ))}
-            </div>
-          </div>
+        {/* Section Heading */}
+        <div className="max-w-7xl mx-auto text-left mb-10">
+          <h2 className="text-3xl lg:text-5xl font-bold text-gray-900 leading-tight">
+            Trusted <span className="text-[#00648f]">ASTA Toner Cartridge & Ink Wholesale Suppliers</span> in Qatar
+          </h2>
         </div>
-      </section>
 
-      <MainContentToners />
+        {/* Content */}
+        <div className="max-w-7xl mx-auto text-gray-600 text-2xl leading-relaxed space-y-6">
+          <p>
+            Al Afdhal is the official distributor of ASTA toner cartridges in Doha, Qatar, supplying both wholesale and retail customers with genuine, high-quality printing consumables. Our ASTA toner and ASTA laser toner cartridges are more affordable compared to other brands while delivering consistent print quality and high page yield.
+          </p>
+
+          <p>
+            As trusted toner cartridge wholesale suppliers, we provide a warranty on all cartridges, fast doorstep delivery for small and large quantity orders, and reliable support for businesses across Qatar. With 30+ years of experience, we help companies choose the right toner cartridges that fits for the laser and inkjet printers
+
+          </p>
+        </div>
+        <div className="max-w-6xl mx-auto mt-5 flex items-center gap-6">
+
+        {/* Red Icon Box */}
+        <div className="bg-red-600 w-20 h-20 flex items-center justify-center rounded-xl shadow-md">
+          <Phone className="w-8 h-8 text-white" />
+        </div>
+
+        {/* Text Content */}
+        <div>
+          <p className="text-gray-600 text-sm">
+            Call to ask any question:
+          </p>
+          <a
+            href="tel:+97450164440"
+            className="text-2xl lg:text-3xl font-bold text-[#0b1b34] hover:text-[#167cb8] transition-colors"
+          >
+            +974 5016 4440
+          </a>
+        </div>
+
+      </div>
+
+      </div>
+    </section>
+      <TonerTable/>
+      <TwoSideFAQ/>
+      <TonerWhyChooseUs/>
+      {/* <MainContentToners /> */}
       <AwardsSection />
       <IndustriesGrid />
       {/* <WhyChoose /> */}
@@ -83,7 +97,7 @@ export default function TonersInksProductPage() {
       <CTASection />
       <PartnersSection />
       <GoogleReview />
-      <FAQSectionAlAfdhal />
+      <TonerFaqs/>
     </div>
   );
 }

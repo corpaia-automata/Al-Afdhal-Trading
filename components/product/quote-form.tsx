@@ -16,32 +16,35 @@ export default function QuoteForm() {
       </p>
 
       <form className="grid grid-cols-1 md:grid-cols-2 gap-2 max-w-lg mx-auto text-sm">
-        <div className="space-y-1">
-          <Label htmlFor="firstName" className="text-xs">
-            First Name *
+
+        {/* Full Name */}
+        <div className="space-y-1 md:col-span-2">
+          <Label htmlFor="fullName" className="text-xs">
+            Full Name *
           </Label>
           <Input
-            id="firstName"
+            id="fullName"
             type="text"
-            placeholder="First name"
+            placeholder="Your Full Name"
             required
             className="rounded-md py-1.5 px-2 text-sm"
           />
         </div>
 
+        {/* Business Name */}
         <div className="space-y-1">
-          <Label htmlFor="lastName" className="text-xs">
-            Last Name *
+          <Label htmlFor="businessName" className="text-xs">
+            Business Name
           </Label>
           <Input
-            id="lastName"
+            id="businessName"
             type="text"
-            placeholder="Last Name"
-            required
+            placeholder="Your Business Name"
             className="rounded-md py-1.5 px-2 text-sm"
           />
         </div>
 
+        {/* Email Address */}
         <div className="space-y-1">
           <Label htmlFor="email" className="text-xs">
             Email Address *
@@ -55,55 +58,49 @@ export default function QuoteForm() {
           />
         </div>
 
-        <div className="space-y-1">
+        {/* Contact Number */}
+        <div className="space-y-1 md:col-span-2">
           <Label htmlFor="phone" className="text-xs">
-            Phone Number *
+            Contact Number *
           </Label>
           <Input
             id="phone"
             type="tel"
-            placeholder="your phone number"
+            placeholder="Your Contact Number"
             required
             className="rounded-md py-1.5 px-2 text-sm"
           />
         </div>
 
+        {/* Subject */}
         <div className="space-y-1 md:col-span-2">
-          <Label htmlFor="company" className="text-xs">
-            Company Name
+          <Label htmlFor="subject" className="text-xs">
+            Subject *
           </Label>
           <Input
-            id="company"
+            id="subject"
             type="text"
-            placeholder="Your Company Inc."
+            placeholder="Subject"
+            required
             className="rounded-md py-1.5 px-2 text-sm"
           />
         </div>
 
+        {/* Message */}
         <div className="space-y-1 md:col-span-2">
-          <Label htmlFor="address" className="text-xs">
-            Business Address
+          <Label htmlFor="message" className="text-xs">
+            Type Message *
           </Label>
           <Textarea
-            id="address"
-            placeholder="your company address"
-            rows={2}
+            id="message"
+            placeholder="Write your message here..."
+            rows={3}
+            required
             className="rounded-md text-sm"
           />
         </div>
 
-        <div className="space-y-1 md:col-span-2">
-          <Label htmlFor="requirements" className="text-xs">
-            Special Requirements
-          </Label>
-          <Textarea
-            id="requirements"
-            placeholder="Tell us about your specific needs..."
-            rows={2}
-            className="rounded-md text-sm"
-          />
-        </div>
-
+        {/* Button */}
         <div className="md:col-span-2">
           <Button
             type="submit"
