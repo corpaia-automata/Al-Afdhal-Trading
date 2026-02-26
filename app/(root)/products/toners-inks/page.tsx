@@ -2,8 +2,8 @@ import TonersInksProductPage from "@/components/product/toners-inks/toners-inks"
 import React from "react";
 
 export const metadata = {
-  title: "#1 Wholesale Printer Toner & Ink Supply | Toner & Ink Cartridge Wholesale Suppliers in Doha, Qatar",
-  description: "All brands toner and ink types for laser and inkjet printers. Wholesale prices, bulk/small orders, and doorstep service in Doha,Qatar. Contact us for pricing.",
+  title: "#1 Wholesale ASTA Printer Toner & Ink Supply | ASTA Toner & Ink Cartridge Wholesale Suppliers in Doha, Qatar",
+  description: "ASTA toner and ink types for laser and inkjet printers. Wholesale prices, bulk/small orders, and doorstep service in Doha,Qatar. Contact us for pricing.",
   alternates: {
     canonical: "https://www.alafdhal.qa/products/toners-inks",
   },
@@ -12,8 +12,8 @@ export const metadata = {
     follow: true,
   },
   openGraph: {
-    title: "#1 Wholesale Pricing Toner & Ink Supply | Printer Ink & Toner Cartridge in Doha, Qatar",
-    description: "All types of toner and ink for laser and inkjet printers. Wholesale pricing, bulk and small orders, doorstep delivery, and full support across Doha,Qatar. Request your quote today.",
+    title: "#1 Wholesale ASTA Toner & Ink Supplier | ASTA Ink & Toner Cartridge in Doha, Qatar",
+    description: "ASTA toner and ink for laser and inkjet printers. Wholesale pricing, bulk and small orders, doorstep delivery, and full support across Doha,Qatar. Request your quote today.",
     url: "https://www.alafdhal.qa/products/toners-inks",
     type: "website",
     siteName: "Al Afdhal",
