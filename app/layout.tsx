@@ -12,6 +12,7 @@ import "./globals.css";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import ScrollToTop from "@/lib/scrolltotop";
+import WhatsAppButton from "@/components/home/whatsapp.btn";
 
 
 export const metadata: Metadata = {
@@ -75,6 +76,7 @@ export default function RootLayout({
           <ScrollToTop />
           {children}
           <Toaster position="top-right" reverseOrder={false} />
+          <WhatsAppButton />
         </main>
         <Footer />
         <Analytics />

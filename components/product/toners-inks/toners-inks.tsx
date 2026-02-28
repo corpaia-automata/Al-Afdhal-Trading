@@ -1,5 +1,6 @@
 "use client";
 import React from "react";
+import { useState } from "react";
 
 import LogoSection from "@/components/home/logo-section";
 import { Check, Phone } from "lucide-react";

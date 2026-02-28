@@ -10,86 +10,108 @@ export function TwoSideFAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
+    <section className="py-24 bg-gradient-to-b from-gray-50 to-white">
+      <div className="max-w-7xl mx-auto px-6">
 
-        <div className="max-w-6xl mb-12">
-          <h2 className="text-3xl lg:text-5xl font-bold text-gray-900 mb-4 leading-tight">
+        {/* HEADER */}
+        <div className="max-w-5xl mb-16">
+          <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
             Toner & Ink Common Concerns We Solve for Our Customers
           </h2>
 
           <p className="text-gray-600 text-lg leading-relaxed">
-            Businesses often face issues like compatibility, print quality,
-            cartridge errors, and page yield when choosing toner and ink.
-            As trusted toner cartridge wholesale suppliers in Doha, Qatar,
-            we address every concern clearly so you can choose the right
-            ASTA toner cartridge with confidence.
+            Businesses often face compatibility, print quality, cartridge errors,
+            and page yield issues. As trusted wholesale toner suppliers in Doha,
+            we help you choose the right ASTA cartridge with confidence.
           </p>
 
-          <p className="text-gray-600 text-lg leading-relaxed mt-2">
-            For any specific requirements, you can always reach us at{" "}
+          <p className="text-gray-600 text-lg leading-relaxed mt-3">
+            Call us at{" "}
             <a
               href="tel:+97450164440"
               className="font-semibold text-[#00648f] hover:underline"
             >
               +974 5016 4440
             </a>{" "}
-            and our team will guide you to the correct solution.
+            for expert guidance.
           </p>
         </div>
-        </div>
-      <div className="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-10">
 
-        {/* LEFT SIDE CATEGORY MENU */}
-        <div className="bg-[#00648f] text-white rounded-xl p-6 space-y-3 self-start">
-          {categories.map((category, index) => (
-            <button
-              key={index}
-              onClick={() => {
-                setActiveCategory(category);
-                setOpenIndex(0);
-              }}
-              className={`block w-full text-left py-3 px-3 rounded-md transition text-sm ${
-                activeCategory === category
-                  ? "bg-white text-[#3e3a7f] font-semibold"
-                  : "hover:bg-white/10"
-              }`}
-            >
-              {category}
-            </button>
-          ))}
-        </div>
+        {/* MAIN GRID */}
+        <div className="grid md:grid-cols-3 gap-12">
 
-        {/* RIGHT SIDE FAQ ACCORDION */}
-        <div className="md:col-span-2 space-y-4">
-          {faqData[activeCategory].map((faq, index) => (
-            <div
-              key={index}
-              className="border-b-4 border-[#00648f] overflow-hidden "
-            >
+          {/* LEFT SIDE CATEGORY MENU */}
+          <div className="bg-white rounded-2xl shadow-xl border border-gray-100 p-6 space-y-2 self-start">
+            {categories.map((category, index) => (
               <button
-                onClick={() =>
-                  setOpenIndex(openIndex === index ? null : index)
-                }
-                className="w-full flex justify-between items-center p-5 text-left font-medium text-gray-800 hover:bg-gray-50 transition"
+                key={index}
+                onClick={() => {
+                  setActiveCategory(category);
+                  setOpenIndex(0);
+                }}
+                className={`w-full text-left py-3 px-4 rounded-lg transition-all duration-200 text-sm ${
+                  activeCategory === category
+                    ? "bg-gradient-to-r from-[#00648f] to-[#3e3a7f] text-white shadow-md"
+                    : "hover:bg-gray-100 text-gray-700"
+                }`}
               >
-                {faq.question}
-                <ChevronDown
-                  className={`w-5 h-5 transition-transform ${
-                    openIndex === index ? "rotate-180" : ""
-                  }`}
-                />
+                {category}
               </button>
+            ))}
+          </div>
 
-              {openIndex === index && (
-                <div className="p-5 pt-0 text-gray-600 text-sm leading-relaxed whitespace-pre-line">
-                  {faq.answer}
+          {/* RIGHT SIDE FAQ */}
+          <div className="md:col-span-2 bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
+
+            {/* Gradient Header */}
+            {/* <div className="bg-gradient-to-r from-[#00648f] to-[#3e3a7f] text-white px-8 py-5">
+              <h3 className="text-xl font-semibold">
+                Frequently Asked Questions
+              </h3>
+            </div> */}
+
+            <div className="p-6 space-y-4">
+
+              {faqData[activeCategory].map((faq, index) => (
+                <div
+                  key={index}
+                  className={`rounded-xl border transition-all duration-300 ${
+                    openIndex === index
+                      ? "border-[#00648f] shadow-md"
+                      : "border-gray-200"
+                  }`}
+                >
+                  <button
+                    onClick={() =>
+                      setOpenIndex(openIndex === index ? null : index)
+                    }
+                    className="w-full flex justify-between items-center px-6 py-5 text-left"
+                  >
+                    <span className="font-medium text-gray-800">
+                      {faq.question}
+                    </span>
+
+                    <ChevronDown
+                      className={`w-5 h-5 transition-transform duration-300 ${
+                        openIndex === index
+                          ? "rotate-180 text-[#00648f]"
+                          : "text-gray-400"
+                      }`}
+                    />
+                  </button>
+
+                  {openIndex === index && (
+                    <div className="px-6 pb-6 text-gray-600 text-sm leading-relaxed whitespace-pre-line border-t border-gray-100">
+                      {faq.answer}
+                    </div>
+                  )}
                 </div>
-              )}
-            </div>
-          ))}
-        </div>
+              ))}
 
+            </div>
+          </div>
+
+        </div>
       </div>
     </section>
   );

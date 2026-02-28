@@ -117,11 +117,6 @@ export function Footer() {
                   +974 5016 4440
                 </a>
               </p>
-              <p className="text-sm sm:text-base md:text-lg">
-                <a href="tel:+97444154150" className="hover:underline">
-                  +974 4415 4150
-                </a>
-              </p>
             </div>
           </div>
         </div>
