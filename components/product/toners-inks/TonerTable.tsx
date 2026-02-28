@@ -1,6 +1,7 @@
 "use client";
 
 import { FaWhatsapp } from "react-icons/fa";
+import { FaStar, FaStarHalfAlt, FaRegStar } from "react-icons/fa";
 
 export function TonerTable() {
   const products = [
@@ -23,7 +24,7 @@ export function TonerTable() {
     benefits:
       "Cost-effective for daily workloads; reliable for standard office tasks",
     use: "Home offices, SMEs, cashier desks, service centers",
-    rating: 4.4,
+    rating: 4.7,
   },
   {
     brand: "Brother Laser",
@@ -41,7 +42,7 @@ export function TonerTable() {
     features: "Anti-leak design, clean print output",
     benefits: "Reliable printing; budget-friendly for small teams",
     use: "Retail counters, small offices, home users",
-    rating: 4.2,
+    rating: 4.9,
   },
   {
     brand: "Xerox Laser",
@@ -50,7 +51,7 @@ export function TonerTable() {
     features: "Professional-grade toner formula",
     benefits: "High clarity documents; reduced smudging",
     use: "Large corporates, enterprise teams, finance departments",
-    rating: 4.7,
+    rating: 4.6,
   },
   {
     brand: "Inkjet Printers (Selected Models)",
@@ -59,7 +60,7 @@ export function TonerTable() {
     features: "Vivid ink output; reliable flow",
     benefits: "Affordable alternative to OEM ink; smooth color printing",
     use: "Home printing, student use, occasional office printing",
-    rating: 4.3,
+    rating: 4.5,
   },
 ];
 
@@ -95,12 +96,25 @@ export function TonerTable() {
               <td className="px-6 py-4">{item.features}</td>
               <td className="px-6 py-4">{item.benefits}</td>
               <td className="px-6 py-4">{item.use}</td>
-              <td className="px-6 py-4 text-yellow-500">
-  {"★".repeat(Math.floor(item.rating))}
-  <span className="text-gray-500 ml-1">
-    ({item.rating})
-  </span>
-</td>
+              <td className="px-6 py-4">
+                <div className="flex items-center gap-1">
+                  {Array.from({ length: 5 }, (_, i) => {
+                    const fullStars = Math.floor(item.rating);
+                    const hasHalfStar = item.rating - fullStars >= 0.5;
+
+                    if (i < fullStars) {
+                      return <FaStar key={i} className="text-yellow-500" />;
+                    } else if (i === fullStars && hasHalfStar) {
+                      return <FaStarHalfAlt key={i} className="text-yellow-500" />;
+                    } else {
+                      return <FaRegStar key={i} className="text-gray-300" />;
+                    }
+                  })}
+                  <span className="ml-2 text-gray-500 text-sm">
+                    ({item.rating})
+                  </span>
+                </div>
+              </td>
               <td className="px-6 py-4 text-center">
               <div className="flex justify-center items-center">
                 <a

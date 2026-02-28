@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ChevronDown } from "lucide-react";
+import { Plus, Minus } from "lucide-react";
 import { faqData } from "@/lib/faq";
 
 export function TwoSideFAQ() {
@@ -10,16 +10,16 @@ export function TwoSideFAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="py-24 bg-gradient-to-b from-gray-50 to-white">
+    <section className="py-16 bg-gradient-to-b from-gray-50 to-white">
       <div className="max-w-7xl mx-auto px-6">
 
         {/* HEADER */}
-        <div className="max-w-5xl mb-16">
+        <div className="max-w-7xl mb-10 text-center">
           <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-            Toner & Ink Common Concerns We Solve for Our Customers
+            Toner & Ink <span className="text-[#00648f] ">Common Concerns We Solve </span>
           </h2>
 
-          <p className="text-gray-600 text-lg leading-relaxed">
+          <p className="text-gray-600 text-lg max-w-5xl mx-auto leading-relaxed">
             Businesses often face compatibility, print quality, cartridge errors,
             and page yield issues. As trusted wholesale toner suppliers in Doha,
             we help you choose the right ASTA cartridge with confidence.
@@ -38,30 +38,50 @@ export function TwoSideFAQ() {
         </div>
 
         {/* MAIN GRID */}
-        <div className="grid md:grid-cols-3 gap-12">
+        <div className="grid md:grid-cols-3 gap-10">
 
           {/* LEFT SIDE CATEGORY MENU */}
           <div className="bg-white rounded-2xl shadow-xl border border-gray-100 p-6 space-y-2 self-start">
-            {categories.map((category, index) => (
-              <button
-                key={index}
-                onClick={() => {
-                  setActiveCategory(category);
-                  setOpenIndex(0);
-                }}
-                className={`w-full text-left py-3 px-4 rounded-lg transition-all duration-200 text-sm ${
-                  activeCategory === category
-                    ? "bg-gradient-to-r from-[#00648f] to-[#3e3a7f] text-white shadow-md"
-                    : "hover:bg-gray-100 text-gray-700"
-                }`}
-              >
-                {category}
-              </button>
-            ))}
+            {categories.map((category, index) => {
+                const number = String(index + 1).padStart(2, "0");
+
+                return (
+                  <button
+                    key={index}
+                    onClick={() => {
+                      setActiveCategory(category);
+                      setOpenIndex(0);
+                    }}
+                    className={`w-full flex items-center gap-4 px-5 py-4 rounded-xl text-left transition-all duration-200
+                      ${
+                        activeCategory === category
+                          ? "bg-blue-600 text-white shadow-md"
+                          : "text-gray-700 hover:bg-gray-100"
+                      }`}
+                  >
+                    {/* Number */}
+                    <span
+                      className={`w-8 text-sm font-semibold text-center
+                        ${
+                          activeCategory === category
+                            ? "text-white"
+                            : "text-gray-400"
+                        }`}
+                    >
+                      {number}
+                    </span>
+
+                    {/* Title */}
+                    <span className="flex-1 text-sm font-medium leading-snug">
+                      {category.replace(/^\d+\s*/, "")}
+                    </span>
+                  </button>
+                );
+              })}
           </div>
 
           {/* RIGHT SIDE FAQ */}
-          <div className="md:col-span-2 bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
+          <div className="md:col-span-2 overflow-hidden">
 
             {/* Gradient Header */}
             {/* <div className="bg-gradient-to-r from-[#00648f] to-[#3e3a7f] text-white px-8 py-5">
@@ -91,13 +111,11 @@ export function TwoSideFAQ() {
                       {faq.question}
                     </span>
 
-                    <ChevronDown
-                      className={`w-5 h-5 transition-transform duration-300 ${
-                        openIndex === index
-                          ? "rotate-180 text-[#00648f]"
-                          : "text-gray-400"
-                      }`}
-                    />
+                    {openIndex === index ? (
+                      <Minus className="w-5 h-5 text-[#00648f]" />
+                    ) : (
+                      <Plus className="w-5 h-5 text-gray-400" />
+                    )}
                   </button>
 
                   {openIndex === index && (

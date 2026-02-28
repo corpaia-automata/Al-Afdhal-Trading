@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { Shield, Truck, Package, Star } from "lucide-react";
+import { Shield, Truck, Package, Star, StarHalf } from "lucide-react";
 import QuoteForm from "../quote-form";
 
 export function HeaderToners() {
@@ -26,6 +26,8 @@ export function HeaderToners() {
     },
   ];
 
+  const rating = 4.8
+
   return (
     <header className="bg-[#00648f] text-white py-32">
       <div className="container mx-auto px-4">
@@ -39,13 +41,36 @@ export function HeaderToners() {
                   Toners & Ink Cartridges
                 </span>
                 <div className="flex items-center gap-1">
-                  {[...Array(5)].map((_, i) => (
-                    <Star
-                      key={i}
-                      className="w-4 h-4 fill-yellow-400 text-yellow-400"
-                    />
-                  ))}
-                  <span className="ml-1 text-sm">(4.8/5)</span>
+                  {Array.from({ length: 5 }, (_, i) => {
+                    const fullStars = Math.floor(rating);
+                    const hasHalfStar = rating - fullStars >= 0.5;
+
+                    if (i < fullStars) {
+                      return (
+                        <Star
+                          key={i}
+                          className="w-4 h-4 fill-yellow-400 text-yellow-400"
+                        />
+                      );
+                    } else if (i === fullStars && hasHalfStar) {
+                      return (
+                        <StarHalf
+                          key={i}
+                          className="w-4 h-4 fill-yellow-400 text-yellow-400"
+                        />
+                      );
+                    } else {
+                      return (
+                        <Star
+                          key={i}
+                          className="w-4 h-4 text-gray-300"
+                        />
+                      );
+                    }
+                  })}
+                  <span className="ml-1 text-sm text-gray-600">
+                    ({rating}/5)
+                  </span>
                 </div>
               </div>
 

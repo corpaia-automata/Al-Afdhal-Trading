@@ -60,7 +60,7 @@ export default function ProductsHero() {
           <motion.img
             src="/images/all-products3.webp"
             alt="Office Equipment Products"
-className="w-[600px] sm:w-[700px] md:w-[600px] lg:w-[600px] object-contain"
+            className="w-[600px] sm:w-[700px] md:w-[600px] lg:w-[600px] object-contain"
             animate={{ y: [0, -10, 0] }}
             transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
           />

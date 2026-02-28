@@ -6,45 +6,35 @@ import { ChevronDown } from "lucide-react";
 export function TonerFaqs() {
   const faqs = [
   {
-    question:
-      "Do you supply ASTA toner cartridges for HP, Canon, Brother, Samsung, and Xerox printers?",
-    answer: `Yes. As one of Qatar’s trusted toner cartridge wholesale suppliers, we supply ASTA toner cartridges compatible with:
-
-• HP LaserJet printers  
-• Canon laser printers  
-• Brother HL / DCP / MFC series  
-• Samsung laser printers  
-• Xerox WorkCentre & Phaser printers  
-
-You can check compatible models on our Printer Product Page.`,
-  },
-  {
-    question:
-      "What is the difference between ASTA toner and original (OEM) toner?",
-    answer: `Feature Comparison:
-
-Price:
-• ASTA Toner → More affordable  
-• OEM Toner → Expensive  
-
-Print Quality:
-• ASTA Toner → OEM-level quality  
-• OEM Toner → High quality  
-
-Page Yield:
-• ASTA Toner → Same yield as OEM  
-• OEM Toner → Standard  
-
-Warranty:
-• ASTA Toner → Performance warranty  
-• OEM Toner → Manufacturer warranty  
-
-Availability:
-• ASTA Toner → Always in stock  
-• OEM Toner → Sometimes limited  
-
-ASTA toner provides OEM-like performance at a lower cost — ideal for everyday and high-volume printing.`,
-  },
+  question: "Do you supply ASTA toner cartridges for HP, Canon, Brother, Samsung, and xerox Printers",
+  answer: {
+    type: "list",
+    intro: "Yes. We supply ASTA toner cartridges compatible with:",
+    points: [
+      "HP LaserJet printers",
+      "Canon laser printers",
+      "Brother HL / DCP / MFC series",
+      "Samsung laser printers",
+      "Xerox WorkCentre & Phaser printers"
+    ],
+    footer: "You can check compatible models on our Printer Product Page."
+  }
+},
+     {
+  question: "What is the difference between ASTA toner and original (OEM) toner?",
+  answer: {
+    type: "table",
+    rows: [
+      { feature: "Price", asta: "More affordable", oem: "Expensive" },
+      { feature: "Print Quality", asta: "OEM-level quality", oem: "High quality" },
+      { feature: "Page Yield", asta: "Same yield as OEM", oem: "Standard" },
+      { feature: "Warranty", asta: "Performance warranty", oem: "Manufacturer warranty" },
+      { feature: "Availability", asta: "Always in stock", oem: "Sometimes limited" }
+    ],
+    footer:
+      "ASTA toner provides OEM-like performance at a lower cost — ideal for everyday and high-volume printing."
+  }
+},
   {
     question:
       "Is ASTA toner safe to use, and will it void my printer warranty?",
@@ -128,7 +118,50 @@ This makes us one of Qatar’s reliable toner cartridge wholesale suppliers.`,
 
                 {openIndex === index && (
                   <div className="px-6 pb-6 text-gray-600 text-sm leading-relaxed">
-                    {faq.answer}
+                    <div className="px-6 pb-6 text-gray-600 text-sm leading-relaxed">
+                    {typeof faq.answer === "string" && faq.answer}
+
+                    {faq.answer?.type === "list" && (
+                      <>
+                        <p className="mb-3">{faq.answer.intro}</p>
+                        <ul className="list-disc pl-5 space-y-1">
+                          {faq.answer.points.map((point, i) => (
+                            <li key={i}>{point}</li>
+                          ))}
+                        </ul>
+                        {faq.answer.footer && (
+                          <p className="mt-3">{faq.answer.footer}</p>
+                        )}
+                      </>
+                    )}
+
+                    {faq.answer?.type === "table" && (
+                      <>
+                        <div className="overflow-x-auto">
+                          <table className="w-full border text-sm mt-3">
+                            <thead className="bg-gray-100">
+                              <tr>
+                                <th className="border px-3 py-2 text-left">Feature</th>
+                                <th className="border px-3 py-2 text-left">ASTA Toner</th>
+                                <th className="border px-3 py-2 text-left">OEM Toner</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              {faq.answer.rows.map((row, i) => (
+                                <tr key={i}>
+                                  <td className="border px-3 py-2 font-medium">{row.feature}</td>
+                                  <td className="border px-3 py-2">{row.asta}</td>
+                                  <td className="border px-3 py-2">{row.oem}</td>
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        </div>
+                        <p className="mt-3">{faq.answer.footer}</p>
+                      </>
+                    )}
+
+                  </div>
                   </div>
                 )}
               </div>

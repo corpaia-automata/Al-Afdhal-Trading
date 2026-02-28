@@ -44,14 +44,14 @@ export function TonerWhyChooseUs() {
 
   return (
     <section className="py-20 bg-gray-50">
-      <div className="max-w-7xl mx-auto px-4">
+      <div className="max-w-7xl text-center mx-auto px-4">
 
         {/* Section Header */}
-        <div className="max-w-3xl mb-6">
-          <h3 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4 leading-tight">
-            Why Businesses in Qatar Choose Us for Toner & Ink Supplies
+        <div className="max-w-7xl mb-6">
+          <h3 className="text-3xl lg:text-5xl font-bold text-gray-900 mb-4 leading-tight">
+            Why Businesses in <span className="text-[#00648f]">Qatar Choose Us</span> for <br /> Toner & Ink Supplies
           </h3>
-          <p className="text-gray-600 text-lg leading-relaxed">
+          <p className="text-gray-600 max-w-5xl mx-auto text-lg leading-relaxed">
             As trusted toner cartridge wholesale suppliers in Doha, Qatar, we
             provide quality, reliability, warranty support, and fast delivery
             helping businesses choose the right ASTA toner cartridge with confidence.
@@ -76,7 +76,7 @@ export function TonerWhyChooseUs() {
                   </h4>
                 </div>
 
-                <p className="text-gray-600 text-sm leading-relaxed">
+                <p className="text-gray-600 text-sm leading-relaxed text-left">
                   {point.description}
                 </p>
               </div>
