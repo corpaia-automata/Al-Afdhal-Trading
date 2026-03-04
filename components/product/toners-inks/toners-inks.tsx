@@ -2,6 +2,7 @@
 import React from "react";
 import { useState } from "react";
 
+import Link from "next/link";
 import LogoSection from "@/components/home/logo-section";
 import { Check, Phone } from "lucide-react";
 import IndustriesGrid from "@/components/industries-grid";
@@ -53,16 +54,27 @@ export default function TonersInksProductPage() {
         </div>
 
         {/* Content */}
-        <div className="max-w-7xl mx-auto text-gray-600 text-lg md:text-xl leading-relaxed space-y-6">
-          <p>
-            Al Afdhal is the official distributor of ASTA toner cartridges in Doha, Qatar, supplying both wholesale and retail customers with genuine, high-quality printing consumables. Our ASTA toner and ASTA laser toner cartridges are more affordable compared to other brands while delivering consistent print quality and high page yield.
-          </p>
 
-          <p>
-            As trusted toner cartridge wholesale suppliers, we provide a warranty on all cartridges, fast doorstep delivery for small and large quantity orders, and reliable support for businesses across Qatar. With 30+ years of experience, we help companies choose the right toner cartridges that fits for the laser and inkjet printers
+      <div className="max-w-7xl mx-auto text-gray-600 text-lg md:text-xl leading-relaxed space-y-6">
+        
+        <p>
+          <Link href="/" className="text-blue-600 hover:underline font-medium">
+            Al Afdhal
+          </Link>{" "}
+          is the official distributor of ASTA toner cartridges in Doha, Qatar, supplying both wholesale and retail customers with genuine, high-quality printing consumables. Our ASTA toner and ASTA laser toner cartridges are more affordable compared to other brands while delivering consistent print quality and high page yield.
+        </p>
 
-          </p>
-        </div>
+        <p>
+          As trusted toner cartridge wholesale suppliers, we provide a warranty on all cartridges, fast doorstep delivery for small and large quantity orders, and reliable support for businesses across Qatar.{" "}
+          
+          <Link href="/about-us" className="text-blue-600 hover:underline font-medium">
+            With 30+ years of experience
+          </Link>
+          
+          , we help companies choose the right toner cartridges that fit for laser and inkjet printers.
+        </p>
+
+      </div>
         <div className="max-w-6xl mx-auto mt-5 flex items-center gap-6">
 
         {/* Red Icon Box */}
