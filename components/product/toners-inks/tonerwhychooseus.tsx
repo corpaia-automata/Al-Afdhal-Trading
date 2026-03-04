@@ -48,9 +48,9 @@ export function TonerWhyChooseUs() {
 
         {/* Section Header */}
         <div className="max-w-7xl mb-6">
-          <h3 className="text-3xl lg:text-5xl font-bold text-gray-900 mb-4 leading-tight">
+          <h2 className="text-3xl lg:text-5xl font-bold text-gray-900 mb-4 leading-tight">
             Why Businesses in <span className="text-[#00648f]">Qatar Choose Us</span> for <br /> Toner & Ink Supplies
-          </h3>
+          </h2>
           <p className="text-gray-600 max-w-5xl mx-auto text-lg leading-relaxed">
             As trusted toner cartridge wholesale suppliers in Doha, Qatar, we
             provide quality, reliability, warranty support, and fast delivery

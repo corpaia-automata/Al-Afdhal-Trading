@@ -37,11 +37,50 @@ export const metadata = {
   },
 }
 
+const aboutSchema = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "name": "About Al Afdhal Trading Co. W.L.L",
+  "url": "https://www.alafdhal.qa/about",
+  "description": "With over 30 years of industry experience, Al Afdhal Trading Co. W.L.L supplies affordable wholesale and retail IT products across Qatar and delivers expert repair services.",
+  "mainEntity": {
+    "@type": "Organization",
+    "name": "Al Afdhal Trading Co. W.L.L",
+    "url": "https://www.alafdhal.qa",
+    "logo": "https://www.alafdhal.qa/images//images/30-year.jpg",
+    "image": "https://www.alafdhal.qa/images//images/30-year.jpg",
+    "telephone": "+97450164440",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Musheireb, Sofitel Branch",
+      "addressLocality": "Doha",
+      "addressRegion": "Doha",
+      "postalCode": "00000",
+      "addressCountry": "QA"
+    },
+    "sameAs": [
+      "https://www.instagram.com/alafdhal.qa/",
+      "https://x.com/afdhal_qa",
+      "https://www.facebook.com/profile.php?id=100075857293471",
+      "https://www.linkedin.com/company/al-afdhal-trading-company"
+    ]
+  }
+}
+
 function page() {
   return (
-    <div>
-      <About />
-    </div>
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(aboutSchema),
+        }}
+      />
+
+      <div>
+        <About />
+      </div>
+    </>
   );
 }
 

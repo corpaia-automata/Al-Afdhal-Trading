@@ -83,17 +83,20 @@ export function TonerFaqs() {
     "footer": "Page yield depends on the specific model and printing volume, but ASTA laser toner cartridges match OEM performance."
   }
 },
-  {
-    question: "Do you provide wholesale and retail supply?",
-    answer: `Yes. Al Afdhal supplies both wholesale and retail quantities:
-
-• Bulk orders for corporates and resellers  
-• Single-unit orders for retail and small offices  
-• Special pricing for long-term buyers  
-• Support for retailers and IT shops  
-
-This makes us one of Qatar’s reliable toner cartridge wholesale suppliers.`,
-  },
+{
+  question: "Do you provide wholesale and retail supply?",
+  answer: {
+    type: "list",
+    intro: "Yes. Al Afdhal supplies both wholesale and retail quantities:",
+    points: [
+      "Bulk orders for corporates and resellers ",
+      "Single-unit orders for retail and small offices",
+      "Special pricing for long-term buyers",
+      "Support for retailers and IT shops",
+    ],
+    footer: "This makes us one of Qatar’s reliable toner cartridge wholesale suppliers."
+  }
+},
   {
   question: "Do you offer return, replacement, and warranty for toner cartridges?",
   answer: "Yes. All ASTA toner cartridges come with a performance warranty, and faulty units can be returned or replaced according to our service policy."

@@ -53,7 +53,7 @@ export default function TonersInksProductPage() {
         </div>
 
         {/* Content */}
-        <div className="max-w-7xl mx-auto text-gray-600 text-2xl leading-relaxed space-y-6">
+        <div className="max-w-7xl mx-auto text-gray-600 text-lg md:text-xl leading-relaxed space-y-6">
           <p>
             Al Afdhal is the official distributor of ASTA toner cartridges in Doha, Qatar, supplying both wholesale and retail customers with genuine, high-quality printing consumables. Our ASTA toner and ASTA laser toner cartridges are more affordable compared to other brands while delivering consistent print quality and high page yield.
           </p>

@@ -153,14 +153,22 @@ export function TonerTable() {
             <p><span className="font-semibold">Features:</span> {item.features}</p>
             <p><span className="font-semibold">Benefits:</span> {item.benefits}</p>
             <p><span className="font-semibold">Ideal Use:</span> {item.use}</p>
+            <p><span className="font-semibold">Rating:</span> {item.rating}</p>
           </div>
 
-          <a
-            href="tel:+97450164440"
-            className="mt-4 inline-block text-center w-full bg-[#00648f] text-white py-2 rounded-lg font-semibold"
-          >
-            Buy Now
-          </a>
+          <div className="flex justify-center items-center">
+                <a
+                  href={`https://wa.me/97450164440?text=${encodeURIComponent(
+                    `Hi, I would like to know more about ${item.brand} toner. Please share details.`
+                  )}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 text-green-600 font-semibold hover:text-green-700"
+                >
+                  <FaWhatsapp size={22} />
+                  WhatsApp
+                </a>
+              </div>
         </div>
       ))}
     </div>

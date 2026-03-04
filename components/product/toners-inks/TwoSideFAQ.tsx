@@ -119,8 +119,34 @@ export function TwoSideFAQ() {
                   </button>
 
                   {openIndex === index && (
-                    <div className="px-6 pb-6 text-gray-600 text-sm leading-relaxed whitespace-pre-line border-t border-gray-100">
-                      {faq.answer}
+                    <div className="px-6 pb-6 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+
+                      {faq.answer && (
+                        <div className="whitespace-pre-line">
+                          {faq.answer}
+                        </div>
+                      )}
+
+                      {faq.table && (
+                        <table className="w-full mt-4 border border-gray-200 text-sm">
+                          <thead>
+                            <tr className="bg-[#00648f] text-left text-white">
+                              <th className="p-3 border">Cause</th>
+                              <th className="p-3 border">Solution</th>
+                            </tr>
+                          </thead>
+
+                          <tbody>
+                            {faq.table.map((row, i) => (
+                              <tr key={i}>
+                                <td className="p-3 border">{row[0]}</td>
+                                <td className="p-3 border">{row[1]}</td>
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      )}
+
                     </div>
                   )}
                 </div>

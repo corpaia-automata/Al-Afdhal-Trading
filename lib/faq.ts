@@ -1,12 +1,15 @@
 
+import { Table } from "lucide-react";
 
 
 
+type FAQItem = {
+  question: string
+  answer?: string
+  table?: [string, string][]
+}
 
-export const faqData: Record<
-  string,
-  { question: string; answer: string }[]
-> = {
+export const faqData: Record<string, FAQItem[]> = {
   "01 Toner & Ink Compatibility Issues": [
       {
         question:
@@ -45,15 +48,15 @@ We will match the correct ASTA toner cartridge for you.`,
 
   "02 Print Quality & Usage Issues": [
     {
-      question: "Why is my print faded, light, or unclear?",
-      answer: `Possible Causes & Solutions:
-
-• Low toner level → Replace with ASTA toner
-• Dirty drum → Clean drum or replace drum unit
-• Moisture in paper → Replace with dry A4 paper
-• Low-quality toner → Switch to ASTA toner cartridge
-• Incorrect print settings → Set printer to "Normal / Best" quality`,
-    },
+  question: "Why is my print faded, light, or unclear?",
+  table: [
+    ["Low toner level", "Replace with ASTA toner"],
+    ["Dirty drum", "Clean drum or replace drum unit"],
+    ["Moisture in paper", "Replace with dry A4 paper"],
+    ["Low-quality toner", "Switch to ASTA toner cartridge"],
+    ["Incorrect print settings", 'Set printer to "Normal / Best" quality'],
+  ],
+},
     {
       question: "Why are there lines or streaks?",
       answer: `• Toner powder uneven
