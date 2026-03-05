@@ -21,7 +21,7 @@ function ClientLogoSection() {
       <div className="flex flex-col lg:flex-row items-center gap-10 relative z-10">
         {/* Left: Heading */}
         <div className="lg:w-[30%] text-center lg:text-left px-6  mb-8 lg:mb-0 lg:px-2">
-          <h3 className="text-3xl lg:text-4xl font-extrabold text-gray-900 leading-snug mb-3">
+          <h3 className="text-3xl lg:text-4xl sm:text-left font-extrabold text-gray-900 leading-snug mb-3">
             We serve these
             <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-[#db4a4a] lg:ml-6">
@@ -29,7 +29,7 @@ function ClientLogoSection() {
             </span>
           </h3>
 
-          <p className="text-sm text-gray-500 mt-3 max-w-md mx-auto lg:hidden">
+          <p className="text-sm text-left text-gray-500 mt-3 max-w-md mx-auto lg:hidden">
             We proudly serve top brands and businesses, providing exceptional
             services and solutions that drive success on Al Afdhal.
           </p>

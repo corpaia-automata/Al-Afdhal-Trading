@@ -74,11 +74,11 @@ export function HeaderToners() {
                 </div>
               </div>
 
-              <h1 className="text-4xl lg:text-5xl font-bold mb-4 leading-tight">
+              <h1 className="text-4xl lg:text-5xl text-left font-bold mb-4 leading-tight">
                 ASTA Toner & Ink wholesale Suppliers in Qatar <span className="text-4xl">— Backed by 30+ Years of Expertise</span>
               </h1>
 
-              <p className="text-lg text-gray-300 max-w-2xl mx-auto lg:mx-0">
+              <p className="text-md md:text-lg text-gray-300 text-left max-w-2xl mx-auto lg:mx-0">
                 Get ASTA toner cartridges from one of Qatar’s trusted toner cartridge wholesale suppliers and printer ink wholesale suppliers, offering warranty, fast doorstep delivery, and expert guidance. We supply both wholesale and retail volumes, backed by 30+ years of industry experience and expertise
               </p>
             </div>

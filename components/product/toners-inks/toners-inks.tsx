@@ -48,7 +48,7 @@ export default function TonersInksProductPage() {
 
         {/* Section Heading */}
         <div className="max-w-7xl mx-auto text-left mb-10">
-          <h2 className="text-3xl lg:text-5xl font-bold text-gray-900 leading-tight">
+          <h2 className="text-3xl lg:text-5xl font-bold text-gray-900 text-left leading-tight">
             Trusted <span className="text-[#00648f]">ASTA Toner Cartridge & Ink Wholesale Suppliers</span> in Qatar
           </h2>
         </div>

@@ -44,7 +44,7 @@ export function TonerWhyChooseUs() {
 
   return (
     <section className="py-20 bg-gray-50">
-      <div className="max-w-7xl text-center mx-auto px-4">
+      <div className="max-w-7xl text-left md:text-center mx-auto px-4">
 
         {/* Section Header */}
         <div className="max-w-7xl mb-6">
@@ -71,9 +71,9 @@ export function TonerWhyChooseUs() {
                   <div className="bg-[#00648f]/10 p-3 rounded-full">
                     <Icon className="w-6 h-6 text-[#00648f]" />
                   </div>
-                  <h4 className="font-semibold text-gray-900 text-lg">
+                  <h3 className="font-semibold text-gray-900 text-lg">
                     {point.title}
-                  </h4>
+                  </h3>
                 </div>
 
                 <p className="text-gray-600 text-sm leading-relaxed text-left">

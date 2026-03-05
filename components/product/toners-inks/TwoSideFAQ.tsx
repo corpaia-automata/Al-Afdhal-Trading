@@ -14,7 +14,7 @@ export function TwoSideFAQ() {
       <div className="max-w-7xl mx-auto px-6">
 
         {/* HEADER */}
-        <div className="max-w-7xl mb-10 text-center">
+        <div className="max-w-7xl mb-10 text-left md:text-center">
           <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
             Toner & Ink <span className="text-[#00648f] ">Common Concerns We Solve </span>
           </h2>
@@ -42,7 +42,7 @@ export function TwoSideFAQ() {
 
           {/* LEFT SIDE CATEGORY MENU */}
           <div className="bg-white rounded-2xl shadow-xl border border-gray-100 p-6 space-y-2 self-start">
-            {categories.map((category, index) => {
+              {categories.map((category, index) => {
                 const number = String(index + 1).padStart(2, "0");
 
                 return (
@@ -53,32 +53,32 @@ export function TwoSideFAQ() {
                       setOpenIndex(0);
                     }}
                     className={`w-full flex items-center gap-4 px-5 py-4 rounded-xl text-left transition-all duration-200
-                      ${
-                        activeCategory === category
-                          ? "bg-blue-600 text-white shadow-md"
-                          : "text-gray-700 hover:bg-gray-100"
-                      }`}
+                    ${
+                      activeCategory === category
+                        ? "bg-blue-600 text-white shadow-md"
+                        : "text-gray-700 hover:bg-gray-100"
+                    }`}
                   >
                     {/* Number */}
                     <span
                       className={`w-8 text-sm font-semibold text-center
-                        ${
-                          activeCategory === category
-                            ? "text-white"
-                            : "text-gray-400"
-                        }`}
+                      ${
+                        activeCategory === category
+                          ? "text-white"
+                          : "text-gray-400"
+                      }`}
                     >
                       {number}
                     </span>
 
                     {/* Title */}
-                    <span className="flex-1 text-sm font-medium leading-snug">
+                    <h3 className="flex-1 text-sm font-medium leading-snug">
                       {category.replace(/^\d+\s*/, "")}
-                    </span>
+                    </h3>
                   </button>
                 );
               })}
-          </div>
+            </div>
 
           {/* RIGHT SIDE FAQ */}
           <div className="md:col-span-2 overflow-hidden">

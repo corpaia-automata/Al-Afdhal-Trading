@@ -114,7 +114,7 @@ export function TonerFaqs() {
   <div className="max-w-7xl mx-auto px-4">
 
     {/* Section Header */}
-    <div className="text-center mb-14">
+    <div className="md:text-center text-left mb-14">
       <h2 className="text-4xl font-bold text-gray-900 mb-3">
         Frequently Asked <span className="text-[#00648f]">Questions</span>
       </h2>
@@ -136,9 +136,14 @@ export function TonerFaqs() {
               onClick={() =>
                 setOpenIndex(openIndex === index ? null : index)
               }
-              className="w-full flex justify-between items-center px-6 py-5 text-left font-medium text-gray-800 hover:bg-gray-50 transition"
+              className="w-full flex justify-between items-center px-6 py-5 text-left hover:bg-gray-50 transition"
             >
-              {faq.question}
+              <div className="flex-1">
+                <h3 className="text-gray-800 font-medium text-base">
+                  {faq.question}
+                </h3>
+              </div>
+
               <ChevronDown
                 className={`w-5 h-5 transition-transform ${
                   openIndex === index ? "rotate-180" : ""
