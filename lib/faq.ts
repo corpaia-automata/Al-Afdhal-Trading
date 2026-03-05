@@ -1,5 +1,3 @@
-
-
 type FAQItem = {
   question: string
   answer?: string
@@ -12,6 +10,10 @@ type FAQItem = {
   phone?: {
     text: string
     number: string
+  }
+  externalLink?: {
+    text: string
+    url: string
   }
 }
 
@@ -152,17 +154,21 @@ Compatible cartridges do not automatically void warranty.`,
       },
       answer2: `is the official distributor of ASTA toner in Doha, Qatar, supplying both wholesale and retail customers.`
     },
-    {
-      question:
-        "What makes Al Afdhal different from other toner suppliers in Qatar?",
-      answer: `• Official ASTA distributor in Doha
-• 30+ years of industry experience
+  {
+  question:
+    "What makes Al Afdhal different from other toner suppliers in Qatar?",
+  externalLink: {
+    text: "Official ASTA distributor in Doha",
+    url: "https://www.astaoffice.com/"
+  },
+  answer: `• 30+ years of industry experience
 • Wholesale & retail supply
 • Fast doorstep delivery
 • Warranty on every ASTA toner
 • Affordable pricing compared to OEM brands
 • Ready stock for HP, Canon, Brother, Samsung & Xerox`,
-    },
+},
+
     {
       question:
         "Will compatible laser toner cartridges damage my machine?",

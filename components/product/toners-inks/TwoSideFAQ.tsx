@@ -123,19 +123,41 @@ export function TwoSideFAQ() {
                     <div className="px-6 pb-6 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
 
                       {faq.answer && (
-                    <div className="whitespace-pre-line mb-2">
-                      {faq.answer}{" "}
-                      {faq.link && (
-                        <Link
-                          href={faq.link.url}
-                          className="text-[#00648f] font-semibold hover:underline"
-                        >
-                          {faq.link.text}
-                        </Link>
-                      )}{" "}
-                      {faq.answer2 && <> {faq.answer2}</>}
-                    </div>
-                  )}
+  <div className="whitespace-pre-line mb-2">
+    {faq.externalLink && (
+      <>
+        •{" "}
+        <a
+          href={faq.externalLink.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#00648f] font-semibold hover:underline"
+        >
+          {faq.externalLink.text}
+        </a>
+        {"\n"}
+      </>
+    )}
+
+    {faq.answer}
+
+    {faq.link && (
+      <>
+        {" "}
+        <Link
+          href={faq.link.url}
+          className="text-[#00648f] font-semibold hover:underline"
+        >
+          {faq.link.text}
+        </Link>
+      </>
+    )}
+
+    {faq.answer2 && <> {faq.answer2}</>}
+  </div>
+)}
+
+                  
 
                   
 
