@@ -13,6 +13,9 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import ScrollToTop from "@/lib/scrolltotop";
 import WhatsAppButton from "@/components/home/whatsapp.btn";
+import { Inter } from "next/font/google"
+
+const inter = Inter({ subsets: ["latin"] })
 
 
 export const metadata: Metadata = {

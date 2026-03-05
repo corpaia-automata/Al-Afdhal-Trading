@@ -1,9 +1,11 @@
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Label } from "@/components/ui/label";
-import { Textarea } from "@/components/ui/textarea";
+
 import { Shield, Truck, Package, Star, StarHalf } from "lucide-react";
-import QuoteForm from "../quote-form";
+import dynamic from "next/dynamic";
+
+const QuoteForm = dynamic(() => import("../quote-form"), {
+  ssr: false,
+  loading: () => <div className="h-[420px] bg-white/20 rounded-xl" />
+});
 
 export function HeaderToners() {
 
@@ -29,8 +31,8 @@ export function HeaderToners() {
   const rating = 4.8
 
   return (
-    <header className="bg-[#00648f] text-white py-32">
-      <div className="container mx-auto px-4">
+    <header className="bg-[#00648f] text-white py-32 md:py-32">
+      <div className="max-w-[85rem] mx-auto px-4">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
           <div className="space-y-8">
@@ -74,11 +76,11 @@ export function HeaderToners() {
                 </div>
               </div>
 
-              <h1 className="text-4xl lg:text-5xl text-left font-bold mb-4 leading-tight">
+              <h1 className="text-3xl md:text-4xl lg:text-5xl text-left font-bold mb-4 leading-tight">
                 ASTA Toner & Ink wholesale Suppliers in Qatar <span className="text-4xl">— Backed by 30+ Years of Expertise</span>
               </h1>
 
-              <p className="text-md md:text-lg text-gray-300 text-left max-w-2xl mx-auto lg:mx-0">
+              <p className="text-md md:text-lg text-gray-300 text-left max-w-xl mx-auto lg:mx-0">
                 Get ASTA toner cartridges from one of Qatar’s trusted toner cartridge wholesale suppliers and printer ink wholesale suppliers, offering warranty, fast doorstep delivery, and expert guidance. We supply both wholesale and retail volumes, backed by 30+ years of industry experience and expertise
               </p>
             </div>
