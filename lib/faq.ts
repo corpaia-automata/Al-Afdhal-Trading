@@ -1,14 +1,17 @@
 
-import { Table } from "lucide-react";
-import Link from "next/link";
 
 type FAQItem = {
   question: string
   answer?: string
+  answer2?: string
   table?: [string, string][]
   link?: {
     text: string
     url: string
+  }
+  phone?: {
+    text: string
+    number: string
   }
 }
 
@@ -25,28 +28,33 @@ export const faqData: Record<string, FAQItem[]> = {
       {
         question: "Why is my printer showing 'Incompatible Cartridge'?",
         answer: `• Incorrect cartridge model
-    • Dirty or misaligned chip
-    • Outdated firmware
-    • Cartridge not locked in position
-
-    For more help, you can visit our Printer Repair Page.`,
-      },
+        • Dirty or misaligned chip
+        • Outdated firmware
+        • Cartridge not locked in position`,
+        link: {
+            text: "Printer repair Page",
+            url: "/services/printer-repair"
+          }
+          },
       {
         question: "How do I choose the right toner?",
         answer: `Use this simple 3-step method:
 
-1. Share your printer model
-2. Share your cartridge number
-3. Or send a photo of your current cartridge
+        1. Share your printer model
+        2. Share your cartridge number
+        3. Or send a photo of your current cartridge
 
-We will match the correct ASTA toner cartridge for you.`,
+        We will match the correct ASTA toner cartridge for you.`,
       },
       {
         question: "Will the ASTA toner fit my printer?",
         answer: `• Yes. ASTA toner cartridges are compatible with major HP, Canon, Brother, Samsung, and Xerox laser printers.
-• As printer toner suppliers in Doha, Qatar, we match the exact cartridge model for you.
-• You can also check compatibility on our Printer Product Page.`,
-      },
+      • As printer toner suppliers in Doha, Qatar, we match the exact cartridge model for you.`,
+        link: {
+          text: "Printer Product Page",
+          url: "/products/printer"
+        }
+      }
     ],
 
   "02 Print Quality & Usage Issues": [
@@ -61,16 +69,16 @@ We will match the correct ASTA toner cartridge for you.`,
   ],
 },
    {
-  question: "Why are there lines or streaks?",
-  answer: `• Toner powder uneven
-• Drum nearing end of life
-• Dust inside printer
-• Fuser roller issue`,
-  link: {
-    text: "Printer Service Page",
-    url: "/services/printer-repair"
-  }
-},
+      question: "Why are there lines or streaks?",
+      answer: `• Toner powder uneven
+    • Drum nearing end of life
+    • Dust inside printer
+    • Fuser roller issue`,
+      link: {
+        text: "Printer Service Page",
+        url: "/services/printer-repair"
+      }
+    },
     {
       question: "How do I know if my printer needs toner?",
       answer: `Your printer may need toner when you notice:
@@ -99,11 +107,13 @@ Remove the toner, clean the chip gently, reinstall securely, and restart the pri
 Using an ASTA cartridge prevents most detection issues.`,
     },
     {
-      question: "Error messages after inserting a new toner?",
-      answer: `This is common in HP models.
-Remove and reinstall the toner properly.
-If the issue continues, contact our printer service team.`,
-    },
+  question: "Error messages after inserting a new toner?",
+  answer: `This is common in HP models. Remove and reinstall the toner properly. If the issue continues, contact our printer service team.`,
+  phone: {
+    text: "+974 5016 4440",
+    number: "+97450164440"
+  }
+}
   ],
 
   "04 Toner Leakage & Printer Damage Concerns": [
@@ -135,8 +145,12 @@ Compatible cartridges do not automatically void warranty.`,
     },
     {
       question: "Are you authorised to sell ASTA toner?",
-      answer:
-        "Yes. Al Afdhal is the official distributor of ASTA toner in Doha, Qatar, supplying both wholesale and retail customers.",
+      answer: `Yes.`,
+      link: {
+        text: "Al Afdhal",
+        url: "/"
+      },
+      answer2: `is the official distributor of ASTA toner in Doha, Qatar, supplying both wholesale and retail customers.`
     },
     {
       question:
