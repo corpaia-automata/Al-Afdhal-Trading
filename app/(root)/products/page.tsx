@@ -41,9 +41,11 @@ export const metadata = {
 const productSchema = {
   "@context": "https://schema.org",
   "@type": "Product",
+  "@id": "https://www.alafdhal.qa/products/toners-inks",
   "name": "ASTA Toner & Ink Cartridges in Doha, Qatar",
   "image": "https://www.alafdhal.qa/products/asta-toner.png",
   "description": "Official ASTA toner cartridge and ink wholesale suppliers in Doha, Qatar. We supply ASTA laser toner cartridges for HP, Canon, Brother, Samsung, and Xerox printers with warranty, wholesale and retail availability, and doorstep delivery.",
+  "category": "Printer Toner Cartridge",
   "sku": "ASTA-TONER-QATAR",
   "brand": {
     "@type": "Brand",
@@ -62,11 +64,10 @@ const productSchema = {
       "name": "Al Afdhal Trading Co. W.L.L"
     }
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "128"
-  }
+  "seller": {
+  "@type": "Organization",
+  "name": "Al Afdhal Trading Co. W.L.L"
+}
 }
 
 const faqSchema = {
@@ -216,10 +217,12 @@ const businessSchema = {
       "@id": "https://www.alafdhal.qa/products/toners-inks#breadcrumb",
       "itemListElement": [
         {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.alafdhal.qa/"
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": {
+          "@id": "https://www.alafdhal.qa/"
+        }
         },
         {
           "@type": "ListItem",
