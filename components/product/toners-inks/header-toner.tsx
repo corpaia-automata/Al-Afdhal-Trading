@@ -102,27 +102,27 @@ export function HeaderToners() {
 
             {/* Feature Icons Below Image */}
             <div className="max-w-7xl mx-auto px-4">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {features.map((feature, index) => {
-            const Icon = feature.icon;
-            return (
-              <div
-                key={index}
-                className=" rounded-2xl p-6 text-center shadow-sm hover:shadow-lg transition-all duration-300 "
-              >
-                <div className="flex justify-center mb-4">
-                  <div className="bg-white/10 p-3 rounded-full">
-                    <Icon className="w-6 h-6 text-white" />
-                  </div>
-                </div>
-                <h3 className="font-semibold text-white text-sm mb-2">
-                  {feature.title}
-                </h3>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                {features.map((feature, index) => {
+                  const Icon = feature.icon;
+                  return (
+                    <div
+                      key={index}
+                      className=" rounded-2xl p-6 text-center shadow-sm hover:shadow-lg transition-all duration-300 "
+                    >
+                      <div className="flex justify-center mb-4">
+                        <div className="bg-white/10 p-3 rounded-full">
+                          <Icon className="w-6 h-6 text-white" />
+                        </div>
+                      </div>
+                      <p className="font-semibold text-white text-sm mb-2">
+                        {feature.title}
+                      </p>
+                    </div>
+                  );
+                })}
               </div>
-            );
-          })}
-        </div>
-      </div>
+            </div>
           </div>
 
           {/* Right Form */}

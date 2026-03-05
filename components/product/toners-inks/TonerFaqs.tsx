@@ -139,9 +139,9 @@ export function TonerFaqs() {
               className="w-full flex justify-between items-center px-6 py-5 text-left hover:bg-gray-50 transition"
             >
               <div className="flex-1">
-                <h3 className="text-gray-800 font-medium text-base">
+                <p className="text-gray-800 font-medium text-base">
                   {faq.question}
-                </h3>
+                </p>
               </div>
 
               <ChevronDown
@@ -258,9 +258,9 @@ export function TonerFaqs() {
 
       {/* RIGHT SIDE CONTACT FORM */}
       <div className="bg-white rounded-2xl shadow-lg p-8 self-start">
-        <h3 className="text-2xl font-semibold mb-6 text-gray-900">
+        <p className="text-2xl font-semibold mb-6 text-gray-900">
           Contact Us
-        </h3>
+        </p>
 
         <form
           className="space-y-5"

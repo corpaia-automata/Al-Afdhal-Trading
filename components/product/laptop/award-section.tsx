@@ -27,9 +27,9 @@ export function AwardsSection() {
       <div className="container mx-auto px-4 max-w-7xl">
         {/* Title */}
         <div className="text-center mb-10 md:mb-14">
-          <h2 className="text-2xl sm:text-4xl font-bold tracking-tight uppercase">
+          <h3 className="text-2xl sm:text-4xl font-bold tracking-tight uppercase">
             Our Commitment & Recognition
-          </h2>
+          </h3>
           <p className="mt-3 text-sm sm:text-base text-gray-200 max-w-2xl mx-auto leading-relaxed">
             We are guided by a strong mission, vision, and promise — and honored
             to be recognized for excellence in delivering top-tier IT solutions
@@ -54,9 +54,9 @@ export function AwardsSection() {
               >
                 <Card className={boxStyle}>
                   <CardContent className={boxContentStyle}>
-                    <h3 className="font-semibold text-center text-lg sm:text-xl mb-2 text-gray-900">
+                    <p className="font-semibold text-center text-lg sm:text-xl mb-2 text-gray-900">
                       {item.title}
-                    </h3>
+                    </p>
                     <p className="text-sm text-center sm:text-base text-gray-600 leading-relaxed">
                       {item.text}
                     </p>

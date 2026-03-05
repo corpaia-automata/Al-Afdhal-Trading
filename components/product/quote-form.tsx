@@ -9,9 +9,9 @@ import { Button } from "@/components/ui/button";
 export default function QuoteForm() {
   return (
     <div className="bg-white rounded-3xl p-6 shadow-xl border max-w-2xl mx-auto">
-      <h2 className="text-2xl font-bold text-gray-900 mb-3">
+      <p className="text-2xl font-bold text-gray-900 mb-3">
         Request a Free Quote
-      </h2>
+      </p>
       <p className="text-sm text-gray-600 mb-5">
         Fill in your details and our team will contact you within 24 hours.
       </p>

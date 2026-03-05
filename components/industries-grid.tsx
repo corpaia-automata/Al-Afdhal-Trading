@@ -12,15 +12,16 @@ const industries = [
   { img: "/industries/constructors.webp", label: "Constructors" },
 ];
 
+
 export default function IndustriesGrid() {
   return (
     <section className="min-h-md   bg-white text-slate-900 py-20">
       <div className="mx-auto max-w-7xl px-6">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold mb-4">
+          <h3 className="text-3xl md:text-5xl font-bold mb-4">
             Client Industries
-          </h2>
+          </h3>
           <p className="text-slate-600 max-w-2xl mx-auto text-base md:text-lg">
             We partner with organizations across diverse sectors, delivering
             tailored solutions that align with the unique needs of each
