@@ -141,6 +141,19 @@ export function TwoSideFAQ() {
 
     {faq.answer}
 
+    {faq.whatsapp && (
+      <>
+        <a
+          href={`https://wa.me/${faq.whatsapp.number}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#00648f] font-semibold hover:underline"
+        >
+          {faq.whatsapp.text}
+        </a>
+      </>
+    )}
+
     {faq.link && (
       <>
         {" "}

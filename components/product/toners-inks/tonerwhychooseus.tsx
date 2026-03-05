@@ -1,9 +1,14 @@
 "use client";
 
 import { ShieldCheck, Truck, Package, Award } from "lucide-react";
+import Link from "next/link";
 
 export function TonerWhyChooseUs() {
-  const points = [
+  const points: {
+    icon: any;
+    title: string;
+    description: React.ReactNode;
+  }[] = [
     {
       icon: Award,
       title: "Over 30 Years of Industry Experience",
@@ -37,8 +42,19 @@ export function TonerWhyChooseUs() {
     {
       icon: Truck,
       title: "Fast Doorstep Delivery Across Qatar",
-      description:
-        "We deliver toner and ink directly to your office, shop, house, or warehouse—whether you order one cartridge or a full wholesale batch.",
+      description: (
+        <>
+          We deliver toner and ink directly to your office, shop, house or
+          warehouse whether you order one cartridge or a full wholesale batch.
+          You can explore more categories on our{" "}
+          <Link
+            href="/products"
+            className="text-[#00648f] font-semibold hover:underline"
+          >
+            General Product Page
+          </Link>.
+        </>
+      ),
     },
   ];
 
@@ -51,6 +67,7 @@ export function TonerWhyChooseUs() {
           <h2 className="text-3xl lg:text-5xl font-bold text-gray-900 mb-4 leading-tight">
             Why Businesses in <span className="text-[#00648f]">Qatar Choose Us</span> for <br /> Toner & Ink Supplies
           </h2>
+
           <p className="text-gray-600 max-w-5xl mx-auto text-lg leading-relaxed">
             As trusted toner cartridge wholesale suppliers in Doha, Qatar, we
             provide quality, reliability, warranty support, and fast delivery
@@ -62,15 +79,17 @@ export function TonerWhyChooseUs() {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {points.map((point, index) => {
             const Icon = point.icon;
+
             return (
               <div
                 key={index}
                 className="bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition border"
               >
-                <div className="flex items-center gap-3 mb-4">
+                <div className="flex items-center text-left gap-3 mb-4">
                   <div className="bg-[#00648f]/10 p-3 rounded-full">
                     <Icon className="w-6 h-6 text-[#00648f]" />
                   </div>
+
                   <h3 className="font-semibold text-gray-900 text-lg">
                     {point.title}
                   </h3>

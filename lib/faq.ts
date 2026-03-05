@@ -15,6 +15,10 @@ type FAQItem = {
     text: string
     url: string
   }
+  whatsapp?: {
+  text: string
+  number: string
+}
 }
 
 export const faqData: Record<string, FAQItem[]> = {
@@ -208,15 +212,20 @@ Reasons:
   ],
 
   "07 Stock Availability & Delivery": [
-    {
-      question: "How can I place an order for toner cartridges in Qatar?",
-      answer: `You can place an order in 4 simple steps:
+   {
+  question: "How can I place an order for toner cartridges in Qatar?",
+  whatsapp: {
+    text: "+974 5016 4440",
+    number: "97450164440"
+  },
+  answer: `You can place an order in 4 simple steps:
 
-1. Call or WhatsApp us at +974 5016 4440
+1. Call or WhatsApp us at `,
+  answer2: `
 2. Share your printer model or cartridge number
 3. Confirm quantity (single or wholesale)
-4. Receive fast doorstep delivery anywhere in Qatar`,
-    },
+4. Receive fast doorstep delivery anywhere in Qatar`
+},
     {
       question:
         "Do you have ASTA toner available for all major brands?",
