@@ -139,9 +139,9 @@ export function TonerFaqs() {
               className="w-full flex justify-between items-center px-6 py-5 text-left hover:bg-gray-50 transition"
             >
               <div className="flex-1">
-                <p className="text-gray-800 font-medium text-base">
+                <h3 className="text-gray-800 font-medium text-base">
                   {faq.question}
-                </p>
+                </h3>
               </div>
 
               <ChevronDown

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Plus, Minus } from "lucide-react";
 import { faqData } from "@/lib/faq";
+import Link from "next/link";
 
 export function TwoSideFAQ() {
   const categories = Object.keys(faqData);
@@ -125,6 +126,18 @@ export function TwoSideFAQ() {
                         <div className="whitespace-pre-line">
                           {faq.answer}
                         </div>
+                      )}
+
+                      {faq.link && (
+                        <p className="mt-3">
+                          Visit our{" "}
+                          <Link
+                            href={faq.link.url}
+                            className="text-[#00648f] font-semibold hover:underline"
+                          >
+                            {faq.link.text}
+                          </Link>
+                        </p>
                       )}
 
                       {faq.table && (

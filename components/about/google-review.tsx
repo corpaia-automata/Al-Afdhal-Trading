@@ -114,9 +114,9 @@ export default function GoogleReview() {
           transition={{ duration: 0.6 }}
           className="bg-white shadow-2xl rounded-3xl p-8 text-center w-full lg:w-1/3 border border-gray-100 hover:shadow-3xl transition-shadow duration-300"
         >
-          <h3 className="text-2xl font-bold text-gray-900 mb-3">
+          <p className="text-2xl font-bold text-gray-900 mb-3">
             Al Afdhal Trading Co WLL
-          </h3>
+          </p>
 
           <div className="flex items-center justify-center gap-1 mb-4">
             <span className="text-3xl font-bold text-yellow-500">4.7</span>

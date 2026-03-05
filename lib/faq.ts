@@ -1,12 +1,15 @@
 
 import { Table } from "lucide-react";
-
-
+import Link from "next/link";
 
 type FAQItem = {
   question: string
   answer?: string
   table?: [string, string][]
+  link?: {
+    text: string
+    url: string
+  }
 }
 
 export const faqData: Record<string, FAQItem[]> = {
@@ -22,11 +25,11 @@ export const faqData: Record<string, FAQItem[]> = {
       {
         question: "Why is my printer showing 'Incompatible Cartridge'?",
         answer: `• Incorrect cartridge model
-• Dirty or misaligned chip
-• Outdated firmware
-• Cartridge not locked in position
+    • Dirty or misaligned chip
+    • Outdated firmware
+    • Cartridge not locked in position
 
-For more help, you can visit our Printer Repair Page.`,
+    For more help, you can visit our Printer Repair Page.`,
       },
       {
         question: "How do I choose the right toner?",
@@ -57,15 +60,17 @@ We will match the correct ASTA toner cartridge for you.`,
     ["Incorrect print settings", 'Set printer to "Normal / Best" quality'],
   ],
 },
-    {
-      question: "Why are there lines or streaks?",
-      answer: `• Toner powder uneven
+   {
+  question: "Why are there lines or streaks?",
+  answer: `• Toner powder uneven
 • Drum nearing end of life
 • Dust inside printer
-• Fuser roller issue
-
-You can request printer cleaning on our Printer Service Page.`,
-    },
+• Fuser roller issue`,
+  link: {
+    text: "Printer Service Page",
+    url: "/services/printer-repair"
+  }
+},
     {
       question: "How do I know if my printer needs toner?",
       answer: `Your printer may need toner when you notice:
