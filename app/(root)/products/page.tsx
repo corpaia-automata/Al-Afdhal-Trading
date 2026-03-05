@@ -43,10 +43,10 @@ const schema = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://www.alafdhal.com/#organization",
+      "@id": "https://www.alafdhal.qa/#organization",
       "name": "Al Afdhal Trading Co. W.L.L",
-      "url": "https://www.alafdhal.com",
-      "logo": "https://www.alafdhal.com/images/logo.png",
+      "url": "https://www.alafdhal.qa",
+      "logo": "https://www.alafdhal.qa/images/logo.png",
       "description":
         "Al Afdhal Trading Co. W.L.L is a trusted toner cartridge wholesale supplier and printer ink wholesale supplier in Doha, Qatar with 30+ years of industry experience.",
       "telephone": "+97450164440",
@@ -63,8 +63,8 @@ const schema = {
       "@type": ["LocalBusiness", "WholesaleStore", "ElectronicsRepairShop"],
       "@id": "https://www.alafdhal.com/#localbusiness",
       "name": "Al Afdhal Trading Co. W.L.L",
-      "image": "https://www.alafdhal.com/images/logo.png",
-      "url": "https://www.alafdhal.com",
+      "image": "https://www.alafdhal.qa/images/logo.png",
+      "url": "https://www.alafdhal.qa",
       "telephone": "+97450164440",
       "priceRange": "$$",
       "address": {
@@ -108,19 +108,19 @@ const schema = {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://www.alafdhal.com/",
+          "item": "https://www.alafdhal.qa/",
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Products",
-          "item": "https://www.alafdhal.com/products",
+          "item": "https://www.alafdhal.qa/products",
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Toner & Ink",
-          "item": "https://www.alafdhal.com/toner-ink",
+          "item": "https://www.alafdhal.qa/products/toner-ink",
         },
       ],
     },

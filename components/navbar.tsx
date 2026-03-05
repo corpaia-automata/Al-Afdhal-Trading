@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Phone, Mail } from "lucide-react";
@@ -10,9 +11,15 @@ import {
   FaInstagram,
   FaLinkedinIn,
 } from "react-icons/fa";
-import SearchBar from "./searchbar";
-import BookingModal from "./book-modal";
+
+// import BookingModal from "./book-modal";
 import { usePathname } from "next/navigation";
+
+import dynamic from "next/dynamic";
+
+const SearchBar = dynamic(() => import("./searchbar"), {
+  ssr: false,
+});
 
 const links = [
   { href: "/", label: "Home" },
@@ -29,33 +36,42 @@ export function Navbar() {
   const [lastScroll, setLastScroll] = useState(0);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const pathname = usePathname();
-  useEffect(() => {
-    const handleScroll = () => {
-      const currentScroll = window.scrollY;
+  // useEffect(() => {
+  //   const handleScroll = () => {
+      useEffect(() => {
+        const timer = setTimeout(() => {
+          const handleScroll = () => {
+            const currentScroll = window.scrollY;
 
-      // Get the section you want to block navbar pop-up
-      const blockedSection = document.getElementById("no-navbar-toggle");
-      const sectionTop = blockedSection?.offsetTop || 0;
-      const sectionBottom = sectionTop + (blockedSection?.offsetHeight || 0);
+            // Get the section you want to block navbar pop-up
+            const blockedSection = document.getElementById("no-navbar-toggle");
+            const sectionTop = blockedSection?.offsetTop || 0;
+            const sectionBottom = sectionTop + (blockedSection?.offsetHeight || 0);
 
-      const isInBlockedSection =
-        currentScroll >= sectionTop && currentScroll <= sectionBottom;
+            const isInBlockedSection =
+              currentScroll >= sectionTop && currentScroll <= sectionBottom;
 
-      if (!isInBlockedSection) {
-        // Normal scroll logic outside blocked section
-        if (currentScroll > lastScroll && currentScroll > 50) {
-          setVisible(false);
-        } else {
-          setVisible(true);
-        }
-      }
+            if (!isInBlockedSection) {
+              // Normal scroll logic outside blocked section
+              if (currentScroll > lastScroll && currentScroll > 50) {
+                setVisible(false);
+              } else {
+                setVisible(true);
+              }
+            }
 
-      setLastScroll(currentScroll);
-    };
+            setLastScroll(currentScroll);
+          };
 
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, [lastScroll]);
+        //   window.addEventListener("scroll", handleScroll);
+        //   return () => window.removeEventListener("scroll", handleScroll);
+        // }, [lastScroll]);
+        window.addEventListener("scroll", handleScroll);
+        }, 1000);
+
+          return () => clearTimeout(timer);
+        }, []);
+
   return (
     <header
       className={`fixed top-0 left-0 w-full z-50 transition-transform duration-300 ${
@@ -70,11 +86,14 @@ export function Navbar() {
             href="/"
             className="flex-1 flex justify-center md:justify-start items-center"
           >
-            <img
-              src="/al-afdhal-logo.png"
-              alt="Al Afadhal Logo"
-              className="h-12 w-auto"
-            />
+
+<Image
+  src="/al-afdhal-logo.png"
+  alt="Al Afdhal Logo"
+  width={140}
+  height={48}
+  priority
+/>
           </Link>
 
           {/* Special Offers - hidden on mobile */}
@@ -141,7 +160,7 @@ export function Navbar() {
 
       {/* 🔹 Main Navbar (Blue Background) */}
       <div className="bg-[#0e5782] ">
-        <div className="max-w-7xl mx-auto px-30">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="flex items-center justify-center gap-8 h-14 md:h-16]">
             {/* Desktop Nav */}
             <nav className="hidden md:flex items-center gap-8">
