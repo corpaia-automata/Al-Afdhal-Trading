@@ -5,6 +5,28 @@ export const metadata = {
   title: "Al Afdhal | #1 IT Wholesale/Retail & Repairs in Doha, Qatar",
   description:
     "Trusted for 30 years in Doha, Qatar, we provide IT wholesale/retail and expert doorstep repair services. Skilled and experienced technicians available for all support needs",
+
+  alternates: {
+    canonical: "https://www.alafdhal.qa/",
+  },
+
+  openGraph: {
+    title:
+      "Al Afdhal | IT Wholesale/Retail & Reliable Repair Services in Doha, Qatar",
+    description:
+      "Find trusted IT wholesale/retail and professional repair services across Qatar. Enjoy doorstep support, skilled technicians, and 30 years of trust.",
+    url: "https://www.alafdhal.qa/",
+    siteName: "Al Afdhal",
+    type: "website",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "Al Afdhal | IT Wholesale/Retail & Reliable Repair Services in Doha, Qatar",
+    description:
+      "Trusted IT wholesale/retail and repair services in Doha, Qatar.",
+  },
 };
 
 const structuredData = {
