@@ -70,7 +70,7 @@ export function HeaderToners() {
                       );
                     }
                   })}
-                  <span className="ml-1 text-sm text-gray-600">
+                  <span className="ml-1 text-sm text-white">
                     ({rating}/5)
                   </span>
                 </div>
