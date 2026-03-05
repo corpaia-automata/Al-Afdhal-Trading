@@ -31,9 +31,9 @@ export function HeaderToners() {
   const rating = 4.8
 
   return (
-    <header className="bg-[#00648f] text-white py-32 md:py-32">
-      <div className="max-w-[85rem] mx-auto px-4">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+    <header className="bg-[#00648f] text-white pt-28 pb-16 md:pt-32 md:pb-20">
+      <div className="max-w-7xl mx-auto px-4">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* Left Content */}
           <div className="space-y-8">
             {/* Heading & Intro */}
