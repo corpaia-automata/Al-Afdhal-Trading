@@ -41,135 +41,86 @@ export const metadata = {
 const schema = {
   "@context": "https://schema.org",
   "@graph": [
+
     {
       "@type": "Organization",
       "@id": "https://www.alafdhal.qa/#organization",
       "name": "Al Afdhal Trading Co. W.L.L",
       "url": "https://www.alafdhal.qa",
       "logo": "https://www.alafdhal.qa/images/logo.png",
-      "description":
-        "Al Afdhal Trading Co. W.L.L is a trusted toner cartridge wholesale supplier and printer ink wholesale supplier in Doha, Qatar with 30+ years of industry experience.",
       "telephone": "+97450164440",
       "sameAs": [
         "https://www.instagram.com/alafdhal.qa/",
         "https://x.com/afdhal_qa",
         "https://www.facebook.com/profile.php?id=100075857293471",
-        "https://www.linkedin.com/company/al-afdhal-trading-company",
-        "https://maps.app.goo.gl/oJNoYXrn18paBwzZ9",
-      ],
+        "https://www.linkedin.com/company/al-afdhal-trading-company"
+      ]
     },
 
     {
-      "@type": ["LocalBusiness", "WholesaleStore", "ElectronicsRepairShop"],
-      "@id": "https://www.alafdhal.com/#localbusiness",
+      "@type": "LocalBusiness",
+      "@id": "https://www.alafdhal.qa/#localbusiness",
       "name": "Al Afdhal Trading Co. W.L.L",
-      "image": "https://www.alafdhal.qa/images/logo.png",
       "url": "https://www.alafdhal.qa",
       "telephone": "+97450164440",
-      "priceRange": "$$",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Musheireb, Sofitel Branch",
         "addressLocality": "Doha",
-        "addressRegion": "Doha",
-        "addressCountry": "QA",
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 25.2835841,
-        "longitude": 51.4515924,
-      },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Sunday",
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Saturday",
-          ],
-          "opens": "08:00",
-          "closes": "21:00",
-        },
-      ],
-      "areaServed": {
-        "@type": "Country",
-        "name": "Qatar",
-      },
+        "addressCountry": "QA"
+      }
     },
 
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.alafdhal.com/toner-ink#breadcrumb",
+      "@id": "https://www.alafdhal.qa/products/toners-inks#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://www.alafdhal.qa/",
+          "item": "https://www.alafdhal.qa/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Products",
-          "item": "https://www.alafdhal.qa/products",
+          "item": "https://www.alafdhal.qa/products"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Toner & Ink",
-          "item": "https://www.alafdhal.qa/products/toner-ink",
-        },
-      ],
+          "item": "https://www.alafdhal.qa/products/toners-inks"
+        }
+      ]
     },
 
     {
       "@type": "FAQPage",
-      "@id": "https://www.alafdhal.com/toner-ink#faq",
+      "@id": "https://www.alafdhal.qa/products/toners-inks#faq",
       "mainEntity": [
         {
           "@type": "Question",
-          "name":
-            "Do you supply ASTA toner cartridges for HP, Canon, Brother, Samsung, and Xerox printers?",
+          "name": "Do you supply ASTA toner cartridges for HP, Canon, Brother, Samsung, and Xerox printers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text":
-              "Yes. We supply ASTA toner cartridges compatible with HP LaserJet, Canon laser printers, Brother HL/DCP/MFC series, Samsung laser printers, and Xerox WorkCentre and Phaser printers.",
-          },
+            "text": "Yes. We supply ASTA toner cartridges compatible with HP, Canon, Brother, Samsung, and Xerox printers."
+          }
         },
         {
           "@type": "Question",
           "name": "What is the difference between ASTA toner and OEM toner?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text":
-              "ASTA toner cartridges offer OEM-level print quality at a more affordable price with reliable page yield and warranty.",
-          },
-        },
-        {
-          "@type": "Question",
-          "name": "Is ASTA toner safe to use?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text":
-              "Yes. ASTA toner is safe for compatible printers and does not void warranty unless physical damage occurs.",
-          },
-        },
-        {
-          "@type": "Question",
-          "name": "Do you provide wholesale and retail supply?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text":
-              "Yes. We supply bulk orders for corporates and resellers as well as retail orders for small offices.",
-          },
-        },
-      ],
-    },
-  ],
-};
+            "text": "ASTA toner cartridges offer OEM-level print quality at a more affordable price."
+          }
+        }
+      ]
+    }
+
+  ]
+}
 
 export default function Page() {
   return (

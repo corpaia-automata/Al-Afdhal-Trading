@@ -58,10 +58,10 @@ export function TonerWhyChooseUs() {
       <div className="max-w-7xl text-left md:text-center mx-auto px-4">
 
         {/* Header */}
-        <div className="max-w-7xl mb-6">
+        <div className="max-w-6xl mb-6">
           <h2 className="text-3xl lg:text-5xl font-bold text-gray-900 mb-4 leading-tight">
             Why Businesses in{" "}
-            <span className="text-[#00648f]">Qatar Choose Us</span> for <br />
+            <span className="text-[#00648f]">Qatar Choose Us</span> for 
             Toner & Ink Supplies
           </h2>
 
