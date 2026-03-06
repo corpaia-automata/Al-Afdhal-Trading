@@ -1,5 +1,6 @@
 import ProductPage from "@/components/pages/product";
 import React from "react";
+import Script from "next/script";
 
 export const metadata = {
   title: "Al Afdhal | Explore Our Wide Range of IT wholesale/Retail Product",
@@ -220,8 +221,10 @@ export default function Page() {
         }}
       /> */}
 
-     <script
+     <Script
+        id="faq-schema"
         type="application/ld+json"
+        strategy="beforeInteractive"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(faqSchema),
         }}
