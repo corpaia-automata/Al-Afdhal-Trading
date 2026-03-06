@@ -4,7 +4,7 @@ import dynamic from "next/dynamic";
 
 // To this:
 const QuoteForm = dynamic(() => import("../quote-form"), {
-  ssr: true,            // ← enable SSR so content is in initial HTML
+  ssr: false,            // ← enable SSR so content is in initial HTML
   loading: () => <div className="h-[420px] bg-white/20 rounded-xl" />
 });
 

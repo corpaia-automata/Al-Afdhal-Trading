@@ -12,18 +12,57 @@ import Image from "next/image";
 // Add these dynamic imports at the top
 import dynamic from "next/dynamic";
 
-const TonerTable = dynamic(() => import("./TonerTable").then(m => ({ default: m.TonerTable })));
-const TwoSideFAQ = dynamic(() => import("./TwoSideFAQ").then(m => ({ default: m.TwoSideFAQ })));
-const TonerWhyChooseUs = dynamic(() => import("./tonerwhychooseus").then(m => ({ default: m.TonerWhyChooseUs })));
-const AwardsSection = dynamic(() => import("../laptop/award-section").then(m => ({ default: m.AwardsSection })));
-const IndustriesGrid = dynamic(() => import("@/components/industries-grid"));
-const BrochureSection = dynamic(() => import("@/components/home/broucher-section"));
-const CTASection = dynamic(() => import("@/components/home/bluecta-section"));
-const PartnersSection = dynamic(() => import("../laptop/ourPartner"));
-const GoogleReview = dynamic(() => import("@/components/about/google-review"));
-const TonerFaqs = dynamic(() => import("./TonerFaqs").then(m => ({ default: m.TonerFaqs })));
+const TonerTable = dynamic(
+  () => import("./TonerTable").then(m => ({ default: m.TonerTable })),
+  { ssr: false }
+);
 
-// Keep these as normal imports (above the fold)
+const TwoSideFAQ = dynamic(
+  () => import("./TwoSideFAQ").then(m => ({ default: m.TwoSideFAQ })),
+  { ssr: false }
+);
+
+const TonerWhyChooseUs = dynamic(
+  () => import("./tonerwhychooseus").then(m => ({ default: m.TonerWhyChooseUs })),
+  { ssr: false }
+);
+
+const AwardsSection = dynamic(
+  () => import("../laptop/award-section").then(m => ({ default: m.AwardsSection })),
+  { ssr: false }
+);
+
+const IndustriesGrid = dynamic(
+  () => import("@/components/industries-grid"),
+  { ssr: false }
+);
+
+const BrochureSection = dynamic(
+  () => import("@/components/home/broucher-section"),
+  { ssr: false }
+);
+
+const CTASection = dynamic(
+  () => import("@/components/home/bluecta-section"),
+  { ssr: false }
+);
+
+const PartnersSection = dynamic(
+  () => import("../laptop/ourPartner"),
+  { ssr: false }
+);
+
+const GoogleReview = dynamic(
+  () => import("@/components/about/google-review"),
+  { ssr: false }
+);
+
+const TonerFaqs = dynamic(
+  () => import("./TonerFaqs").then(m => ({ default: m.TonerFaqs })),
+  { ssr: false }
+);
+
+// Keep these SSR
 import { HeaderToners } from "./header-toner";
 import ClientLogoSection from "@/components/client-logo";
 
