@@ -13,9 +13,14 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import ScrollToTop from "@/lib/scrolltotop";
 import WhatsAppButton from "@/components/home/whatsapp.btn";
-import { Inter } from "next/font/google"
 
-const inter = Inter({ subsets: ["latin"] })
+import { Inter } from "next/font/google"; // or whatever font you use
+
+const inter = Inter({
+  subsets: ["latin"],
+  display: "swap",
+  preload: true,
+});
 
 
 export const metadata: Metadata = {
@@ -43,7 +48,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={inter.className}>
       <head>
         {/* ✅ Google Tag Manager Script */}
         <Script

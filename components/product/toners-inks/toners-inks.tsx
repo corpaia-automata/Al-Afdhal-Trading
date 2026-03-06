@@ -1,15 +1,11 @@
 "use client";
 import React from "react";
-import { useState } from "react";
 
 import Link from "next/link";
-import LogoSection from "@/components/home/logo-section";
-import { Check, Phone } from "lucide-react";
-import WhyChoose from "@/components/home/whychoose";
+import { Phone } from "lucide-react";
 
 import Image from "next/image";
 
-// Add these dynamic imports at the top
 import dynamic from "next/dynamic";
 
 const TonerTable = dynamic(
