@@ -5,21 +5,27 @@ import { useState } from "react";
 import Link from "next/link";
 import LogoSection from "@/components/home/logo-section";
 import { Check, Phone } from "lucide-react";
-import IndustriesGrid from "@/components/industries-grid";
 import WhyChoose from "@/components/home/whychoose";
-import BrochureSection from "@/components/home/broucher-section";
-import CTASection from "@/components/home/bluecta-section";
+
+import Image from "next/image";
+
+// Add these dynamic imports at the top
+import dynamic from "next/dynamic";
+
+const TonerTable = dynamic(() => import("./TonerTable").then(m => ({ default: m.TonerTable })));
+const TwoSideFAQ = dynamic(() => import("./TwoSideFAQ").then(m => ({ default: m.TwoSideFAQ })));
+const TonerWhyChooseUs = dynamic(() => import("./tonerwhychooseus").then(m => ({ default: m.TonerWhyChooseUs })));
+const AwardsSection = dynamic(() => import("../laptop/award-section").then(m => ({ default: m.AwardsSection })));
+const IndustriesGrid = dynamic(() => import("@/components/industries-grid"));
+const BrochureSection = dynamic(() => import("@/components/home/broucher-section"));
+const CTASection = dynamic(() => import("@/components/home/bluecta-section"));
+const PartnersSection = dynamic(() => import("../laptop/ourPartner"));
+const GoogleReview = dynamic(() => import("@/components/about/google-review"));
+const TonerFaqs = dynamic(() => import("./TonerFaqs").then(m => ({ default: m.TonerFaqs })));
+
+// Keep these as normal imports (above the fold)
 import { HeaderToners } from "./header-toner";
-import MainContentToners from "./toner-inks-main";
-import { AwardsSection } from "../laptop/award-section";
-import PartnersSection from "../laptop/ourPartner";
-import FAQSectionAlAfdhal from "@/components/service/photocopier-rental/faq-end-section-service";
-import GoogleReview from "@/components/about/google-review";
 import ClientLogoSection from "@/components/client-logo";
-import { TonerTable } from "./TonerTable";
-import { TwoSideFAQ } from "./TwoSideFAQ";
-import { TonerWhyChooseUs } from "./tonerwhychooseus";
-import { TonerFaqs } from "./TonerFaqs";
 
 const features = [
   "High-quality toners and inks for all major printer and copier brands",
@@ -44,49 +50,77 @@ export default function TonersInksProductPage() {
         </div>
    
      <section className="bg-white py-20">
-      <div className="max-w-6xl mx-auto px-4">
+  <div className="max-w-[85rem] mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
 
-        {/* Section Heading */}
-        <div className="max-w-7xl mx-auto text-left mb-10">
-          <h2 className="text-3xl lg:text-5xl font-bold text-gray-900 text-left leading-tight">
-            Trusted <span className="text-[#00648f]">ASTA Toner Cartridge & Ink Wholesale Suppliers</span> in Qatar
-          </h2>
-        </div>
+    {/* LEFT SIDE IMAGE */}
+    <div className="w-full">
+      // Add priority to the hero/first image
+        <Image
+          src="/products/asta-toner.webp"
+          alt="ASTA Toner Cartridge Wholesale Suppliers in Qatar"
+          width={800}
+          height={400}
+          priority                    // ← ADD THIS
+          fetchPriority="high"        // ← ADD THIS
+          sizes="(max-width: 768px) 100vw, 50vw"
+        />
+    </div>
 
-        {/* Content */}
+    {/* RIGHT SIDE CONTENT */}
+    <div>
 
-      <div className="max-w-7xl mx-auto text-gray-600 text-lg md:text-xl leading-relaxed space-y-6">
-        
+      {/* Section Heading */}
+      <div className="mb-8">
+        <h2 className="text-3xl lg:text-5xl font-bold text-gray-900 leading-tight">
+          Trusted <span className="text-[#00648f]">
+          ASTA Toner Cartridge & Ink Wholesale Suppliers
+          </span> in Qatar
+        </h2>
+      </div>
+
+      {/* Content */}
+      <div className="text-gray-600 text-justify text-lg md:text-xl leading-relaxed space-y-3">
+
         <p>
           <Link href="/" className="text-blue-600 hover:underline font-medium">
             Al Afdhal
           </Link>{" "}
-          is the official distributor of ASTA toner cartridges in Doha, Qatar, supplying both wholesale and retail customers with genuine, high-quality printing consumables. Our ASTA toner and ASTA laser toner cartridges are more affordable compared to other brands while delivering consistent print quality and high page yield.
+          is the official distributor of ASTA toner cartridges in Doha, Qatar,
+          supplying both wholesale and retail customers with genuine,
+          high-quality printing consumables. Our ASTA toner and ASTA laser
+          toner cartridges are more affordable compared to other brands while
+          delivering consistent print quality and high page yield.
         </p>
 
         <p>
-          As trusted toner cartridge wholesale suppliers, we provide a warranty on all cartridges, fast doorstep delivery for small and large quantity orders, and reliable support for businesses across Qatar.{" "}
-          
-          <Link href="/about-us" className="text-blue-600 hover:underline font-medium">
+          As trusted toner cartridge wholesale suppliers, we provide a
+          warranty on all cartridges, fast doorstep delivery for small and
+          large quantity orders, and reliable support for businesses across
+          Qatar.{" "}
+          <Link
+            href="/about-us"
+            className="text-blue-600 hover:underline font-medium"
+          >
             With 30+ years of experience
           </Link>
-          
-          , we help companies choose the right toner cartridges that fit for laser and inkjet printers.
+          , we help companies choose the right toner cartridges that fit for
+          laser and inkjet printers.
         </p>
 
       </div>
-        <div className="max-w-6xl mx-auto mt-5 flex items-center gap-6">
 
-        {/* Red Icon Box */}
+      {/* Call Section */}
+      <div className="mt-8 flex items-center gap-6">
+
         <div className="bg-red-600 w-20 h-20 flex items-center justify-center rounded-xl shadow-md">
           <Phone className="w-8 h-8 text-white" />
         </div>
 
-        {/* Text Content */}
         <div>
           <p className="text-gray-600 text-sm">
             Call to ask any question:
           </p>
+
           <a
             href="tel:+97450164440"
             className="text-2xl lg:text-3xl font-bold text-[#0b1b34] hover:text-[#167cb8] transition-colors"
@@ -97,8 +131,10 @@ export default function TonersInksProductPage() {
 
       </div>
 
-      </div>
-    </section>
+    </div>
+
+  </div>
+</section>
       <TonerTable/>
       <TwoSideFAQ/>
       <TonerWhyChooseUs/>
