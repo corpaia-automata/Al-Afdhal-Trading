@@ -62,7 +62,7 @@ export default function MoneyCounterRentalPage() {
             {/* Section Heading */}
             <div className="mb-8">
               <h2 className="text-3xl lg:text-5xl font-bold text-gray-900 leading-tight">
-                Professional Cash Counting Machine Supplier in Doha,Qatar for All Financial Business Needs
+                Professional Cash Counting Machine Supplier in Doha, Qatar
               </h2>
             </div>
 
