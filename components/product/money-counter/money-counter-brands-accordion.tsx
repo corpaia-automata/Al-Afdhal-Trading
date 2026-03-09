@@ -131,8 +131,8 @@ export default function MoneyCounterBrandsAccordion() {
     <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 bg-gradient-to-b from-gray-50 to-white">
       {/* Heading */}
       <div className="mb-12">
-        <h2 className="text-2xl md:text-2xl lg:text-2xl font-semibold text-gray-900 mb-4 text-center lg:text-left">
-          High-Demand Branded Money Counting Machine in Doha, Qatarddddddddddd
+        <h2 className="text-2xl md:text-2xl lg:text-5xl font-semibold leading-tight text-gray-900 mb-4 text-center lg:text-left">
+          High-Demand Branded <span className="text-[#167cb8]">Money Counting Machine</span> in Doha, Qatar
         </h2>
         <div className="h-1 w-24 bg-gradient-to-r from-[#00648f] to-[#167cb8] rounded-full mb-2"></div>
         <p className="text-gray-600 text-sm md:text-base">Explore our premium collection of trusted money counting machines</p>
