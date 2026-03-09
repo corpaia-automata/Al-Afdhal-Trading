@@ -89,7 +89,6 @@ export default function TonersInksProductPage() {
 
     {/* LEFT SIDE IMAGE */}
     <div className="w-full">
-      // Add priority to the hero/first image
         <Image
           src="/products/asta-toner.webp"
           alt="ASTA Toner Cartridge Wholesale Suppliers in Qatar"

@@ -27,9 +27,9 @@ export const faqData: Record<string, FAQItem[]> = {
         question:
           "Why does the compatible cartridge I purchased appear different from the original?",
         answer: `• Compatible cartridges like ASTA toner cartridges may look slightly different due to patent restrictions.
-• Shape differences do not affect fit or print performance.
-• Every ASTA toner cartridge is engineered to match OEM specifications for proper installation and smooth printing.
-• As one of Qatar’s trusted printer cartridge wholesale suppliers, we ensure every ASTA toner cartridge is correctly matched to your exact printer model.`,
+        • Shape differences do not affect fit or print performance.
+        • Every ASTA toner cartridge is engineered to match OEM specifications for proper installation and smooth printing.
+        • As one of Qatar’s trusted printer cartridge wholesale suppliers, we ensure every ASTA toner cartridge is correctly matched to your exact printer model.`,
       },
       {
         question: "Why is my printer showing 'Incompatible Cartridge'?",
@@ -63,17 +63,17 @@ export const faqData: Record<string, FAQItem[]> = {
       }
     ],
 
-  "02 Print Quality & Usage Issues": [
-    {
-  question: "Why is my print faded, light, or unclear?",
-  table: [
-    ["Low toner level", "Replace with ASTA toner"],
-    ["Dirty drum", "Clean drum or replace drum unit"],
-    ["Moisture in paper", "Replace with dry A4 paper"],
-    ["Low-quality toner", "Switch to ASTA toner cartridge"],
-    ["Incorrect print settings", 'Set printer to "Normal / Best" quality'],
-  ],
-},
+      "02 Print Quality & Usage Issues": [
+        {
+      question: "Why is my print faded, light, or unclear?",
+      table: [
+        ["Low toner level", "Replace with ASTA toner"],
+        ["Dirty drum", "Clean drum or replace drum unit"],
+        ["Moisture in paper", "Replace with dry A4 paper"],
+        ["Low-quality toner", "Switch to ASTA toner cartridge"],
+        ["Incorrect print settings", 'Set printer to "Normal / Best" quality'],
+      ],
+    },
    {
       question: "Why are there lines or streaks?",
       answer: `• Toner powder uneven
